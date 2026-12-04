@@ -5,8 +5,8 @@ management:
   docVersion: ea
   speakeasyVersion: 1.752.0
   generationVersion: 2.859.2
-  releaseVersion: 1.8.1
-  configChecksum: 4587300e914ab0df5b58e5f4c2861d2e
+  releaseVersion: 1.9.0
+  configChecksum: e487dcb918a3de55380409309a56957c
   published: true
 persistentEdits:
   generation_id: 6ad3309a-d2a1-4e74-a3ae-065e16d1999e
@@ -8758,7 +8758,7 @@ trackedFiles:
     pristine_git_object: cda742065b0bb30407900c4d39885b8db164b9b4
   gradle.properties:
     id: 2afbb999f001
-    last_write_checksum: sha1:73ee5de0dbc9b25e997de2afeb8f8d8496ab4792
+    last_write_checksum: sha1:86cb2e6c7d49254ff1bb65a5ffc4983de7acad74
     pristine_git_object: 6da141a8453a679109d12dba513b6d08b9e37fd5
   gradle/wrapper/gradle-wrapper.jar:
     id: ec27dae6e852
@@ -9162,7 +9162,7 @@ trackedFiles:
     last_write_checksum: sha1:b9175279c296a727ce26feb93dc2e08bf72ba743
   src/main/java/com/cvent/SDKConfiguration.java:
     id: cdb9837839f5
-    last_write_checksum: sha1:67147223ca4a50c87b02de4af5969d16f8665af0
+    last_write_checksum: sha1:9ae72a55fda1053d8f9b04109c1ef5855664f0b9
     pristine_git_object: 4b98b23f51bc18bad5890089f44055b6187ed9f0
   src/main/java/com/cvent/Seating.java:
     id: 70583b24bb9b

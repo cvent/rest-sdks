@@ -5,8 +5,8 @@ management:
   docVersion: ea
   speakeasyVersion: 1.752.0
   generationVersion: 2.859.2
-  releaseVersion: 1.8.1
-  configChecksum: b33e6d7bdf9d622e0bc00cf5ac037158
+  releaseVersion: 1.9.0
+  configChecksum: e2df6f6a6670d2803aadd4d05640e342
   repoURL: https://github.com/cvent/rest-sdks
   repoSubDirectory: packages/typescript
   published: true
@@ -7544,11 +7544,11 @@ trackedFiles:
     pristine_git_object: 80795a72645811f07559dbfd91e59131f127b3d4
   jsr.json:
     id: 7f6ab7767282
-    last_write_checksum: sha1:8ad4be3d21315d5810352f26f52929dc3eb1214d
+    last_write_checksum: sha1:67a1193f3ab5657df58b1ea4432faf2a6c8ea272
     pristine_git_object: 3f8c18265e80f8c46d349b3a7d92f1a61f1d2dc9
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:db2ddab11dfe15bf25090a90b67fb3dfe686483e
+    last_write_checksum: sha1:a8b6000acfd17925734da4add8c99bd439becccd
     pristine_git_object: 3474c00ef1d014883367c7bbeca6cbe6e330ca41
   src/core.ts:
     id: f431fdbcd144
@@ -9460,7 +9460,7 @@ trackedFiles:
     pristine_git_object: 0aebd8b0a4867e35cb3348fc52921c3c0b4725b7
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:2257b608861ff7821c9525fa2acfb4266629a5ba
+    last_write_checksum: sha1:c8000aac5bb988f732fea437df38ae3e40caca0c
     pristine_git_object: 95847bcf50487c6ea615eb470cacdf861e9ba5e2
   src/lib/dlv.ts:
     id: b1988214835a
