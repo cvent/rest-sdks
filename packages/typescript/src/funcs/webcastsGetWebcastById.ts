@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Get Webcast
  *
  * @remarks
- * Retrieve a single webcast details by ID.
+ * Retrieves details for the webcast you specify by ID.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

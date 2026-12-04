@@ -8,7 +8,7 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * The reference to the attendee. Contains only the ID of the attendee.
+ * Associated attendee.
  */
 export type Attendee2 = {
   /**
@@ -25,7 +25,23 @@ export const Attendee2$inboundSchema: z.ZodType<
 > = z.object({
   id: z.string(),
 });
+/** @internal */
+export type Attendee2$Outbound = {
+  id: string;
+};
 
+/** @internal */
+export const Attendee2$outboundSchema: z.ZodType<
+  Attendee2$Outbound,
+  z.ZodTypeDef,
+  Attendee2
+> = z.object({
+  id: z.string(),
+});
+
+export function attendee2ToJSON(attendee2: Attendee2): string {
+  return JSON.stringify(Attendee2$outboundSchema.parse(attendee2));
+}
 export function attendee2FromJSON(
   jsonString: string,
 ): SafeParseResult<Attendee2, SDKValidationError> {

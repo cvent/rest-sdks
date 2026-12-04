@@ -11,7 +11,7 @@ import {
   AttendeeResponseJson$inboundSchema,
 } from "./attendeeresponsejson.js";
 import { EmailJson, EmailJson$inboundSchema } from "./emailjson.js";
-import { EventJson2, EventJson2$inboundSchema } from "./eventjson2.js";
+import { EventJson1, EventJson1$inboundSchema } from "./eventjson1.js";
 import {
   SendEmailRequestStatusJson,
   SendEmailRequestStatusJson$inboundSchema,
@@ -52,7 +52,7 @@ export type SendEmailEventResponse = {
   /**
    * Details of the event.
    */
-  event: EventJson2;
+  event: EventJson1;
   /**
    * Details of an email to be send.
    */
@@ -83,7 +83,7 @@ export const SendEmailEventResponse$inboundSchema: z.ZodType<
   requestId: z.string(),
   status: SendEmailRequestStatusJson$inboundSchema.optional(),
   description: z.string().optional(),
-  event: EventJson2$inboundSchema,
+  event: EventJson1$inboundSchema,
   email: EmailJson$inboundSchema,
   resendToPreviousRecipients: z.boolean(),
   attendeeResponses: z.array(AttendeeResponseJson$inboundSchema).optional(),

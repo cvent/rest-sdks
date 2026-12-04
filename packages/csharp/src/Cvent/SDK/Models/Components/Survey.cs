@@ -114,6 +114,6 @@ namespace Cvent.SDK.Models.Components
         /// List of events with which this survey is linked.
         /// </summary>
         [JsonProperty("events")]
-        public List<Event5>? Events { get; set; }
+        public List<Event6>? Events { get; set; }
     }
 }

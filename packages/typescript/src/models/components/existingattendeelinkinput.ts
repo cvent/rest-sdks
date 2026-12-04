@@ -11,7 +11,7 @@ import {
 } from "./webcastlink.js";
 
 /**
- * An existing attendee link.
+ * An existing attendee link with an ID.
  */
 export type ExistingAttendeeLinkInput = {
   /**
@@ -31,7 +31,7 @@ export type ExistingAttendeeLinkInput = {
    */
   attendee: Uuid;
   /**
-   * Source Id of the webcast provider
+   * Source ID of the webcast provider.
    */
   sourceId?: string | undefined;
   /**

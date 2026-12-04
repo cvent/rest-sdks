@@ -14,7 +14,7 @@ import {
   AlternateQuestion,
   AlternateQuestion$inboundSchema,
 } from "./alternatequestion.js";
-import { Attendee3, Attendee3$inboundSchema } from "./attendee3.js";
+import { Attendee4, Attendee4$inboundSchema } from "./attendee4.js";
 import { RequesterType, RequesterType$inboundSchema } from "./requestertype.js";
 import { TravelType, TravelType$inboundSchema } from "./traveltype.js";
 
@@ -41,7 +41,7 @@ export type AlternateTravelDetail = {
   /**
    * An attendee identified by an ID.
    */
-  attendee?: Attendee3 | undefined;
+  attendee?: Attendee4 | undefined;
   /**
    * ID of the entity this alternate travel belongs to. For an event attendee, this field is contact ID. For guest, this field is guest ID.
    */
@@ -77,7 +77,7 @@ export const AlternateTravelDetail$inboundSchema: z.ZodType<
     new Date(v)
   ).optional(),
   lastModifiedBy: z.string().optional(),
-  attendee: Attendee3$inboundSchema.optional(),
+  attendee: Attendee4$inboundSchema.optional(),
   requesterId: z.string().optional(),
   requesterType: RequesterType$inboundSchema.optional(),
   travelType: TravelType$inboundSchema.optional(),

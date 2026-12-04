@@ -25,7 +25,7 @@ public class HotelReservationDetail1 {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("attendee")
-    private Attendee3 attendee;
+    private Attendee4 attendee;
 
     /**
      * List of all the hotel requests by attendee and its guest.
@@ -36,7 +36,7 @@ public class HotelReservationDetail1 {
 
     @JsonCreator
     public HotelReservationDetail1(
-            @JsonProperty("attendee") @Nullable Attendee3 attendee,
+            @JsonProperty("attendee") @Nullable Attendee4 attendee,
             @JsonProperty("hotelRequestDetails") @Nullable List<HotelRequest> hotelRequestDetails) {
         this.attendee = attendee;
         this.hotelRequestDetails = hotelRequestDetails;
@@ -49,7 +49,7 @@ public class HotelReservationDetail1 {
     /**
      * An attendee identified by an ID.
      */
-    public Optional<Attendee3> attendee() {
+    public Optional<Attendee4> attendee() {
         return Optional.ofNullable(this.attendee);
     }
 
@@ -67,7 +67,7 @@ public class HotelReservationDetail1 {
     /**
      * An attendee identified by an ID.
      */
-    public HotelReservationDetail1 withAttendee(@Nullable Attendee3 attendee) {
+    public HotelReservationDetail1 withAttendee(@Nullable Attendee4 attendee) {
         this.attendee = attendee;
         return this;
     }
@@ -107,7 +107,7 @@ public class HotelReservationDetail1 {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Attendee3 attendee;
+        private Attendee4 attendee;
 
         private List<HotelRequest> hotelRequestDetails;
 
@@ -118,7 +118,7 @@ public class HotelReservationDetail1 {
         /**
          * An attendee identified by an ID.
          */
-        public Builder attendee(@Nullable Attendee3 attendee) {
+        public Builder attendee(@Nullable Attendee4 attendee) {
             this.attendee = attendee;
             return this;
         }

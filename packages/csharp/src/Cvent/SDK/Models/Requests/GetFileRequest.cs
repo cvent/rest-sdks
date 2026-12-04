@@ -14,7 +14,7 @@ namespace Cvent.SDK.Models.Requests
     public class GetFileRequest
     {
         /// <summary>
-        /// The unique identifier of a file.
+        /// File ID.
         /// </summary>
         [SpeakeasyMetadata("pathParam:style=simple,explode=false,name=id")]
         public string Id { get; set; } = default!;

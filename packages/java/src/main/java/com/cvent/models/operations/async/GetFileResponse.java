@@ -33,7 +33,7 @@ public class GetFileResponse implements AsyncResponse {
     private HttpResponse<Blob> rawResponse;
 
     /**
-     * Successfully retrieved file link.
+     * Successfully retrieved the file location.
      */
     private FileWithAudit fileWithAudit;
 
@@ -77,7 +77,7 @@ public class GetFileResponse implements AsyncResponse {
     }
 
     /**
-     * Successfully retrieved file link.
+     * Successfully retrieved the file location.
      */
     public Optional<FileWithAudit> fileWithAudit() {
         return Optional.ofNullable(this.fileWithAudit);
@@ -112,7 +112,7 @@ public class GetFileResponse implements AsyncResponse {
     }
 
     /**
-     * Successfully retrieved file link.
+     * Successfully retrieved the file location.
      */
     public GetFileResponse withFileWithAudit(@Nullable FileWithAudit fileWithAudit) {
         this.fileWithAudit = fileWithAudit;
@@ -193,7 +193,7 @@ public class GetFileResponse implements AsyncResponse {
         }
 
         /**
-         * Successfully retrieved file link.
+         * Successfully retrieved the file location.
          */
         public Builder fileWithAudit(@Nullable FileWithAudit fileWithAudit) {
             this.fileWithAudit = fileWithAudit;

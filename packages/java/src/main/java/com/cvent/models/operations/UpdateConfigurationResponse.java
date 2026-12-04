@@ -32,7 +32,7 @@ public class UpdateConfigurationResponse implements Response {
     private HttpResponse<InputStream> rawResponse;
 
     /**
-     * Successfully updated the compliance configuration for the account.
+     * Successfully updated the communication compliance configuration of your account.
      */
     private CommunicationConfiguration communicationConfiguration;
 
@@ -77,7 +77,7 @@ public class UpdateConfigurationResponse implements Response {
     }
 
     /**
-     * Successfully updated the compliance configuration for the account.
+     * Successfully updated the communication compliance configuration of your account.
      */
     public Optional<CommunicationConfiguration> communicationConfiguration() {
         return Optional.ofNullable(this.communicationConfiguration);
@@ -112,7 +112,7 @@ public class UpdateConfigurationResponse implements Response {
     }
 
     /**
-     * Successfully updated the compliance configuration for the account.
+     * Successfully updated the communication compliance configuration of your account.
      */
     public UpdateConfigurationResponse withCommunicationConfiguration(
             @Nullable CommunicationConfiguration communicationConfiguration) {
@@ -194,7 +194,7 @@ public class UpdateConfigurationResponse implements Response {
         }
 
         /**
-         * Successfully updated the compliance configuration for the account.
+         * Successfully updated the communication compliance configuration of your account.
          */
         public Builder communicationConfiguration(@Nullable CommunicationConfiguration communicationConfiguration) {
             this.communicationConfiguration = communicationConfiguration;

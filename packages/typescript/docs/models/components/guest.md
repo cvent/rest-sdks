@@ -16,4 +16,4 @@ let value: Guest = {
 
 | Field                                | Type                                 | Required                             | Description                          | Example                              |
 | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ |
-| `id`                                 | *string*                             | :heavy_check_mark:                   | Unique identifier of a guest.        | 07c1cf32-a603-4736-8b77-749c3cee3107 |
+| `id`                                 | *string*                             | :heavy_check_mark:                   | Unique ID of a guest.                | 07c1cf32-a603-4736-8b77-749c3cee3107 |

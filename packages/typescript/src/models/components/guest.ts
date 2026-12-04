@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type Guest = {
   /**
-   * Unique identifier of a guest.
+   * Unique ID of a guest.
    */
   id: string;
 };

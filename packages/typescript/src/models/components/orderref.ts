@@ -13,7 +13,7 @@ import { OrderType, OrderType$inboundSchema } from "./ordertype.js";
  */
 export type OrderRef = {
   /**
-   * The unique identifier of the order.
+   * The unique ID of the order.
    */
   id?: string | undefined;
   /**

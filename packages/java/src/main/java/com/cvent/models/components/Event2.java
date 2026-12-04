@@ -18,7 +18,7 @@ import java.util.Optional;
  */
 public class Event2 {
     /**
-     * Unique identifier of the event.
+     * Unique ID of the event.
      */
     @JsonProperty("id")
     private String id;
@@ -29,7 +29,7 @@ public class Event2 {
     }
 
     /**
-     * Unique identifier of the event.
+     * Unique ID of the event.
      */
     public String id() {
         return this.id;
@@ -40,7 +40,7 @@ public class Event2 {
     }
 
     /**
-     * Unique identifier of the event.
+     * Unique ID of the event.
      */
     public Event2 withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -79,7 +79,7 @@ public class Event2 {
         }
 
         /**
-         * Unique identifier of the event.
+         * Unique ID of the event.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

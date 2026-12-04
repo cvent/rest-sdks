@@ -7,23 +7,23 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import {
-  CommunicationLogMessageJson,
-  CommunicationLogMessageJson$inboundSchema,
-} from "./communicationlogmessagejson.js";
-import { PagingJson, PagingJson$inboundSchema } from "./pagingjson.js";
+  CommunicationLogMessage,
+  CommunicationLogMessage$inboundSchema,
+} from "./communicationlogmessage.js";
+import { Paging, Paging$inboundSchema } from "./paging.js";
 
 /**
- * A single page of communication log messages
+ * A paginated list of communication log messages.
  */
 export type CommunicationLogMessagePaginatedResponse = {
   /**
    * Represents pagination information for a collection of resources.
    */
-  paging: PagingJson;
+  paging: Paging;
   /**
-   * Collection of communication log messages.
+   * The communication log messages on the current page.
    */
-  data: Array<CommunicationLogMessageJson>;
+  data: Array<CommunicationLogMessage>;
 };
 
 /** @internal */
@@ -32,8 +32,8 @@ export const CommunicationLogMessagePaginatedResponse$inboundSchema: z.ZodType<
   z.ZodTypeDef,
   unknown
 > = z.object({
-  paging: PagingJson$inboundSchema,
-  data: z.array(CommunicationLogMessageJson$inboundSchema),
+  paging: Paging$inboundSchema,
+  data: z.array(CommunicationLogMessage$inboundSchema),
 });
 
 export function communicationLogMessagePaginatedResponseFromJSON(

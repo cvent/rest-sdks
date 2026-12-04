@@ -13,12 +13,12 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// The channel object.
+    /// The channel of the chat.
     /// </summary>
     public class Channel
     {
         /// <summary>
-        /// Identifier for the channel.
+        /// The ID of the chat channel.
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; } = default!;

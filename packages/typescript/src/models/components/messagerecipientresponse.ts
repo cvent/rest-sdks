@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type MessageRecipientResponseAttendee = {
   /**
-   * Unique identifier for the attendee.
+   * Attendee ID.
    */
   id: string;
   /**
@@ -26,11 +26,11 @@ export type MessageRecipientResponseAttendee = {
 };
 
 /**
- * The channel object
+ * The channel that contains this member.
  */
-export type Channel = {
+export type MessageRecipientResponseChannel = {
   /**
-   * Identifier for the channel.
+   * Channel ID.
    */
   id: string;
 };
@@ -44,9 +44,9 @@ export type MessageRecipientResponse = {
    */
   attendee: MessageRecipientResponseAttendee;
   /**
-   * The channel object
+   * The channel that contains this member.
    */
-  channel: Channel;
+  channel: MessageRecipientResponseChannel;
 };
 
 /** @internal */
@@ -73,18 +73,21 @@ export function messageRecipientResponseAttendeeFromJSON(
 }
 
 /** @internal */
-export const Channel$inboundSchema: z.ZodType<Channel, z.ZodTypeDef, unknown> =
-  z.object({
-    id: z.string(),
-  });
+export const MessageRecipientResponseChannel$inboundSchema: z.ZodType<
+  MessageRecipientResponseChannel,
+  z.ZodTypeDef,
+  unknown
+> = z.object({
+  id: z.string(),
+});
 
-export function channelFromJSON(
+export function messageRecipientResponseChannelFromJSON(
   jsonString: string,
-): SafeParseResult<Channel, SDKValidationError> {
+): SafeParseResult<MessageRecipientResponseChannel, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => Channel$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'Channel' from JSON`,
+    (x) => MessageRecipientResponseChannel$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'MessageRecipientResponseChannel' from JSON`,
   );
 }
 
@@ -95,7 +98,7 @@ export const MessageRecipientResponse$inboundSchema: z.ZodType<
   unknown
 > = z.object({
   attendee: z.lazy(() => MessageRecipientResponseAttendee$inboundSchema),
-  channel: z.lazy(() => Channel$inboundSchema),
+  channel: z.lazy(() => MessageRecipientResponseChannel$inboundSchema),
 });
 
 export function messageRecipientResponseFromJSON(

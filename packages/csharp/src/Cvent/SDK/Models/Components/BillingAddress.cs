@@ -13,7 +13,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// Billing Address Details.
+    /// The billing address associated with a transaction.
     /// </summary>
     public class BillingAddress
     {

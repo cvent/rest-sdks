@@ -145,7 +145,7 @@ public class EventSurveyRespondent {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("event")
-    private Event5 event;
+    private Event6 event;
 
     /**
      * Associated attendee.
@@ -185,7 +185,7 @@ public class EventSurveyRespondent {
             @JsonProperty("percentageScore") @Nullable Double percentageScore,
             @JsonProperty("_links") @Nullable EventSurveyRespondentLinks links,
             @JsonProperty("sourceId") @Nullable String sourceId,
-            @JsonProperty("event") @Nullable Event5 event,
+            @JsonProperty("event") @Nullable Event6 event,
             @JsonProperty("attendee") @Nullable EventSurveyRespondentAttendee attendee,
             @JsonProperty("contact") @Nullable EventSurveyRespondentContact contact,
             @JsonProperty("surveys") @Nullable List<RespondentEventSurveyReference> surveys) {
@@ -354,7 +354,7 @@ public class EventSurveyRespondent {
     /**
      * Detail object of an event which is associated to a survey.
      */
-    public Optional<Event5> event() {
+    public Optional<Event6> event() {
         return Optional.ofNullable(this.event);
     }
 
@@ -519,7 +519,7 @@ public class EventSurveyRespondent {
     /**
      * Detail object of an event which is associated to a survey.
      */
-    public EventSurveyRespondent withEvent(@Nullable Event5 event) {
+    public EventSurveyRespondent withEvent(@Nullable Event6 event) {
         this.event = event;
         return this;
     }
@@ -679,7 +679,7 @@ public class EventSurveyRespondent {
 
         private String sourceId;
 
-        private Event5 event;
+        private Event6 event;
 
         private EventSurveyRespondentAttendee attendee;
 
@@ -827,7 +827,7 @@ public class EventSurveyRespondent {
         /**
          * Detail object of an event which is associated to a survey.
          */
-        public Builder event(@Nullable Event5 event) {
+        public Builder event(@Nullable Event6 event) {
             this.event = event;
             return this;
         }

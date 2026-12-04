@@ -15,7 +15,7 @@ import java.util.Optional;
 /**
  * OrderDetailsPaginatedResponse
  *
- * <p>The response from a request to list of orders. This includes the paging object as well.
+ * <p>The response to a request to list orders, including the paging object.
  */
 public class OrderDetailsPaginatedResponse {
     /**

@@ -9,7 +9,7 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Address5, Address5$inboundSchema } from "./address5.js";
 import { ContactLinks1, ContactLinks1$inboundSchema } from "./contactlinks1.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import {
   SponsorshipLevel,
   SponsorshipLevel$inboundSchema,
@@ -51,7 +51,7 @@ export type ExhibitorResponse = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Name of the exhibitor. The recommended maximum length is 200 characters.
    */
@@ -172,7 +172,7 @@ export const ExhibitorResponse$inboundSchema: z.ZodType<
     new Date(v)
   ).optional(),
   lastModifiedBy: z.string().optional(),
-  event: Event4$inboundSchema,
+  event: Event5$inboundSchema,
   name: z.string(),
   description: z.string().optional(),
   code: z.string().optional(),

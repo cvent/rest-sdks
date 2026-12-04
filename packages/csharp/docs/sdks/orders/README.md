@@ -41,7 +41,7 @@ GetAccountOrdersRequest req = new GetAccountOrdersRequest() {
     After = System.DateTime.Parse("2017-01-02T02:00:00Z").ToUniversalTime(),
     Before = System.DateTime.Parse("2017-01-02T02:00:00Z").ToUniversalTime(),
     Token = "0e28af57-511f-47ab-ae46-46cd1ca51a1a",
-    Filter = "filter=event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'",
+    Filter = "event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'",
 };
 
 GetAccountOrdersResponse? res = await sdk.Orders.GetAccountOrdersAsync(req);
@@ -184,7 +184,7 @@ while(res != null)
 
 ## GetAccountOrderItem
 
-Gets a order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
+Gets an order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

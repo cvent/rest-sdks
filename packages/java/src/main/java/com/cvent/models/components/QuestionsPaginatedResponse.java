@@ -28,11 +28,11 @@ public class QuestionsPaginatedResponse {
      * Collection of questions for surveys.
      */
     @JsonProperty("data")
-    private List<Question2> data;
+    private List<Question3> data;
 
     @JsonCreator
     public QuestionsPaginatedResponse(
-            @JsonProperty("paging") @Nonnull Paging paging, @JsonProperty("data") @Nonnull List<Question2> data) {
+            @JsonProperty("paging") @Nonnull Paging paging, @JsonProperty("data") @Nonnull List<Question3> data) {
         this.paging =
                 Optional.ofNullable(paging).orElseThrow(() -> new IllegalArgumentException("paging cannot be null"));
         this.data = Optional.ofNullable(data).orElseThrow(() -> new IllegalArgumentException("data cannot be null"));
@@ -48,7 +48,7 @@ public class QuestionsPaginatedResponse {
     /**
      * Collection of questions for surveys.
      */
-    public List<Question2> data() {
+    public List<Question3> data() {
         return this.data;
     }
 
@@ -67,7 +67,7 @@ public class QuestionsPaginatedResponse {
     /**
      * Collection of questions for surveys.
      */
-    public QuestionsPaginatedResponse withData(@Nonnull List<Question2> data) {
+    public QuestionsPaginatedResponse withData(@Nonnull List<Question3> data) {
         this.data = Utils.checkNotNull(data, "data");
         return this;
     }
@@ -99,7 +99,7 @@ public class QuestionsPaginatedResponse {
 
         private Paging paging;
 
-        private List<Question2> data;
+        private List<Question3> data;
 
         private Builder() {
             // force use of static builder() method
@@ -116,7 +116,7 @@ public class QuestionsPaginatedResponse {
         /**
          * Collection of questions for surveys.
          */
-        public Builder data(@Nonnull List<Question2> data) {
+        public Builder data(@Nonnull List<Question3> data) {
             this.data = Utils.checkNotNull(data, "data");
             return this;
         }

@@ -135,7 +135,7 @@ public class Survey {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("events")
-    private List<Event5> events;
+    private List<Event6> events;
 
     @JsonCreator
     public Survey(
@@ -154,7 +154,7 @@ public class Survey {
             @JsonProperty("status") @Nullable SurveyStatus status,
             @JsonProperty("type") @Nullable SurveyType type,
             @JsonProperty("activateDate") @Nullable OffsetDateTime activateDate,
-            @JsonProperty("events") @Nullable List<Event5> events) {
+            @JsonProperty("events") @Nullable List<Event6> events) {
         this.created = created;
         this.createdBy = createdBy;
         this.lastModified = lastModified;
@@ -288,7 +288,7 @@ public class Survey {
     /**
      * List of events with which this survey is linked.
      */
-    public Optional<List<Event5>> events() {
+    public Optional<List<Event6>> events() {
         return Optional.ofNullable(this.events);
     }
 
@@ -422,7 +422,7 @@ public class Survey {
     /**
      * List of events with which this survey is linked.
      */
-    public Survey withEvents(@Nullable List<Event5> events) {
+    public Survey withEvents(@Nullable List<Event6> events) {
         this.events = events;
         return this;
     }
@@ -546,7 +546,7 @@ public class Survey {
 
         private OffsetDateTime activateDate;
 
-        private List<Event5> events;
+        private List<Event6> events;
 
         private Builder() {
             // force use of static builder() method
@@ -678,7 +678,7 @@ public class Survey {
         /**
          * List of events with which this survey is linked.
          */
-        public Builder events(@Nullable List<Event5> events) {
+        public Builder events(@Nullable List<Event6> events) {
             this.events = events;
             return this;
         }

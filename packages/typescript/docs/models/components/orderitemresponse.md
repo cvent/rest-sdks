@@ -1,6 +1,6 @@
 # OrderItemResponse
 
-This is used to denote an item in the order
+An order item with its product, quantity, amount, and discount details.
 
 ## Example Usage
 
@@ -49,7 +49,10 @@ let value: OrderItemResponse = {
       name: "Other Accounts Receivable",
       code: "123445",
       description: "Other Accounts Receivable; Leg. Accounts Receivable",
-      allocationPercentage: 50,
+      allocation: {
+        type: "FixedAmount",
+        value: 25,
+      },
     },
   ],
   discounts: [

@@ -78,7 +78,7 @@ export class Transactions extends ClientSDK {
   }
 
   /**
-   * List Transaction Item
+   * Get Transaction Item
    *
    * @remarks
    * Gets a transaction item for a given transactionItemId for a given transactionId in the account. Newly created or updated transaction item records might not appear immediately in query results.

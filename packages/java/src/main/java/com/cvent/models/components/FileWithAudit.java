@@ -19,25 +19,25 @@ import java.util.Optional;
 /**
  * FileWithAudit
  *
- * <p>File object that represents a file uploaded to the platform.
+ * <p>File that was uploaded to the platform.
  */
 public class FileWithAudit {
     /**
-     * Unique Id of a file
+     * File ID.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
     /**
-     * Full Name of the file
+     * Full name of the file.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("friendlyName")
     private String friendlyName;
 
     /**
-     * Represents a link to the associated file resource.
+     * Link to the associated file.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("path")
@@ -115,21 +115,21 @@ public class FileWithAudit {
     }
 
     /**
-     * Unique Id of a file
+     * File ID.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
 
     /**
-     * Full Name of the file
+     * Full name of the file.
      */
     public Optional<String> friendlyName() {
         return Optional.ofNullable(this.friendlyName);
     }
 
     /**
-     * Represents a link to the associated file resource.
+     * Link to the associated file.
      */
     public Optional<FileLink> path() {
         return Optional.ofNullable(this.path);
@@ -187,7 +187,7 @@ public class FileWithAudit {
     }
 
     /**
-     * Unique Id of a file
+     * File ID.
      */
     public FileWithAudit withId(@Nullable String id) {
         this.id = id;
@@ -195,7 +195,7 @@ public class FileWithAudit {
     }
 
     /**
-     * Full Name of the file
+     * Full name of the file.
      */
     public FileWithAudit withFriendlyName(@Nullable String friendlyName) {
         this.friendlyName = friendlyName;
@@ -203,7 +203,7 @@ public class FileWithAudit {
     }
 
     /**
-     * Represents a link to the associated file resource.
+     * Link to the associated file.
      */
     public FileWithAudit withPath(@Nullable FileLink path) {
         this.path = path;
@@ -336,7 +336,7 @@ public class FileWithAudit {
         }
 
         /**
-         * Unique Id of a file
+         * File ID.
          */
         public Builder id(@Nullable String id) {
             this.id = id;
@@ -344,7 +344,7 @@ public class FileWithAudit {
         }
 
         /**
-         * Full Name of the file
+         * Full name of the file.
          */
         public Builder friendlyName(@Nullable String friendlyName) {
             this.friendlyName = friendlyName;
@@ -352,7 +352,7 @@ public class FileWithAudit {
         }
 
         /**
-         * Represents a link to the associated file resource.
+         * Link to the associated file.
          */
         public Builder path(@Nullable FileLink path) {
             this.path = path;

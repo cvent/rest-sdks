@@ -8,7 +8,7 @@ Link details for a webcast host.
 import { WebcastHostLink } from "@cvent/sdk/models/components";
 
 let value: WebcastHostLink = {
-  href: "https://cvent.zoom.us/j/7566652259",
+  href: "https://example.com/webcast/123",
   code: "1456ZS78",
   key: "abcd1234",
 };
@@ -16,8 +16,8 @@ let value: WebcastHostLink = {
 
 ## Fields
 
-| Field                              | Type                               | Required                           | Description                        | Example                            |
-| ---------------------------------- | ---------------------------------- | ---------------------------------- | ---------------------------------- | ---------------------------------- |
-| `href`                             | *string*                           | :heavy_minus_sign:                 | A url to the webcast.              | https://cvent.zoom.us/j/7566652259 |
-| `code`                             | *string*                           | :heavy_minus_sign:                 | Access code of webcast link.       | 1456ZS78                           |
-| `key`                              | *string*                           | :heavy_minus_sign:                 | Host key for the webcast.          | abcd1234                           |
+| Field                           | Type                            | Required                        | Description                     | Example                         |
+| ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------- |
+| `href`                          | *string*                        | :heavy_minus_sign:              | A url to the webcast.           | https://example.com/webcast/123 |
+| `code`                          | *string*                        | :heavy_minus_sign:              | Access code of webcast link.    | 1456ZS78                        |
+| `key`                           | *string*                        | :heavy_minus_sign:              | Host key for the webcast.       | abcd1234                        |

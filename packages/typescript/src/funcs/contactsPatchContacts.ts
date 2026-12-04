@@ -38,6 +38,8 @@ import { Result } from "../types/fp.js";
  * For information on updating secure contact fields, see the description of
  * [PUT Contact](#operation/updateContactById).
  *
+ * A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
+ *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */
 export function contactsPatchContacts(

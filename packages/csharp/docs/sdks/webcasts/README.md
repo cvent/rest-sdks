@@ -13,14 +13,14 @@ Webcasts are virtual or livestreaming components of your Cvent events. Use these
 * [GetWebcastById](#getwebcastbyid) - Get Webcast
 * [DeleteWebcast](#deletewebcast) - Delete Webcast
 * [UpdateWebcast](#updatewebcast) - Update Webcast
-* [CreateAttendeeLinks](#createattendeelinks) - Create Attendee Link
-* [UpdateAttendeeLinks](#updateattendeelinks) - Update Attendee Link
+* [CreateAttendeeLinks](#createattendeelinks) - Create Attendee Links
+* [UpdateAttendeeLinks](#updateattendeelinks) - Update Attendee Links
 * [~~ListWebcastAttendeeLinks~~](#listwebcastattendeelinks) - List Attendee Links :warning: **Deprecated**
 * [DeleteAttendeeLink](#deleteattendeelink) - Delete Attendee Link
 
 ## CreateWebcast
 
-Used to create a new webcast for a specific event.
+Create a webcast for a specific event using the details you provide in the request body.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -288,7 +288,7 @@ while(res != null)
 
 ## GetWebcastById
 
-Retrieve a single webcast details by ID.
+Retrieves details for the webcast you specify by ID.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -483,7 +483,7 @@ var res = await sdk.Webcasts.UpdateWebcastAsync(req);
 
 ## CreateAttendeeLinks
 
-Create attendee links in bulk for a given webcast.
+Create attendee links for the webcast you specify, using the details you provide in the request body.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -649,7 +649,7 @@ while(res != null)
 
 ## DeleteAttendeeLink
 
-Delete attendee links for webcast.
+Deletes the attendee link you specify for the webcast.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

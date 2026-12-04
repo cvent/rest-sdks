@@ -27,7 +27,7 @@ public class ExhibitorRequest {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Name of the exhibitor. The recommended maximum length is 200 characters.
@@ -166,7 +166,7 @@ public class ExhibitorRequest {
 
     @JsonCreator
     public ExhibitorRequest(
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("description") @Nullable String description,
             @JsonProperty("code") @Nullable String code,
@@ -210,7 +210,7 @@ public class ExhibitorRequest {
         this.sponsorshipLevel = sponsorshipLevel;
     }
 
-    public ExhibitorRequest(@Nonnull Event4 event, @Nonnull String name) {
+    public ExhibitorRequest(@Nonnull Event5 event, @Nonnull String name) {
         this(
                 event,
                 name,
@@ -237,7 +237,7 @@ public class ExhibitorRequest {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -384,7 +384,7 @@ public class ExhibitorRequest {
     /**
      * Associated event.
      */
-    public ExhibitorRequest withEvent(@Nonnull Event4 event) {
+    public ExhibitorRequest withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -649,7 +649,7 @@ public class ExhibitorRequest {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Event4 event;
+        private Event5 event;
 
         private String name;
 
@@ -696,7 +696,7 @@ public class ExhibitorRequest {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

@@ -54,7 +54,7 @@ public class AlternateTravelDetail {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("attendee")
-    private Attendee3 attendee;
+    private Attendee4 attendee;
 
     /**
      * ID of the entity this alternate travel belongs to. For an event attendee, this field is contact ID.
@@ -103,7 +103,7 @@ public class AlternateTravelDetail {
             @JsonProperty("createdBy") @Nullable String createdBy,
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
-            @JsonProperty("attendee") @Nullable Attendee3 attendee,
+            @JsonProperty("attendee") @Nullable Attendee4 attendee,
             @JsonProperty("requesterId") @Nullable String requesterId,
             @JsonProperty("requesterType") @Nullable RequesterType requesterType,
             @JsonProperty("travelType") @Nullable TravelType travelType,
@@ -156,7 +156,7 @@ public class AlternateTravelDetail {
     /**
      * An attendee identified by an ID.
      */
-    public Optional<Attendee3> attendee() {
+    public Optional<Attendee4> attendee() {
         return Optional.ofNullable(this.attendee);
     }
 
@@ -240,7 +240,7 @@ public class AlternateTravelDetail {
     /**
      * An attendee identified by an ID.
      */
-    public AlternateTravelDetail withAttendee(@Nullable Attendee3 attendee) {
+    public AlternateTravelDetail withAttendee(@Nullable Attendee4 attendee) {
         this.attendee = attendee;
         return this;
     }
@@ -364,7 +364,7 @@ public class AlternateTravelDetail {
 
         private String lastModifiedBy;
 
-        private Attendee3 attendee;
+        private Attendee4 attendee;
 
         private String requesterId;
 
@@ -415,7 +415,7 @@ public class AlternateTravelDetail {
         /**
          * An attendee identified by an ID.
          */
-        public Builder attendee(@Nullable Attendee3 attendee) {
+        public Builder attendee(@Nullable Attendee4 attendee) {
             this.attendee = attendee;
             return this;
         }

@@ -32,7 +32,7 @@ public class UploadFileResponse implements Response {
     private HttpResponse<InputStream> rawResponse;
 
     /**
-     * Successfully uploaded a file.
+     * Successfully uploaded the file.
      */
     private FileWithAudit fileWithAudit;
 
@@ -77,7 +77,7 @@ public class UploadFileResponse implements Response {
     }
 
     /**
-     * Successfully uploaded a file.
+     * Successfully uploaded the file.
      */
     public Optional<FileWithAudit> fileWithAudit() {
         return Optional.ofNullable(this.fileWithAudit);
@@ -112,7 +112,7 @@ public class UploadFileResponse implements Response {
     }
 
     /**
-     * Successfully uploaded a file.
+     * Successfully uploaded the file.
      */
     public UploadFileResponse withFileWithAudit(@Nullable FileWithAudit fileWithAudit) {
         this.fileWithAudit = fileWithAudit;
@@ -193,7 +193,7 @@ public class UploadFileResponse implements Response {
         }
 
         /**
-         * Successfully uploaded a file.
+         * Successfully uploaded the file.
          */
         public Builder fileWithAudit(@Nullable FileWithAudit fileWithAudit) {
             this.fileWithAudit = fileWithAudit;

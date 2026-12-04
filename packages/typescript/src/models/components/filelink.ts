@@ -8,11 +8,11 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * Represents a link to the associated file resource.
+ * Link to the associated file.
  */
 export type FileLink = {
   /**
-   * A full URL referencing the file
+   * Full URL of the file.
    */
   href: string;
 };

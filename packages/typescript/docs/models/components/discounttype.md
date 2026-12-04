@@ -1,6 +1,6 @@
 # DiscountType
 
-This is used to denote the type of discount
+The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the percentage to discount, and `FlatPrice` is the final price after discount.
 
 ## Example Usage
 

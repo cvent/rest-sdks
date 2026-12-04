@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type Attendee = {
   /**
-   * Unique identifier of the primary invitee for the current attendee's registration.
+   * Unique ID of the primary invitee for the current attendee's registration.
    */
   id: string;
 };

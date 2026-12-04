@@ -14,11 +14,11 @@ import java.util.Optional;
 /**
  * FileLink
  *
- * <p>Represents a link to the associated file resource.
+ * <p>Link to the associated file.
  */
 public class FileLink {
     /**
-     * A full URL referencing the file
+     * Full URL of the file.
      */
     @JsonProperty("href")
     private String href;
@@ -29,7 +29,7 @@ public class FileLink {
     }
 
     /**
-     * A full URL referencing the file
+     * Full URL of the file.
      */
     public String href() {
         return this.href;
@@ -40,7 +40,7 @@ public class FileLink {
     }
 
     /**
-     * A full URL referencing the file
+     * Full URL of the file.
      */
     public FileLink withHref(@Nonnull String href) {
         this.href = Utils.checkNotNull(href, "href");
@@ -79,7 +79,7 @@ public class FileLink {
         }
 
         /**
-         * A full URL referencing the file
+         * Full URL of the file.
          */
         public Builder href(@Nonnull String href) {
             this.href = Utils.checkNotNull(href, "href");

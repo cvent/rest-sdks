@@ -1,6 +1,6 @@
 # TransactionItemsPaginatedResponse
 
-The response from a request to list of transactions. This includes the paging object as well.
+The response to a request to list transaction items, including the paging object.
 
 
 ## Fields
@@ -8,4 +8,4 @@ The response from a request to list of transactions. This includes the paging ob
 | Field                                                                               | Type                                                                                | Required                                                                            | Description                                                                         |
 | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
 | `Paging`                                                                            | [Paging](../../Models/Components/Paging.md)                                         | :heavy_check_mark:                                                                  | Represents pagination information for a collection of resources.                    |
-| `Data`                                                                              | List<[TransactionItemResponse](../../Models/Components/TransactionItemResponse.md)> | :heavy_check_mark:                                                                  | Collection of transaction details.                                                  |
+| `Data`                                                                              | List<[TransactionItemResponse](../../Models/Components/TransactionItemResponse.md)> | :heavy_check_mark:                                                                  | Collection of transaction items.                                                    |

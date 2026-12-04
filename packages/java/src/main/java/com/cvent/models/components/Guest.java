@@ -18,7 +18,7 @@ import java.util.Optional;
  */
 public class Guest {
     /**
-     * Unique identifier of a guest.
+     * Unique ID of a guest.
      */
     @JsonProperty("id")
     private String id;
@@ -29,7 +29,7 @@ public class Guest {
     }
 
     /**
-     * Unique identifier of a guest.
+     * Unique ID of a guest.
      */
     public String id() {
         return this.id;
@@ -40,7 +40,7 @@ public class Guest {
     }
 
     /**
-     * Unique identifier of a guest.
+     * Unique ID of a guest.
      */
     public Guest withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -79,7 +79,7 @@ public class Guest {
         }
 
         /**
-         * Unique identifier of a guest.
+         * Unique ID of a guest.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

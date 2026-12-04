@@ -15,14 +15,14 @@ namespace Cvent.SDK.Models.Components
     using System.Collections.Generic;
 
     /// <summary>
-    /// Communication compliance settings e.g. Configure which communication types will be tracked and logged for this account.
+    /// The communication compliance configuration of an account. It sets the communication types that the communication log records.
     /// </summary>
     public class CommunicationConfiguration
     {
         /// <summary>
-        /// The list of message types that communication compliance is enabled for.
+        /// The message types that the communication log records.
         /// </summary>
         [JsonProperty("enabledMessageTypes")]
-        public List<CommunicationLogMessageTypeJson> EnabledMessageTypes { get; set; } = default!;
+        public List<CommunicationLogMessageType> EnabledMessageTypes { get; set; } = default!;
     }
 }

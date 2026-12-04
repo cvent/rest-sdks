@@ -17,11 +17,11 @@ import java.util.Optional;
 /**
  * DiscountDetail
  *
- * <p>This is used to denote the discount details
+ * <p>A discount applied to an order or order item, including its method, value, and savings.
  */
 public class DiscountDetail {
     /**
-     * A unique identifier for the discount.
+     * A unique ID for the discount.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
@@ -42,7 +42,8 @@ public class DiscountDetail {
     private String code;
 
     /**
-     * This is used to denote the type of discount
+     * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the
+     * percentage to discount, and `FlatPrice` is the final price after discount.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("type")
@@ -88,7 +89,7 @@ public class DiscountDetail {
     }
 
     /**
-     * A unique identifier for the discount.
+     * A unique ID for the discount.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
@@ -109,7 +110,8 @@ public class DiscountDetail {
     }
 
     /**
-     * This is used to denote the type of discount
+     * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the
+     * percentage to discount, and `FlatPrice` is the final price after discount.
      */
     public Optional<DiscountType> type() {
         return Optional.ofNullable(this.type);
@@ -139,7 +141,7 @@ public class DiscountDetail {
     }
 
     /**
-     * A unique identifier for the discount.
+     * A unique ID for the discount.
      */
     public DiscountDetail withId(@Nullable String id) {
         this.id = id;
@@ -163,7 +165,8 @@ public class DiscountDetail {
     }
 
     /**
-     * This is used to denote the type of discount
+     * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the
+     * percentage to discount, and `FlatPrice` is the final price after discount.
      */
     public DiscountDetail withType(@Nullable DiscountType type) {
         this.type = type;
@@ -251,7 +254,7 @@ public class DiscountDetail {
         }
 
         /**
-         * A unique identifier for the discount.
+         * A unique ID for the discount.
          */
         public Builder id(@Nullable String id) {
             this.id = id;
@@ -275,7 +278,8 @@ public class DiscountDetail {
         }
 
         /**
-         * This is used to denote the type of discount
+         * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the
+         * percentage to discount, and `FlatPrice` is the final price after discount.
          */
         public Builder type(@Nullable DiscountType type) {
             this.type = type;

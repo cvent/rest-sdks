@@ -29,7 +29,7 @@ namespace Cvent.SDK.Models.Components
         /// Sleeping room type.
         /// </summary>
         [JsonProperty("sleepingRoomType")]
-        public SleepingRoomType1? SleepingRoomType { get; set; }
+        public SleepingRoomType? SleepingRoomType { get; set; }
 
         /// <summary>
         /// Date the rooms in the room block are available.

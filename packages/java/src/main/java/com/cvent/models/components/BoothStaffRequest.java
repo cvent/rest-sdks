@@ -21,13 +21,13 @@ public class BoothStaffRequest {
      * Associated attendee.
      */
     @JsonProperty("attendee")
-    private Attendee12 attendee;
+    private Attendee2 attendee;
 
     /**
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -37,8 +37,8 @@ public class BoothStaffRequest {
 
     @JsonCreator
     public BoothStaffRequest(
-            @JsonProperty("attendee") @Nonnull Attendee12 attendee,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("attendee") @Nonnull Attendee2 attendee,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor) {
         this.attendee = Optional.ofNullable(attendee)
                 .orElseThrow(() -> new IllegalArgumentException("attendee cannot be null"));
@@ -50,14 +50,14 @@ public class BoothStaffRequest {
     /**
      * Associated attendee.
      */
-    public Attendee12 attendee() {
+    public Attendee2 attendee() {
         return this.attendee;
     }
 
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -75,7 +75,7 @@ public class BoothStaffRequest {
     /**
      * Associated attendee.
      */
-    public BoothStaffRequest withAttendee(@Nonnull Attendee12 attendee) {
+    public BoothStaffRequest withAttendee(@Nonnull Attendee2 attendee) {
         this.attendee = Utils.checkNotNull(attendee, "attendee");
         return this;
     }
@@ -83,7 +83,7 @@ public class BoothStaffRequest {
     /**
      * Associated event.
      */
-    public BoothStaffRequest withEvent(@Nonnull Event4 event) {
+    public BoothStaffRequest withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -123,9 +123,9 @@ public class BoothStaffRequest {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Attendee12 attendee;
+        private Attendee2 attendee;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -136,7 +136,7 @@ public class BoothStaffRequest {
         /**
          * Associated attendee.
          */
-        public Builder attendee(@Nonnull Attendee12 attendee) {
+        public Builder attendee(@Nonnull Attendee2 attendee) {
             this.attendee = Utils.checkNotNull(attendee, "attendee");
             return this;
         }
@@ -144,7 +144,7 @@ public class BoothStaffRequest {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

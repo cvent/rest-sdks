@@ -209,6 +209,12 @@ namespace Cvent.SDK.Models.Components
         public ProposalStatus? Status { get; set; } = Cvent.SDK.Models.Components.ProposalStatus.NotSent;
 
         /// <summary>
+        /// The system the proposal originated from. Set by the service and not accepted on input.
+        /// </summary>
+        [JsonProperty("source")]
+        public ProposalSource? Source { get; set; } = Cvent.SDK.Models.Components.ProposalSource.Cvent;
+
+        /// <summary>
         /// The version number associated with the proposal.
         /// </summary>
         [JsonProperty("version")]

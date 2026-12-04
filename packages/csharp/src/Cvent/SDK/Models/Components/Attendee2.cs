@@ -13,7 +13,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// The reference to the attendee. Contains only the ID of the attendee.
+    /// Associated attendee.
     /// </summary>
     public class Attendee2
     {

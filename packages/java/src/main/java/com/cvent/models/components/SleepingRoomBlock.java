@@ -38,7 +38,7 @@ public class SleepingRoomBlock {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("sleepingRoomType")
-    private SleepingRoomType1 sleepingRoomType;
+    private SleepingRoomType sleepingRoomType;
 
     /**
      * Date the rooms in the room block are available.
@@ -64,7 +64,7 @@ public class SleepingRoomBlock {
     @JsonCreator
     public SleepingRoomBlock(
             @JsonProperty("proposalDateType") @Nullable DateType1 proposalDateType,
-            @JsonProperty("sleepingRoomType") @Nullable SleepingRoomType1 sleepingRoomType,
+            @JsonProperty("sleepingRoomType") @Nullable SleepingRoomType sleepingRoomType,
             @JsonProperty("date") @Nullable LocalDate date,
             @JsonProperty("quantity") @Nullable Long quantity,
             @JsonProperty("rate") @Nullable Double rate) {
@@ -92,7 +92,7 @@ public class SleepingRoomBlock {
     /**
      * Sleeping room type
      */
-    public Optional<SleepingRoomType1> sleepingRoomType() {
+    public Optional<SleepingRoomType> sleepingRoomType() {
         return Optional.ofNullable(this.sleepingRoomType);
     }
 
@@ -134,7 +134,7 @@ public class SleepingRoomBlock {
     /**
      * Sleeping room type
      */
-    public SleepingRoomBlock withSleepingRoomType(@Nullable SleepingRoomType1 sleepingRoomType) {
+    public SleepingRoomBlock withSleepingRoomType(@Nullable SleepingRoomType sleepingRoomType) {
         this.sleepingRoomType = sleepingRoomType;
         return this;
     }
@@ -205,7 +205,7 @@ public class SleepingRoomBlock {
 
         private DateType1 proposalDateType;
 
-        private SleepingRoomType1 sleepingRoomType;
+        private SleepingRoomType sleepingRoomType;
 
         private LocalDate date;
 
@@ -230,7 +230,7 @@ public class SleepingRoomBlock {
         /**
          * Sleeping room type
          */
-        public Builder sleepingRoomType(@Nullable SleepingRoomType1 sleepingRoomType) {
+        public Builder sleepingRoomType(@Nullable SleepingRoomType sleepingRoomType) {
             this.sleepingRoomType = sleepingRoomType;
             return this;
         }

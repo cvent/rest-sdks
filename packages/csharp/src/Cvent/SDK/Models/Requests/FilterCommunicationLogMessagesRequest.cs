@@ -41,13 +41,15 @@ namespace Cvent.SDK.Models.Requests
         public string? Token { get; set; }
 
         /// <summary>
-        /// A filter string passed in the body of the request, narrows search results and supports the combination of logical and comparison operators.<br/>
-        /// The filter adheres to the pattern filter='field' comparisonType 'value'.<br/>
+        /// Use filter query parameters to limit results to data that matches your criteria. See<br/>
+        /// <a href="https://developers.cvent.com/docs/rest-api/reference/filters">Filters</a> for details.<br/>
         /// <br/>
-        /// There is one comparison type that can be used in filter expressions:<br/>
+        /// The filter uses the pattern filter='field' comparisonType 'value'. No logical operators are supported.<br/>
+        /// <br/>
+        /// The filter supports one comparison type:<br/>
         ///   * equal: eq<br/>
         /// <br/>
-        /// The following fields are filterable:<br/>
+        /// The filter supports these fields:<br/>
         ///   * type (eq).
         /// </summary>
         [SpeakeasyMetadata("request:mediaType=application/json")]

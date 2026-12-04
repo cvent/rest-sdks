@@ -13,12 +13,12 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// An email message.
+    /// An email message in the communication log.
     /// </summary>
     public class EmailMessage
     {
         /// <summary>
-        /// A link to a stored email message.
+        /// The link to download the stored email message.
         /// </summary>
         [JsonProperty("link")]
         public string Link { get; set; } = default!;

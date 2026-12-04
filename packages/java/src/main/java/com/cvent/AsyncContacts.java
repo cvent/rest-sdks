@@ -623,6 +623,8 @@ public class AsyncContacts {
      * the new values must be unique in your account.
      * For information on updating secure contact fields, see the description of [PUT
      * Contact](#operation/updateContactById).
+     * A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409`
+     * and error code `Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -641,6 +643,8 @@ public class AsyncContacts {
      * the new values must be unique in your account.
      * For information on updating secure contact fields, see the description of [PUT
      * Contact](#operation/updateContactById).
+     * A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409`
+     * and error code `Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -660,6 +664,8 @@ public class AsyncContacts {
      * the new values must be unique in your account.
      * For information on updating secure contact fields, see the description of [PUT
      * Contact](#operation/updateContactById).
+     * A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409`
+     * and error code `Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -686,6 +692,9 @@ public class AsyncContacts {
      * <p>For information on updating secure contact fields, see the description of
      * [PUT Contact](#operation/updateContactById).
      *
+     * <p>A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409`
+     * and error code `Conflict`.
+     *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
      * @return The async call builder
@@ -705,6 +714,9 @@ public class AsyncContacts {
      *
      * <p>For information on updating secure contact fields, see the description of
      * [PUT Contact](#operation/updateContactById).
+     *
+     * <p>A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409`
+     * and error code `Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -726,6 +738,9 @@ public class AsyncContacts {
      *
      * <p>For information on updating secure contact fields, see the description of
      * [PUT Contact](#operation/updateContactById).
+     *
+     * <p>A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409`
+     * and error code `Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1029,6 +1044,8 @@ public class AsyncContacts {
      * * nationalIdentificationNumber
      * * dateOfBirth
      *
+     * <p>A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
+     *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
      * @return The async call builder
@@ -1050,6 +1067,8 @@ public class AsyncContacts {
      * * passportNumber
      * * nationalIdentificationNumber
      * * dateOfBirth
+     *
+     * <p>A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1073,6 +1092,8 @@ public class AsyncContacts {
      * * passportNumber
      * * nationalIdentificationNumber
      * * dateOfBirth
+     *
+     * <p>A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1098,6 +1119,8 @@ public class AsyncContacts {
      * <p>For information on updating secure contact fields, see the description of
      * [PUT Contact](#operation/updateContactById).
      *
+     * <p>A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
+     *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
      * @return The async call builder
@@ -1116,6 +1139,8 @@ public class AsyncContacts {
      *
      * <p>For information on updating secure contact fields, see the description of
      * [PUT Contact](#operation/updateContactById).
+     *
+     * <p>A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1136,6 +1161,8 @@ public class AsyncContacts {
      *
      * <p>For information on updating secure contact fields, see the description of
      * [PUT Contact](#operation/updateContactById).
+     *
+     * <p>A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *

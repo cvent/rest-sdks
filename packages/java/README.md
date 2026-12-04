@@ -44,7 +44,7 @@ The samples below show how a published SDK artifact is used:
 
 Gradle:
 ```groovy
-implementation 'com.cvent:sdk:1.8.0'
+implementation 'com.cvent:sdk:1.8.1'
 ```
 
 Maven:
@@ -52,7 +52,7 @@ Maven:
 <dependency>
     <groupId>com.cvent</groupId>
     <artifactId>sdk</artifactId>
-    <version>1.8.0</version>
+    <version>1.8.1</version>
 </dependency>
 ```
 
@@ -491,13 +491,9 @@ public class Application {
 ### [Compliance](docs/sdks/compliance/README.md)
 
 * [getConfiguration](docs/sdks/compliance/README.md#getconfiguration) - Get Communication Config
-
 * [updateConfiguration](docs/sdks/compliance/README.md#updateconfiguration) - Update Communication Config
-
-* [getCommunicationLogMessages](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication
-
-* [filterCommunicationLogMessages](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication
-
+* [getCommunicationLogMessages](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication Messages
+* [filterCommunicationLogMessages](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication Messages
 
 ### [Contacts](docs/sdks/contacts/README.md)
 
@@ -617,7 +613,7 @@ public class Application {
 * [updateRegistrationType](docs/sdks/events/README.md#updateregistrationtype) - Update Event Registration Type
 * [listTaxes](docs/sdks/events/README.md#listtaxes) - List Taxes
 * [getTransactions](docs/sdks/events/README.md#gettransactions) - List Transactions
-* [postTransactions](docs/sdks/events/README.md#posttransactions) - Create Transactions
+* [postTransactions](docs/sdks/events/README.md#posttransactions) - Create Transaction
 * [getTransactionItems](docs/sdks/events/README.md#gettransactionitems) - List Transaction Items
 * [listEventUserGroups](docs/sdks/events/README.md#listeventusergroups) - List Event User Groups
 * [associateEventUserGroup](docs/sdks/events/README.md#associateeventusergroup) - Associate User Group to Event
@@ -698,7 +694,7 @@ public class Application {
 
 ### [File](docs/sdks/file/README.md)
 
-* [uploadFile](docs/sdks/file/README.md#uploadfile) - Upload a File
+* [uploadFile](docs/sdks/file/README.md#uploadfile) - Upload File
 * [getFile](docs/sdks/file/README.md#getfile) - Get File Location
 
 ### [Hooks](docs/sdks/hooks/README.md)
@@ -921,7 +917,7 @@ public class Application {
 * [getAccountTransactions](docs/sdks/transactions/README.md#getaccounttransactions) - List Account Transactions
 * [getTransaction](docs/sdks/transactions/README.md#gettransaction) - Get Transaction
 * [getAccountTransactionItems](docs/sdks/transactions/README.md#getaccounttransactionitems) - List Account Transaction Items
-* [getAccountTransactionItem](docs/sdks/transactions/README.md#getaccounttransactionitem) - List Transaction Item
+* [getAccountTransactionItem](docs/sdks/transactions/README.md#getaccounttransactionitem) - Get Transaction Item
 
 ### [TravelAccounts](docs/sdks/travelaccounts/README.md)
 
@@ -1068,8 +1064,8 @@ public class Application {
 * [getWebcastById](docs/sdks/webcasts/README.md#getwebcastbyid) - Get Webcast
 * [deleteWebcast](docs/sdks/webcasts/README.md#deletewebcast) - Delete Webcast
 * [updateWebcast](docs/sdks/webcasts/README.md#updatewebcast) - Update Webcast
-* [createAttendeeLinks](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Link
-* [updateAttendeeLinks](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Link
+* [createAttendeeLinks](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Links
+* [updateAttendeeLinks](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Links
 * [~~listWebcastAttendeeLinks~~](docs/sdks/webcasts/README.md#listwebcastattendeelinks) - List Attendee Links :warning: **Deprecated**
 * [deleteAttendeeLink](docs/sdks/webcasts/README.md#deleteattendeelink) - Delete Attendee Link
 
@@ -1419,7 +1415,7 @@ many more subclasses in the JDK platform).
 
 **Inherit from [`CventSDKError`](./src/main/java/models/errors/CventSDKError.java)**:
 * [`com.cvent.models.errors.ErrorResponse`](./src/main/java/models/errors/com.cvent.models.errors.ErrorResponse.java): Represents an error response with additional details of cascading error messages. Applicable to 18 of 538 methods.*
-* [`com.cvent.models.errors.ErrorResponse17`](./src/main/java/models/errors/com.cvent.models.errors.ErrorResponse17.java): The error response. Applicable to 11 of 538 methods.*
+* [`com.cvent.models.errors.ErrorResponse18`](./src/main/java/models/errors/com.cvent.models.errors.ErrorResponse18.java): The error response. Applicable to 11 of 538 methods.*
 * [`com.cvent.models.errors.SegmentsErrorResponse`](./src/main/java/models/errors/com.cvent.models.errors.SegmentsErrorResponse.java): Segments error response details. Status code `400`. Applicable to 2 of 538 methods.*
 * [`com.cvent.models.errors.Oauth2TokenPostResponse0Exception`](./src/main/java/models/errors/com.cvent.models.errors.Oauth2TokenPostResponse0Exception.java): A bad token response. Status code `400`. Applicable to 1 of 538 methods.*
 * [`com.cvent.models.errors.EventRoleAssignmentNotificationFailureResponseException`](./src/main/java/models/errors/com.cvent.models.errors.EventRoleAssignmentNotificationFailureResponseException.java): Standard error response for a notification failure while creating an event-role assignment. The top-level code and details[].code are the integer HTTP status code (503). Status code `503`. Applicable to 1 of 538 methods.*

@@ -7,7 +7,7 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Answer11, Answer11$inboundSchema } from "./answer11.js";
-import { Event5, Event5$inboundSchema } from "./event5.js";
+import { Event6, Event6$inboundSchema } from "./event6.js";
 import { Uuid, Uuid$inboundSchema } from "./uuid.js";
 
 /**
@@ -62,7 +62,7 @@ export type EventSurveyResponse = {
   /**
    * Detail object of an event which is associated to a survey.
    */
-  event?: Event5 | undefined;
+  event?: Event6 | undefined;
   /**
    * The reference to the related entity. Contains only the ID of the related entity.
    */
@@ -114,7 +114,7 @@ export const EventSurveyResponse$inboundSchema: z.ZodType<
   question: Uuid$inboundSchema,
   answers: z.array(Answer11$inboundSchema),
   score: z.number().optional(),
-  event: Event5$inboundSchema.optional(),
+  event: Event6$inboundSchema.optional(),
   survey: Uuid$inboundSchema.optional(),
   session: Uuid$inboundSchema.optional(),
   speaker: Uuid$inboundSchema.optional(),

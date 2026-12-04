@@ -10,7 +10,7 @@ import { OrderDetail, OrderDetail$inboundSchema } from "./orderdetail.js";
 import { Paging, Paging$inboundSchema } from "./paging.js";
 
 /**
- * The response from a request to list of orders. This includes the paging object as well.
+ * The response to a request to list orders, including the paging object.
  */
 export type OrderDetailsPaginatedResponse = {
   /**

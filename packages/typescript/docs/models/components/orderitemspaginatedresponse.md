@@ -1,6 +1,6 @@
 # OrderItemsPaginatedResponse
 
-The response from a request to list of order items. This includes the paging object as well.
+The response to a request to list order items, including the paging object.
 
 ## Example Usage
 
@@ -69,7 +69,10 @@ let value: OrderItemsPaginatedResponse = {
           name: "Other Accounts Receivable",
           code: "123445",
           description: "Other Accounts Receivable; Leg. Accounts Receivable",
-          allocationPercentage: 50,
+          allocation: {
+            type: "FixedAmount",
+            value: 25,
+          },
         },
       ],
       discounts: [

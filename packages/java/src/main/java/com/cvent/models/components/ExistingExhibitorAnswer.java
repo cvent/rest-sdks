@@ -60,7 +60,7 @@ public class ExistingExhibitorAnswer {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -87,7 +87,7 @@ public class ExistingExhibitorAnswer {
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
             @JsonProperty("question") @Nonnull Uuid question,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("answers") @Nonnull List<Answer2> answers,
             @JsonProperty("id") @Nonnull String id) {
@@ -107,7 +107,7 @@ public class ExistingExhibitorAnswer {
 
     public ExistingExhibitorAnswer(
             @Nonnull Uuid question,
-            @Nonnull Event4 event,
+            @Nonnull Event5 event,
             @Nonnull Exhibitor exhibitor,
             @Nonnull List<Answer2> answers,
             @Nonnull String id) {
@@ -152,7 +152,7 @@ public class ExistingExhibitorAnswer {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -224,7 +224,7 @@ public class ExistingExhibitorAnswer {
     /**
      * Associated event.
      */
-    public ExistingExhibitorAnswer withEvent(@Nonnull Event4 event) {
+    public ExistingExhibitorAnswer withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -316,7 +316,7 @@ public class ExistingExhibitorAnswer {
 
         private Uuid question;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -371,7 +371,7 @@ public class ExistingExhibitorAnswer {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

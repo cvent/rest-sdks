@@ -20,7 +20,7 @@ import {
 } from "./webcastlink.js";
 
 /**
- * webcast link references
+ * The join, speaker, host, and recording links associated with a webcast.
  */
 export type WebcastLinks = {
   /**

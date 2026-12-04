@@ -14,7 +14,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// webcast link references.
+    /// The join, speaker, host, and recording links associated with a webcast.
     /// </summary>
     public class WebcastLinks
     {

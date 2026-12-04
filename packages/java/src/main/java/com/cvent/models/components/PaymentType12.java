@@ -12,7 +12,7 @@ import java.util.Optional;
  * PaymentType12
  *
  * <p>Denotes the type of payment made by an attendee. Authorization: Online payment that has been
- * approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved
+ * approved by the cardholder's bank but has not been executed. Online Charge: Online payment received
  * in Cvent.
  *
  * <p>Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a

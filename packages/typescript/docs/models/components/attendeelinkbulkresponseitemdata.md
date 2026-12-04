@@ -25,7 +25,7 @@ const value: components.ExistingAttendeeLink = {
   },
   sourceId: "kBBBAAcccdddd8U==",
   join: {
-    href: "https://cvent.zoom.us/j/7566652259",
+    href: "https://example.com/webcast/123",
     code: "1456ZS78",
   },
   id: "61120b74-0905-4aaf-9343-8fc2d7e0b430",

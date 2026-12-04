@@ -41,7 +41,7 @@ Events are used to collect registrations and allow attendees to select their sch
 * [updateRegistrationType](#updateregistrationtype) - Update Event Registration Type
 * [listTaxes](#listtaxes) - List Taxes
 * [getTransactions](#gettransactions) - List Transactions
-* [postTransactions](#posttransactions) - Create Transactions
+* [postTransactions](#posttransactions) - Create Transaction
 * [getTransactionItems](#gettransactionitems) - List Transaction Items
 * [listEventUserGroups](#listeventusergroups) - List Event User Groups
 * [associateEventUserGroup](#associateeventusergroup) - Associate User Group to Event
@@ -2602,7 +2602,7 @@ run();
 
 ## getOrders
 
-Gets a paginated list of Orders in event
+Gets a paginated list of Orders in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -2705,7 +2705,7 @@ run();
 
 ## getOrderItems
 
-Gets a paginated list of Order items in event
+Gets a paginated list of Order items in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -3632,7 +3632,7 @@ run();
 
 ## getTransactions
 
-Gets a paginated list of Transactions in event
+Gets a paginated list of Transactions in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -3735,7 +3735,7 @@ run();
 
 ## postTransactions
 
-Create offline transactions for an order in your event. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
+Creates an offline transaction for an order in your event using the details provided in the request body. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -3872,7 +3872,7 @@ run();
 
 ## getTransactionItems
 
-Gets a paginated list of Transaction items in event
+Gets a paginated list of Transaction items in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

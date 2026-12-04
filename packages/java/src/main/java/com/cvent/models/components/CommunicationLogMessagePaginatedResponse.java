@@ -15,25 +15,25 @@ import java.util.Optional;
 /**
  * CommunicationLogMessagePaginatedResponse
  *
- * <p>A single page of communication log messages
+ * <p>A paginated list of communication log messages.
  */
 public class CommunicationLogMessagePaginatedResponse {
     /**
      * Represents pagination information for a collection of resources.
      */
     @JsonProperty("paging")
-    private PagingJson paging;
+    private Paging paging;
 
     /**
-     * Collection of communication log messages.
+     * The communication log messages on the current page.
      */
     @JsonProperty("data")
-    private List<CommunicationLogMessageJson> data;
+    private List<CommunicationLogMessage> data;
 
     @JsonCreator
     public CommunicationLogMessagePaginatedResponse(
-            @JsonProperty("paging") @Nonnull PagingJson paging,
-            @JsonProperty("data") @Nonnull List<CommunicationLogMessageJson> data) {
+            @JsonProperty("paging") @Nonnull Paging paging,
+            @JsonProperty("data") @Nonnull List<CommunicationLogMessage> data) {
         this.paging =
                 Optional.ofNullable(paging).orElseThrow(() -> new IllegalArgumentException("paging cannot be null"));
         this.data = Optional.ofNullable(data).orElseThrow(() -> new IllegalArgumentException("data cannot be null"));
@@ -42,14 +42,14 @@ public class CommunicationLogMessagePaginatedResponse {
     /**
      * Represents pagination information for a collection of resources.
      */
-    public PagingJson paging() {
+    public Paging paging() {
         return this.paging;
     }
 
     /**
-     * Collection of communication log messages.
+     * The communication log messages on the current page.
      */
-    public List<CommunicationLogMessageJson> data() {
+    public List<CommunicationLogMessage> data() {
         return this.data;
     }
 
@@ -60,15 +60,15 @@ public class CommunicationLogMessagePaginatedResponse {
     /**
      * Represents pagination information for a collection of resources.
      */
-    public CommunicationLogMessagePaginatedResponse withPaging(@Nonnull PagingJson paging) {
+    public CommunicationLogMessagePaginatedResponse withPaging(@Nonnull Paging paging) {
         this.paging = Utils.checkNotNull(paging, "paging");
         return this;
     }
 
     /**
-     * Collection of communication log messages.
+     * The communication log messages on the current page.
      */
-    public CommunicationLogMessagePaginatedResponse withData(@Nonnull List<CommunicationLogMessageJson> data) {
+    public CommunicationLogMessagePaginatedResponse withData(@Nonnull List<CommunicationLogMessage> data) {
         this.data = Utils.checkNotNull(data, "data");
         return this;
     }
@@ -98,9 +98,9 @@ public class CommunicationLogMessagePaginatedResponse {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private PagingJson paging;
+        private Paging paging;
 
-        private List<CommunicationLogMessageJson> data;
+        private List<CommunicationLogMessage> data;
 
         private Builder() {
             // force use of static builder() method
@@ -109,15 +109,15 @@ public class CommunicationLogMessagePaginatedResponse {
         /**
          * Represents pagination information for a collection of resources.
          */
-        public Builder paging(@Nonnull PagingJson paging) {
+        public Builder paging(@Nonnull Paging paging) {
             this.paging = Utils.checkNotNull(paging, "paging");
             return this;
         }
 
         /**
-         * Collection of communication log messages.
+         * The communication log messages on the current page.
          */
-        public Builder data(@Nonnull List<CommunicationLogMessageJson> data) {
+        public Builder data(@Nonnull List<CommunicationLogMessage> data) {
             this.data = Utils.checkNotNull(data, "data");
             return this;
         }

@@ -25,7 +25,7 @@ public class AirReservationDetail1 {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("attendee")
-    private Attendee3 attendee;
+    private Attendee4 attendee;
 
     /**
      * List of all air request by attendee and its guest.
@@ -36,7 +36,7 @@ public class AirReservationDetail1 {
 
     @JsonCreator
     public AirReservationDetail1(
-            @JsonProperty("attendee") @Nullable Attendee3 attendee,
+            @JsonProperty("attendee") @Nullable Attendee4 attendee,
             @JsonProperty("airRequestDetails") @Nullable List<AirRequest> airRequestDetails) {
         this.attendee = attendee;
         this.airRequestDetails = airRequestDetails;
@@ -49,7 +49,7 @@ public class AirReservationDetail1 {
     /**
      * An attendee identified by an ID.
      */
-    public Optional<Attendee3> attendee() {
+    public Optional<Attendee4> attendee() {
         return Optional.ofNullable(this.attendee);
     }
 
@@ -67,7 +67,7 @@ public class AirReservationDetail1 {
     /**
      * An attendee identified by an ID.
      */
-    public AirReservationDetail1 withAttendee(@Nullable Attendee3 attendee) {
+    public AirReservationDetail1 withAttendee(@Nullable Attendee4 attendee) {
         this.attendee = attendee;
         return this;
     }
@@ -107,7 +107,7 @@ public class AirReservationDetail1 {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Attendee3 attendee;
+        private Attendee4 attendee;
 
         private List<AirRequest> airRequestDetails;
 
@@ -118,7 +118,7 @@ public class AirReservationDetail1 {
         /**
          * An attendee identified by an ID.
          */
-        public Builder attendee(@Nullable Attendee3 attendee) {
+        public Builder attendee(@Nullable Attendee4 attendee) {
             this.attendee = attendee;
             return this;
         }

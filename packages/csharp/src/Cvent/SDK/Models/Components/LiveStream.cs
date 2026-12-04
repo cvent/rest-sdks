@@ -14,7 +14,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// A webcast Live Stream.
+    /// Live stream details, including its status, session, and recording.
     /// </summary>
     public class LiveStream
     {

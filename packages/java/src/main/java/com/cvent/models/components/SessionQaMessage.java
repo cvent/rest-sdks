@@ -14,37 +14,37 @@ import java.util.Optional;
 /**
  * SessionQaMessage
  *
- * <p>A session question answer message
+ * <p>A session question and answer (Q&amp;A) message in the communication log.
  */
 public class SessionQaMessage {
     /**
-     * The user action that just occurred.
-     * `question.asked` - A question was asked.
-     * `question.upvoted` - A question was upvoted.
-     * `question.statusUpdated` - The status of a question was updated.
-     * `question.answered` - Either question was answered or the earlier provided answer was updated.
-     * `answer.deleted` - An answer was deleted.
+     * The action that the attendee performed on the question.
+     * `question.asked`: The attendee asked a question.
+     * `question.upvoted`: The attendee upvoted a question.
+     * `question.statusUpdated`: The status of a question changed.
+     * `question.answered`: A question got an answer, or its answer changed.
+     * `answer.deleted`: An answer was deleted.
      */
     @JsonProperty("actionType")
-    private SessionQaActionTypeJson actionType;
+    private SessionQaActionType actionType;
 
     /**
-     * Attendee details
+     * The attendee who performed the action.
      */
     @JsonProperty("attendee")
-    private AttendeeJson attendee;
+    private Attendee13 attendee;
 
     /**
-     * Question details
+     * A question that an attendee asked in a session.
      */
     @JsonProperty("question")
-    private QuestionJson question;
+    private Question1 question;
 
     @JsonCreator
     public SessionQaMessage(
-            @JsonProperty("actionType") @Nonnull SessionQaActionTypeJson actionType,
-            @JsonProperty("attendee") @Nonnull AttendeeJson attendee,
-            @JsonProperty("question") @Nonnull QuestionJson question) {
+            @JsonProperty("actionType") @Nonnull SessionQaActionType actionType,
+            @JsonProperty("attendee") @Nonnull Attendee13 attendee,
+            @JsonProperty("question") @Nonnull Question1 question) {
         this.actionType = Optional.ofNullable(actionType)
                 .orElseThrow(() -> new IllegalArgumentException("actionType cannot be null"));
         this.attendee = Optional.ofNullable(attendee)
@@ -54,28 +54,28 @@ public class SessionQaMessage {
     }
 
     /**
-     * The user action that just occurred.
-     * `question.asked` - A question was asked.
-     * `question.upvoted` - A question was upvoted.
-     * `question.statusUpdated` - The status of a question was updated.
-     * `question.answered` - Either question was answered or the earlier provided answer was updated.
-     * `answer.deleted` - An answer was deleted.
+     * The action that the attendee performed on the question.
+     * `question.asked`: The attendee asked a question.
+     * `question.upvoted`: The attendee upvoted a question.
+     * `question.statusUpdated`: The status of a question changed.
+     * `question.answered`: A question got an answer, or its answer changed.
+     * `answer.deleted`: An answer was deleted.
      */
-    public SessionQaActionTypeJson actionType() {
+    public SessionQaActionType actionType() {
         return this.actionType;
     }
 
     /**
-     * Attendee details
+     * The attendee who performed the action.
      */
-    public AttendeeJson attendee() {
+    public Attendee13 attendee() {
         return this.attendee;
     }
 
     /**
-     * Question details
+     * A question that an attendee asked in a session.
      */
-    public QuestionJson question() {
+    public Question1 question() {
         return this.question;
     }
 
@@ -84,30 +84,30 @@ public class SessionQaMessage {
     }
 
     /**
-     * The user action that just occurred.
-     * `question.asked` - A question was asked.
-     * `question.upvoted` - A question was upvoted.
-     * `question.statusUpdated` - The status of a question was updated.
-     * `question.answered` - Either question was answered or the earlier provided answer was updated.
-     * `answer.deleted` - An answer was deleted.
+     * The action that the attendee performed on the question.
+     * `question.asked`: The attendee asked a question.
+     * `question.upvoted`: The attendee upvoted a question.
+     * `question.statusUpdated`: The status of a question changed.
+     * `question.answered`: A question got an answer, or its answer changed.
+     * `answer.deleted`: An answer was deleted.
      */
-    public SessionQaMessage withActionType(@Nonnull SessionQaActionTypeJson actionType) {
+    public SessionQaMessage withActionType(@Nonnull SessionQaActionType actionType) {
         this.actionType = Utils.checkNotNull(actionType, "actionType");
         return this;
     }
 
     /**
-     * Attendee details
+     * The attendee who performed the action.
      */
-    public SessionQaMessage withAttendee(@Nonnull AttendeeJson attendee) {
+    public SessionQaMessage withAttendee(@Nonnull Attendee13 attendee) {
         this.attendee = Utils.checkNotNull(attendee, "attendee");
         return this;
     }
 
     /**
-     * Question details
+     * A question that an attendee asked in a session.
      */
-    public SessionQaMessage withQuestion(@Nonnull QuestionJson question) {
+    public SessionQaMessage withQuestion(@Nonnull Question1 question) {
         this.question = Utils.checkNotNull(question, "question");
         return this;
     }
@@ -140,41 +140,41 @@ public class SessionQaMessage {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private SessionQaActionTypeJson actionType;
+        private SessionQaActionType actionType;
 
-        private AttendeeJson attendee;
+        private Attendee13 attendee;
 
-        private QuestionJson question;
+        private Question1 question;
 
         private Builder() {
             // force use of static builder() method
         }
 
         /**
-         * The user action that just occurred.
-         * `question.asked` - A question was asked.
-         * `question.upvoted` - A question was upvoted.
-         * `question.statusUpdated` - The status of a question was updated.
-         * `question.answered` - Either question was answered or the earlier provided answer was updated.
-         * `answer.deleted` - An answer was deleted.
+         * The action that the attendee performed on the question.
+         * `question.asked`: The attendee asked a question.
+         * `question.upvoted`: The attendee upvoted a question.
+         * `question.statusUpdated`: The status of a question changed.
+         * `question.answered`: A question got an answer, or its answer changed.
+         * `answer.deleted`: An answer was deleted.
          */
-        public Builder actionType(@Nonnull SessionQaActionTypeJson actionType) {
+        public Builder actionType(@Nonnull SessionQaActionType actionType) {
             this.actionType = Utils.checkNotNull(actionType, "actionType");
             return this;
         }
 
         /**
-         * Attendee details
+         * The attendee who performed the action.
          */
-        public Builder attendee(@Nonnull AttendeeJson attendee) {
+        public Builder attendee(@Nonnull Attendee13 attendee) {
             this.attendee = Utils.checkNotNull(attendee, "attendee");
             return this;
         }
 
         /**
-         * Question details
+         * A question that an attendee asked in a session.
          */
-        public Builder question(@Nonnull QuestionJson question) {
+        public Builder question(@Nonnull Question1 question) {
             this.question = Utils.checkNotNull(question, "question");
             return this;
         }

@@ -14,6 +14,6 @@ let value: LiveStreamSession = {
 
 ## Fields
 
-| Field                                           | Type                                            | Required                                        | Description                                     | Example                                         |
-| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
-| `id`                                            | *string*                                        | :heavy_minus_sign:                              | An identifier for the current streaming session | st-1A2b3c4D5e6F78ghij9Klmn                      |
+| Field                                    | Type                                     | Required                                 | Description                              | Example                                  |
+| ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- | ---------------------------------------- |
+| `id`                                     | *string*                                 | :heavy_minus_sign:                       | The ID of the current streaming session. | st-1A2b3c4D5e6F78ghij9Klmn               |

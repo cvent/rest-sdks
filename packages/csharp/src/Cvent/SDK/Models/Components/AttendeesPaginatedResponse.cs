@@ -29,6 +29,6 @@ namespace Cvent.SDK.Models.Components
         /// Collection of attendees who have redeemed the voucher.
         /// </summary>
         [JsonProperty("data")]
-        public List<Attendee2> Data { get; set; } = default!;
+        public List<Attendee3> Data { get; set; } = default!;
     }
 }

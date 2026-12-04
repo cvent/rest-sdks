@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type Event2 = {
   /**
-   * Unique identifier of the event.
+   * Unique ID of the event.
    */
   id: string;
 };

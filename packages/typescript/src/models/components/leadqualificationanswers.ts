@@ -7,7 +7,7 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Answer12, Answer12$inboundSchema } from "./answer12.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import { Exhibitor, Exhibitor$inboundSchema } from "./exhibitor.js";
 import { Lead2, Lead2$inboundSchema } from "./lead2.js";
 import { Uuid, Uuid$inboundSchema } from "./uuid.js";
@@ -43,7 +43,7 @@ export type LeadQualificationAnswers = {
   /**
    * Associated event.
    */
-  event?: Event4 | undefined;
+  event?: Event5 | undefined;
   /**
    * Associated exhibitor.
    */
@@ -73,7 +73,7 @@ export const LeadQualificationAnswers$inboundSchema: z.ZodType<
   lastModifiedBy: z.string().optional(),
   id: z.string().optional(),
   question: Uuid$inboundSchema.optional(),
-  event: Event4$inboundSchema.optional(),
+  event: Event5$inboundSchema.optional(),
   exhibitor: Exhibitor$inboundSchema.optional(),
   lead: Lead2$inboundSchema.optional(),
   answers: z.array(Answer12$inboundSchema).optional(),

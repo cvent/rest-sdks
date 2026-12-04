@@ -327,13 +327,9 @@ run();
 ### [Compliance](docs/sdks/compliance/README.md)
 
 * [getConfiguration](docs/sdks/compliance/README.md#getconfiguration) - Get Communication Config
-
 * [updateConfiguration](docs/sdks/compliance/README.md#updateconfiguration) - Update Communication Config
-
-* [getCommunicationLogMessages](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication
-
-* [filterCommunicationLogMessages](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication
-
+* [getCommunicationLogMessages](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication Messages
+* [filterCommunicationLogMessages](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication Messages
 
 ### [Contacts](docs/sdks/contacts/README.md)
 
@@ -453,7 +449,7 @@ run();
 * [updateRegistrationType](docs/sdks/events/README.md#updateregistrationtype) - Update Event Registration Type
 * [listTaxes](docs/sdks/events/README.md#listtaxes) - List Taxes
 * [getTransactions](docs/sdks/events/README.md#gettransactions) - List Transactions
-* [postTransactions](docs/sdks/events/README.md#posttransactions) - Create Transactions
+* [postTransactions](docs/sdks/events/README.md#posttransactions) - Create Transaction
 * [getTransactionItems](docs/sdks/events/README.md#gettransactionitems) - List Transaction Items
 * [listEventUserGroups](docs/sdks/events/README.md#listeventusergroups) - List Event User Groups
 * [associateEventUserGroup](docs/sdks/events/README.md#associateeventusergroup) - Associate User Group to Event
@@ -534,7 +530,7 @@ run();
 
 ### [File](docs/sdks/file/README.md)
 
-* [uploadFile](docs/sdks/file/README.md#uploadfile) - Upload a File
+* [uploadFile](docs/sdks/file/README.md#uploadfile) - Upload File
 * [getFile](docs/sdks/file/README.md#getfile) - Get File Location
 
 ### [Hooks](docs/sdks/hooks/README.md)
@@ -757,7 +753,7 @@ run();
 * [getAccountTransactions](docs/sdks/transactions/README.md#getaccounttransactions) - List Account Transactions
 * [getTransaction](docs/sdks/transactions/README.md#gettransaction) - Get Transaction
 * [getAccountTransactionItems](docs/sdks/transactions/README.md#getaccounttransactionitems) - List Account Transaction Items
-* [getAccountTransactionItem](docs/sdks/transactions/README.md#getaccounttransactionitem) - List Transaction Item
+* [getAccountTransactionItem](docs/sdks/transactions/README.md#getaccounttransactionitem) - Get Transaction Item
 
 ### [TravelAccounts](docs/sdks/travelaccounts/README.md)
 
@@ -904,8 +900,8 @@ run();
 * [getWebcastById](docs/sdks/webcasts/README.md#getwebcastbyid) - Get Webcast
 * [deleteWebcast](docs/sdks/webcasts/README.md#deletewebcast) - Delete Webcast
 * [updateWebcast](docs/sdks/webcasts/README.md#updatewebcast) - Update Webcast
-* [createAttendeeLinks](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Link
-* [updateAttendeeLinks](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Link
+* [createAttendeeLinks](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Links
+* [updateAttendeeLinks](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Links
 * [~~listWebcastAttendeeLinks~~](docs/sdks/webcasts/README.md#listwebcastattendeelinks) - List Attendee Links :warning: **Deprecated**
 * [deleteAttendeeLink](docs/sdks/webcasts/README.md#deleteattendeelink) - Delete Attendee Link
 
@@ -1022,14 +1018,10 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`campaignsGetEmarketingEmailStatus`](docs/sdks/campaigns/README.md#getemarketingemailstatus) - List Emarketing Email Status
 - [`campaignsSendEMarketingEmails`](docs/sdks/campaigns/README.md#sendemarketingemails) - Send Email To Recipients
 - [`cardTokensCreateCardTokens`](docs/sdks/cardtokens/README.md#createcardtokens) - Create a Credit Card Token
-- [`complianceFilterCommunicationLogMessages`](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication
-
-- [`complianceGetCommunicationLogMessages`](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication
-
+- [`complianceFilterCommunicationLogMessages`](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication Messages
+- [`complianceGetCommunicationLogMessages`](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication Messages
 - [`complianceGetConfiguration`](docs/sdks/compliance/README.md#getconfiguration) - Get Communication Config
-
 - [`complianceUpdateConfiguration`](docs/sdks/compliance/README.md#updateconfiguration) - Update Communication Config
-
 - [`contactsAddContactToContactGroup`](docs/sdks/contacts/README.md#addcontacttocontactgroup) - Add Contact To Group
 - [`contactsAssignContactProfileImage`](docs/sdks/contacts/README.md#assigncontactprofileimage) - Assign Contact Profile Picture
 - [`contactsCreateContactGroup`](docs/sdks/contacts/README.md#createcontactgroup) - Create Contact Group
@@ -1128,7 +1120,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`eventsListTaxes`](docs/sdks/events/README.md#listtaxes) - List Taxes
 - [`eventsPlusHubGetHubMembers`](docs/sdks/eventsplushub/README.md#gethubmembers) - Get Events+ Hub Members
 - [`eventsPlusHubListHubs`](docs/sdks/eventsplushub/README.md#listhubs) - List Events+ Hubs
-- [`eventsPostTransactions`](docs/sdks/events/README.md#posttransactions) - Create Transactions
+- [`eventsPostTransactions`](docs/sdks/events/README.md#posttransactions) - Create Transaction
 - [`eventsSendEventEmails`](docs/sdks/events/README.md#sendeventemails) - Send Email To Attendees
 - [`eventsSessionCheckIn`](docs/sdks/events/README.md#sessioncheckin) - Session Check-In
 - [`eventsUpdateEvent`](docs/sdks/events/README.md#updateevent) - Update Event
@@ -1188,7 +1180,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`exhibitorUpdateExhibitorLogo`](docs/sdks/exhibitor/README.md#updateexhibitorlogo) - Assign Exhibitor Logo Image
 - [`exhibitorUpdateRegistrationPack`](docs/sdks/exhibitor/README.md#updateregistrationpack) - Update Registration Pack
 - [`fileGetFile`](docs/sdks/file/README.md#getfile) - Get File Location
-- [`fileUploadFile`](docs/sdks/file/README.md#uploadfile) - Upload a File
+- [`fileUploadFile`](docs/sdks/file/README.md#uploadfile) - Upload File
 - [`hooksCreateContactHook`](docs/sdks/hooks/README.md#createcontacthook) - Create Contact Hook
 - [`hooksDeleteContactHook`](docs/sdks/hooks/README.md#deletecontacthook) - Delete Contact Hook
 - [`hooksListContactHooks`](docs/sdks/hooks/README.md#listcontacthooks) - List Contact Hooks
@@ -1351,7 +1343,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`surveysUpdateEventSurveyRespondent`](docs/sdks/surveys/README.md#updateeventsurveyrespondent) - Update Event Survey Respondent
 - [`surveysUpdateStandardSurveyRespondent`](docs/sdks/surveys/README.md#updatestandardsurveyrespondent) - Update Stdl. Survey Respondent
 - [`surveysUpdateStandardSurveyResponses`](docs/sdks/surveys/README.md#updatestandardsurveyresponses) - Update Stdl. Survey Responses
-- [`transactionsGetAccountTransactionItem`](docs/sdks/transactions/README.md#getaccounttransactionitem) - List Transaction Item
+- [`transactionsGetAccountTransactionItem`](docs/sdks/transactions/README.md#getaccounttransactionitem) - Get Transaction Item
 - [`transactionsGetAccountTransactionItems`](docs/sdks/transactions/README.md#getaccounttransactionitems) - List Account Transaction Items
 - [`transactionsGetAccountTransactions`](docs/sdks/transactions/README.md#getaccounttransactions) - List Account Transactions
 - [`transactionsGetTransaction`](docs/sdks/transactions/README.md#gettransaction) - Get Transaction
@@ -1455,7 +1447,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`videoListVideos`](docs/sdks/video/README.md#listvideos) - List Videos
 - [`videoListVideoTextTracks`](docs/sdks/video/README.md#listvideotexttracks) - List Text Tracks
 - [`videoUpdateTextTrack`](docs/sdks/video/README.md#updatetexttrack) - Update Text Track
-- [`webcastsCreateAttendeeLinks`](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Link
+- [`webcastsCreateAttendeeLinks`](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Links
 - [`webcastsCreateWebcast`](docs/sdks/webcasts/README.md#createwebcast) - Create Webcast
 - [`webcastsDeleteAttendeeLink`](docs/sdks/webcasts/README.md#deleteattendeelink) - Delete Attendee Link
 - [`webcastsDeleteWebcast`](docs/sdks/webcasts/README.md#deletewebcast) - Delete Webcast
@@ -1463,7 +1455,7 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`webcastsListAttendeeLinks`](docs/sdks/webcasts/README.md#listattendeelinks) - List Attendee Links
 - [`webcastsListPlayers`](docs/sdks/webcasts/README.md#listplayers) - List Players
 - [`webcastsListWebcasts`](docs/sdks/webcasts/README.md#listwebcasts) - List Webcasts
-- [`webcastsUpdateAttendeeLinks`](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Link
+- [`webcastsUpdateAttendeeLinks`](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Links
 - [`webcastsUpdateWebcast`](docs/sdks/webcasts/README.md#updatewebcast) - Update Webcast
 - ~~[`emailsGetEmailStatus`](docs/sdks/emails/README.md#getemailstatus)~~ - List Email Status :warning: **Deprecated**
 - ~~[`leadsGetEliteratureRequests`](docs/sdks/leads/README.md#geteliteraturerequests)~~ - List E-literature Requests :warning: **Deprecated**
@@ -1726,7 +1718,7 @@ run();
 
 **Inherit from [`CventSDKError`](./src/models/errors/cventsdkerror.ts)**:
 * [`ErrorResponse`](./src/models/errors/errorresponse.ts): Represents an error response with additional details of cascading error messages. Applicable to 18 of 538 methods.*
-* [`ErrorResponse17`](./src/models/errors/errorresponse17.ts): The error response. Applicable to 11 of 538 methods.*
+* [`ErrorResponse18`](./src/models/errors/errorresponse18.ts): The error response. Applicable to 11 of 538 methods.*
 * [`SegmentsErrorResponse`](./src/models/errors/segmentserrorresponse.ts): Segments error response details. Status code `400`. Applicable to 2 of 538 methods.*
 * [`Oauth2TokenPostResponse0Error`](./src/models/errors/oauth2tokenpostresponse0error.ts): A bad token response. Status code `400`. Applicable to 1 of 538 methods.*
 * [`EventRoleAssignmentNotificationFailureResponseError`](./src/models/errors/eventroleassignmentnotificationfailureresponseerror.ts): Standard error response for a notification failure while creating an event-role assignment. The top-level code and details[].code are the integer HTTP status code (503). Status code `503`. Applicable to 1 of 538 methods.*

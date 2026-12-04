@@ -78,7 +78,7 @@ public class ExistingPlayer {
     private String password;
 
     /**
-     * A webcast Live Stream.
+     * Live stream details, including its status, session, and recording.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("stream")
@@ -222,7 +222,7 @@ public class ExistingPlayer {
     }
 
     /**
-     * A webcast Live Stream.
+     * Live stream details, including its status, session, and recording.
      */
     public Optional<LiveStream> stream() {
         return Optional.ofNullable(this.stream);
@@ -340,7 +340,7 @@ public class ExistingPlayer {
     }
 
     /**
-     * A webcast Live Stream.
+     * Live stream details, including its status, session, and recording.
      */
     public ExistingPlayer withStream(@Nullable LiveStream stream) {
         this.stream = stream;
@@ -580,7 +580,7 @@ public class ExistingPlayer {
         }
 
         /**
-         * A webcast Live Stream.
+         * Live stream details, including its status, session, and recording.
          */
         public Builder stream(@Nullable LiveStream stream) {
             this.stream = stream;

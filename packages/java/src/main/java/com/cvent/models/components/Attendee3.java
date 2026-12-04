@@ -5,10 +5,8 @@ package com.cvent.models.components;
 
 import com.cvent.utils.Utils;
 import com.fasterxml.jackson.annotation.JsonCreator;
-import com.fasterxml.jackson.annotation.JsonInclude;
-import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import jakarta.annotation.Nullable;
+import jakarta.annotation.Nonnull;
 import java.lang.Override;
 import java.lang.String;
 import java.util.Optional;
@@ -16,30 +14,25 @@ import java.util.Optional;
 /**
  * Attendee3
  *
- * <p>An attendee identified by an ID.
+ * <p>The reference to the attendee. Contains only the ID of the attendee.
  */
 public class Attendee3 {
     /**
-     * A string that has to be a format matching the industry standard uuid
+     * Attendee ID.
      */
-    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
     @JsonCreator
-    public Attendee3(@JsonProperty("id") @Nullable String id) {
-        this.id = id;
-    }
-
-    public Attendee3() {
-        this(null);
+    public Attendee3(@JsonProperty("id") @Nonnull String id) {
+        this.id = Optional.ofNullable(id).orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
     }
 
     /**
-     * A string that has to be a format matching the industry standard uuid
+     * Attendee ID.
      */
-    public Optional<String> id() {
-        return Optional.ofNullable(this.id);
+    public String id() {
+        return this.id;
     }
 
     public static Builder builder() {
@@ -47,10 +40,10 @@ public class Attendee3 {
     }
 
     /**
-     * A string that has to be a format matching the industry standard uuid
+     * Attendee ID.
      */
-    public Attendee3 withId(@Nullable String id) {
-        this.id = id;
+    public Attendee3 withId(@Nonnull String id) {
+        this.id = Utils.checkNotNull(id, "id");
         return this;
     }
 
@@ -86,10 +79,10 @@ public class Attendee3 {
         }
 
         /**
-         * A string that has to be a format matching the industry standard uuid
+         * Attendee ID.
          */
-        public Builder id(@Nullable String id) {
-            this.id = id;
+        public Builder id(@Nonnull String id) {
+            this.id = Utils.checkNotNull(id, "id");
             return this;
         }
 

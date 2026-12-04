@@ -25,7 +25,7 @@ public class QuestionResponse {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("question")
-    private Question3 question;
+    private Question4 question;
 
     /**
      * List of answers.
@@ -36,7 +36,7 @@ public class QuestionResponse {
 
     @JsonCreator
     public QuestionResponse(
-            @JsonProperty("question") @Nullable Question3 question,
+            @JsonProperty("question") @Nullable Question4 question,
             @JsonProperty("answers") @Nullable List<Answer3> answers) {
         this.question = question;
         this.answers = answers;
@@ -49,7 +49,7 @@ public class QuestionResponse {
     /**
      * The question that was answered.
      */
-    public Optional<Question3> question() {
+    public Optional<Question4> question() {
         return Optional.ofNullable(this.question);
     }
 
@@ -67,7 +67,7 @@ public class QuestionResponse {
     /**
      * The question that was answered.
      */
-    public QuestionResponse withQuestion(@Nullable Question3 question) {
+    public QuestionResponse withQuestion(@Nullable Question4 question) {
         this.question = question;
         return this;
     }
@@ -106,7 +106,7 @@ public class QuestionResponse {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Question3 question;
+        private Question4 question;
 
         private List<Answer3> answers;
 
@@ -117,7 +117,7 @@ public class QuestionResponse {
         /**
          * The question that was answered.
          */
-        public Builder question(@Nullable Question3 question) {
+        public Builder question(@Nullable Question4 question) {
             this.question = question;
             return this;
         }

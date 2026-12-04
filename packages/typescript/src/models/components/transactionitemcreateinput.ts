@@ -10,7 +10,7 @@ import {
 } from "./productorderiteminput.js";
 
 /**
- * The item in the created transaction.
+ * A product and amount to include in a transaction.
  */
 export type TransactionItemCreateInput = {
   /**
@@ -18,7 +18,7 @@ export type TransactionItemCreateInput = {
    */
   product?: ProductOrderItemInput | undefined;
   /**
-   * Amount of the overall transaction you're allotting to the specified product. This amount is in the same currency used by the event.
+   * Amount of the transaction allocated to the specified product, in the event's currency.
    */
   amount?: number | undefined;
 };

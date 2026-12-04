@@ -17,63 +17,65 @@ import java.util.Optional;
 /**
  * ChatMessage
  *
- * <p>A chat message
+ * <p>A chat message in the communication log.
  */
 public class ChatMessage {
     /**
-     * The user action that just occurred
+     * The action that the attendee performed in the chat.
      */
     @JsonProperty("actionType")
-    private ChatActionTypeJson actionType;
+    private ChatActionType actionType;
 
     /**
-     * The chat type
+     * The type of the chat. `session`: A session chat. `exhibitor`: An exhibitor chat.
+     *
+     * <p>`discussion`: A text discussion. `attendee`: A 1:1 attendee message. `group`: A group message.
      */
     @JsonProperty("chatType")
-    private ChatTypeJson chatType;
+    private ChatType chatType;
 
     /**
-     * Attendee details
+     * The attendee who performed the action.
      */
     @JsonProperty("attendee")
-    private AttendeeJson attendee;
+    private Attendee13 attendee;
 
     /**
-     * Chat message details such as the ID of this message
+     * The details of a chat message, such as its ID and its content.
      */
     @JsonProperty("message")
-    private ChatMessageDetailsJson message;
+    private ChatMessageDetails message;
 
     /**
-     * Chat message details such as the ID of this message
+     * The details of a chat message, such as its ID and its content.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("parentMessage")
-    private ChatMessageDetailsJson parentMessage;
+    private ChatMessageDetails parentMessage;
 
     /**
-     * A reaction to a message
+     * A reaction to a chat message.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("reaction")
-    private ChatReactionJson reaction;
+    private ChatReaction reaction;
 
     /**
-     * The channel details associated with the chat.
+     * The channel of the chat.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("channel")
-    private ChannelJson channel;
+    private Channel channel;
 
     @JsonCreator
     public ChatMessage(
-            @JsonProperty("actionType") @Nonnull ChatActionTypeJson actionType,
-            @JsonProperty("chatType") @Nonnull ChatTypeJson chatType,
-            @JsonProperty("attendee") @Nonnull AttendeeJson attendee,
-            @JsonProperty("message") @Nonnull ChatMessageDetailsJson message,
-            @JsonProperty("parentMessage") @Nullable ChatMessageDetailsJson parentMessage,
-            @JsonProperty("reaction") @Nullable ChatReactionJson reaction,
-            @JsonProperty("channel") @Nullable ChannelJson channel) {
+            @JsonProperty("actionType") @Nonnull ChatActionType actionType,
+            @JsonProperty("chatType") @Nonnull ChatType chatType,
+            @JsonProperty("attendee") @Nonnull Attendee13 attendee,
+            @JsonProperty("message") @Nonnull ChatMessageDetails message,
+            @JsonProperty("parentMessage") @Nullable ChatMessageDetails parentMessage,
+            @JsonProperty("reaction") @Nullable ChatReaction reaction,
+            @JsonProperty("channel") @Nullable Channel channel) {
         this.actionType = Optional.ofNullable(actionType)
                 .orElseThrow(() -> new IllegalArgumentException("actionType cannot be null"));
         this.chatType = Optional.ofNullable(chatType)
@@ -88,59 +90,61 @@ public class ChatMessage {
     }
 
     public ChatMessage(
-            @Nonnull ChatActionTypeJson actionType,
-            @Nonnull ChatTypeJson chatType,
-            @Nonnull AttendeeJson attendee,
-            @Nonnull ChatMessageDetailsJson message) {
+            @Nonnull ChatActionType actionType,
+            @Nonnull ChatType chatType,
+            @Nonnull Attendee13 attendee,
+            @Nonnull ChatMessageDetails message) {
         this(actionType, chatType, attendee, message, null, null, null);
     }
 
     /**
-     * The user action that just occurred
+     * The action that the attendee performed in the chat.
      */
-    public ChatActionTypeJson actionType() {
+    public ChatActionType actionType() {
         return this.actionType;
     }
 
     /**
-     * The chat type
+     * The type of the chat. `session`: A session chat. `exhibitor`: An exhibitor chat.
+     *
+     * <p>`discussion`: A text discussion. `attendee`: A 1:1 attendee message. `group`: A group message.
      */
-    public ChatTypeJson chatType() {
+    public ChatType chatType() {
         return this.chatType;
     }
 
     /**
-     * Attendee details
+     * The attendee who performed the action.
      */
-    public AttendeeJson attendee() {
+    public Attendee13 attendee() {
         return this.attendee;
     }
 
     /**
-     * Chat message details such as the ID of this message
+     * The details of a chat message, such as its ID and its content.
      */
-    public ChatMessageDetailsJson message() {
+    public ChatMessageDetails message() {
         return this.message;
     }
 
     /**
-     * Chat message details such as the ID of this message
+     * The details of a chat message, such as its ID and its content.
      */
-    public Optional<ChatMessageDetailsJson> parentMessage() {
+    public Optional<ChatMessageDetails> parentMessage() {
         return Optional.ofNullable(this.parentMessage);
     }
 
     /**
-     * A reaction to a message
+     * A reaction to a chat message.
      */
-    public Optional<ChatReactionJson> reaction() {
+    public Optional<ChatReaction> reaction() {
         return Optional.ofNullable(this.reaction);
     }
 
     /**
-     * The channel details associated with the chat.
+     * The channel of the chat.
      */
-    public Optional<ChannelJson> channel() {
+    public Optional<Channel> channel() {
         return Optional.ofNullable(this.channel);
     }
 
@@ -149,57 +153,59 @@ public class ChatMessage {
     }
 
     /**
-     * The user action that just occurred
+     * The action that the attendee performed in the chat.
      */
-    public ChatMessage withActionType(@Nonnull ChatActionTypeJson actionType) {
+    public ChatMessage withActionType(@Nonnull ChatActionType actionType) {
         this.actionType = Utils.checkNotNull(actionType, "actionType");
         return this;
     }
 
     /**
-     * The chat type
+     * The type of the chat. `session`: A session chat. `exhibitor`: An exhibitor chat.
+     *
+     * <p>`discussion`: A text discussion. `attendee`: A 1:1 attendee message. `group`: A group message.
      */
-    public ChatMessage withChatType(@Nonnull ChatTypeJson chatType) {
+    public ChatMessage withChatType(@Nonnull ChatType chatType) {
         this.chatType = Utils.checkNotNull(chatType, "chatType");
         return this;
     }
 
     /**
-     * Attendee details
+     * The attendee who performed the action.
      */
-    public ChatMessage withAttendee(@Nonnull AttendeeJson attendee) {
+    public ChatMessage withAttendee(@Nonnull Attendee13 attendee) {
         this.attendee = Utils.checkNotNull(attendee, "attendee");
         return this;
     }
 
     /**
-     * Chat message details such as the ID of this message
+     * The details of a chat message, such as its ID and its content.
      */
-    public ChatMessage withMessage(@Nonnull ChatMessageDetailsJson message) {
+    public ChatMessage withMessage(@Nonnull ChatMessageDetails message) {
         this.message = Utils.checkNotNull(message, "message");
         return this;
     }
 
     /**
-     * Chat message details such as the ID of this message
+     * The details of a chat message, such as its ID and its content.
      */
-    public ChatMessage withParentMessage(@Nullable ChatMessageDetailsJson parentMessage) {
+    public ChatMessage withParentMessage(@Nullable ChatMessageDetails parentMessage) {
         this.parentMessage = parentMessage;
         return this;
     }
 
     /**
-     * A reaction to a message
+     * A reaction to a chat message.
      */
-    public ChatMessage withReaction(@Nullable ChatReactionJson reaction) {
+    public ChatMessage withReaction(@Nullable ChatReaction reaction) {
         this.reaction = reaction;
         return this;
     }
 
     /**
-     * The channel details associated with the chat.
+     * The channel of the chat.
      */
-    public ChatMessage withChannel(@Nullable ChannelJson channel) {
+    public ChatMessage withChannel(@Nullable Channel channel) {
         this.channel = channel;
         return this;
     }
@@ -250,76 +256,78 @@ public class ChatMessage {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private ChatActionTypeJson actionType;
+        private ChatActionType actionType;
 
-        private ChatTypeJson chatType;
+        private ChatType chatType;
 
-        private AttendeeJson attendee;
+        private Attendee13 attendee;
 
-        private ChatMessageDetailsJson message;
+        private ChatMessageDetails message;
 
-        private ChatMessageDetailsJson parentMessage;
+        private ChatMessageDetails parentMessage;
 
-        private ChatReactionJson reaction;
+        private ChatReaction reaction;
 
-        private ChannelJson channel;
+        private Channel channel;
 
         private Builder() {
             // force use of static builder() method
         }
 
         /**
-         * The user action that just occurred
+         * The action that the attendee performed in the chat.
          */
-        public Builder actionType(@Nonnull ChatActionTypeJson actionType) {
+        public Builder actionType(@Nonnull ChatActionType actionType) {
             this.actionType = Utils.checkNotNull(actionType, "actionType");
             return this;
         }
 
         /**
-         * The chat type
+         * The type of the chat. `session`: A session chat. `exhibitor`: An exhibitor chat.
+         *
+         * <p>`discussion`: A text discussion. `attendee`: A 1:1 attendee message. `group`: A group message.
          */
-        public Builder chatType(@Nonnull ChatTypeJson chatType) {
+        public Builder chatType(@Nonnull ChatType chatType) {
             this.chatType = Utils.checkNotNull(chatType, "chatType");
             return this;
         }
 
         /**
-         * Attendee details
+         * The attendee who performed the action.
          */
-        public Builder attendee(@Nonnull AttendeeJson attendee) {
+        public Builder attendee(@Nonnull Attendee13 attendee) {
             this.attendee = Utils.checkNotNull(attendee, "attendee");
             return this;
         }
 
         /**
-         * Chat message details such as the ID of this message
+         * The details of a chat message, such as its ID and its content.
          */
-        public Builder message(@Nonnull ChatMessageDetailsJson message) {
+        public Builder message(@Nonnull ChatMessageDetails message) {
             this.message = Utils.checkNotNull(message, "message");
             return this;
         }
 
         /**
-         * Chat message details such as the ID of this message
+         * The details of a chat message, such as its ID and its content.
          */
-        public Builder parentMessage(@Nullable ChatMessageDetailsJson parentMessage) {
+        public Builder parentMessage(@Nullable ChatMessageDetails parentMessage) {
             this.parentMessage = parentMessage;
             return this;
         }
 
         /**
-         * A reaction to a message
+         * A reaction to a chat message.
          */
-        public Builder reaction(@Nullable ChatReactionJson reaction) {
+        public Builder reaction(@Nullable ChatReaction reaction) {
             this.reaction = reaction;
             return this;
         }
 
         /**
-         * The channel details associated with the chat.
+         * The channel of the chat.
          */
-        public Builder channel(@Nullable ChannelJson channel) {
+        public Builder channel(@Nullable Channel channel) {
             this.channel = channel;
             return this;
         }

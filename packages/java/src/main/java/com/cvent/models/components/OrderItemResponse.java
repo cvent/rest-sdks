@@ -21,7 +21,7 @@ import java.util.Optional;
 /**
  * OrderItemResponse
  *
- * <p>This is used to denote an item in the order
+ * <p>An order item with its product, quantity, amount, and discount details.
  */
 public class OrderItemResponse {
     /**

@@ -47,7 +47,7 @@ namespace Cvent.SDK.Models.Components
         /// Associated event.
         /// </summary>
         [JsonProperty("event")]
-        public Event4 Event { get; set; } = default!;
+        public Event5 Event { get; set; } = default!;
 
         /// <summary>
         /// Name of the sponsorship level.

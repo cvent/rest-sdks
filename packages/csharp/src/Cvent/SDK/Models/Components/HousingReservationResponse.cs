@@ -23,7 +23,7 @@ namespace Cvent.SDK.Models.Components
         /// An attendee identified by an ID.
         /// </summary>
         [JsonProperty("attendee")]
-        public Attendee3? Attendee { get; set; }
+        public Attendee4? Attendee { get; set; }
 
         /// <summary>
         /// A housing reservation request with its bridge ID and booking-site link.

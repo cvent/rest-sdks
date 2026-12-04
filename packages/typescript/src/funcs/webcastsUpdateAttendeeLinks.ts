@@ -28,7 +28,7 @@ import { APICall, APIPromise } from "../types/async.js";
 import { Result } from "../types/fp.js";
 
 /**
- * Update Attendee Link
+ * Update Attendee Links
  *
  * @remarks
  * Update data for existing attendee links in bulk for a given webcast.

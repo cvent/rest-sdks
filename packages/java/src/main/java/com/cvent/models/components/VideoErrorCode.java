@@ -21,7 +21,9 @@ public enum VideoErrorCode {
     SIX_HUNDRED_AND_FIVE(605L),
     SIX_HUNDRED_AND_SIX(606L),
     SIX_HUNDRED_AND_SEVEN(607L),
-    SIX_HUNDRED_AND_EIGHT(608L);
+    SIX_HUNDRED_AND_EIGHT(608L),
+    SIX_HUNDRED_AND_NINE(609L),
+    SIX_HUNDRED_AND_TEN(610L);
 
     @JsonValue
     private final long value;

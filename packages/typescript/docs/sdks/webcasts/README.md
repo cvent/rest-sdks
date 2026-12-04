@@ -13,14 +13,14 @@ Webcasts are virtual or livestreaming components of your Cvent events. Use these
 * [getWebcastById](#getwebcastbyid) - Get Webcast
 * [deleteWebcast](#deletewebcast) - Delete Webcast
 * [updateWebcast](#updatewebcast) - Update Webcast
-* [createAttendeeLinks](#createattendeelinks) - Create Attendee Link
-* [updateAttendeeLinks](#updateattendeelinks) - Update Attendee Link
+* [createAttendeeLinks](#createattendeelinks) - Create Attendee Links
+* [updateAttendeeLinks](#updateattendeelinks) - Update Attendee Links
 * [~~listWebcastAttendeeLinks~~](#listwebcastattendeelinks) - List Attendee Links :warning: **Deprecated**
 * [deleteAttendeeLink](#deleteattendeelink) - Delete Attendee Link
 
 ## createWebcast
 
-Used to create a new webcast for a specific event.
+Create a webcast for a specific event using the details you provide in the request body.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -498,7 +498,7 @@ run();
 
 ## getWebcastById
 
-Retrieve a single webcast details by ID.
+Retrieves details for the webcast you specify by ID.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -861,7 +861,7 @@ run();
 
 ## createAttendeeLinks
 
-Create attendee links in bulk for a given webcast.
+Create attendee links for the webcast you specify, using the details you provide in the request body.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -1152,7 +1152,7 @@ run();
 
 ## deleteAttendeeLink
 
-Delete attendee links for webcast.
+Deletes the attendee link you specify for the webcast.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

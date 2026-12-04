@@ -62,7 +62,7 @@ public class LeadQualificationQuestion {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -127,7 +127,7 @@ public class LeadQualificationQuestion {
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
             @JsonProperty("id") @Nullable String id,
-            @JsonProperty("event") @Nullable Event4 event,
+            @JsonProperty("event") @Nullable Event5 event,
             @JsonProperty("exhibitor") @Nullable Exhibitor exhibitor,
             @JsonProperty("type") @Nullable LeadQualificationQuestionType type,
             @JsonProperty("code") @Nullable String code,
@@ -194,7 +194,7 @@ public class LeadQualificationQuestion {
     /**
      * Associated event.
      */
-    public Optional<Event4> event() {
+    public Optional<Event5> event() {
         return Optional.ofNullable(this.event);
     }
 
@@ -301,7 +301,7 @@ public class LeadQualificationQuestion {
     /**
      * Associated event.
      */
-    public LeadQualificationQuestion withEvent(@Nullable Event4 event) {
+    public LeadQualificationQuestion withEvent(@Nullable Event5 event) {
         this.event = event;
         return this;
     }
@@ -461,7 +461,7 @@ public class LeadQualificationQuestion {
 
         private String id;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -526,7 +526,7 @@ public class LeadQualificationQuestion {
         /**
          * Associated event.
          */
-        public Builder event(@Nullable Event4 event) {
+        public Builder event(@Nullable Event5 event) {
             this.event = event;
             return this;
         }

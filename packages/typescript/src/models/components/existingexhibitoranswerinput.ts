@@ -8,7 +8,7 @@ import {
   Answer2$Outbound,
   Answer2$outboundSchema,
 } from "./answer2.js";
-import { Event4, Event4$Outbound, Event4$outboundSchema } from "./event4.js";
+import { Event5, Event5$Outbound, Event5$outboundSchema } from "./event5.js";
 import {
   Exhibitor,
   Exhibitor$Outbound,
@@ -27,7 +27,7 @@ export type ExistingExhibitorAnswerInput = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Associated exhibitor.
    */
@@ -41,7 +41,7 @@ export type ExistingExhibitorAnswerInput = {
 /** @internal */
 export type ExistingExhibitorAnswerInput$Outbound = {
   question: Uuid$Outbound;
-  event: Event4$Outbound;
+  event: Event5$Outbound;
   exhibitor: Exhibitor$Outbound;
   answers: Array<Answer2$Outbound>;
 };
@@ -53,7 +53,7 @@ export const ExistingExhibitorAnswerInput$outboundSchema: z.ZodType<
   ExistingExhibitorAnswerInput
 > = z.object({
   question: Uuid$outboundSchema,
-  event: Event4$outboundSchema,
+  event: Event5$outboundSchema,
   exhibitor: Exhibitor$outboundSchema,
   answers: z.array(Answer2$outboundSchema),
 });

@@ -221,7 +221,7 @@ public class Orders {
     /**
      * Get Order Item
      *
-     * <p>Gets a order item for a given orderItemId in the account. Newly created or updated order items may
+     * <p>Gets an order item for a given orderItemId in the account. Newly created or updated order items may
      * not be immediately reflected in the response.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
@@ -235,7 +235,7 @@ public class Orders {
     /**
      * Get Order Item
      *
-     * <p>Gets a order item for a given orderItemId in the account. Newly created or updated order items may
+     * <p>Gets an order item for a given orderItemId in the account. Newly created or updated order items may
      * not be immediately reflected in the response.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
@@ -251,7 +251,7 @@ public class Orders {
     /**
      * Get Order Item
      *
-     * <p>Gets a order item for a given orderItemId in the account. Newly created or updated order items may
+     * <p>Gets an order item for a given orderItemId in the account. Newly created or updated order items may
      * not be immediately reflected in the response.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>

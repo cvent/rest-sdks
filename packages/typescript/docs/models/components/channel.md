@@ -1,6 +1,6 @@
 # Channel
 
-The channel object
+The channel of the chat.
 
 ## Example Usage
 
@@ -8,12 +8,12 @@ The channel object
 import { Channel } from "@cvent/sdk/models/components";
 
 let value: Channel = {
-  id: "production_group_0cb93bab-32d2-4f82-b430-e1911f2348ac",
+  id: "!members-l_YMstmzbS4lmlS0rQ3XexWJSdQwyEfsCHP1zrSd4uM",
 };
 ```
 
 ## Fields
 
-| Field                                                 | Type                                                  | Required                                              | Description                                           | Example                                               |
-| ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- |
-| `id`                                                  | *string*                                              | :heavy_check_mark:                                    | Identifier for the channel.                           | production_group_0cb93bab-32d2-4f82-b430-e1911f2348ac |
+| Field                                                | Type                                                 | Required                                             | Description                                          | Example                                              |
+| ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
+| `id`                                                 | *string*                                             | :heavy_check_mark:                                   | The ID of the chat channel.                          | !members-l_YMstmzbS4lmlS0rQ3XexWJSdQwyEfsCHP1zrSd4uM |

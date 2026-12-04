@@ -33,20 +33,20 @@ let value: ExistingWebcastInput = {
   meetingId: "123ERt",
   links: {
     join: {
-      href: "https://cvent.zoom.us/j/7566652259",
+      href: "https://example.com/webcast/123",
       code: "1456ZS78",
     },
     speaker: {
-      href: "https://cvent.zoom.us/j/7566652259",
+      href: "https://example.com/webcast/123",
       code: "1456ZS78",
     },
     host: {
-      href: "https://cvent.zoom.us/j/7566652259",
+      href: "https://example.com/webcast/123",
       code: "1456ZS78",
       key: "abcd1234",
     },
     recording: {
-      href: "https://cvent.zoom.us/j/7566652259",
+      href: "https://example.com/webcast/123",
       code: "1456ZS78",
     },
   },
@@ -71,8 +71,8 @@ let value: ExistingWebcastInput = {
 | `recordLiveStream`                                                                | *boolean*                                                                         | :heavy_minus_sign:                                                                | Indicates if the live stream recording is enabled                                 | false                                                                             |
 | `autoAddToLibrary`                                                                | *boolean*                                                                         | :heavy_minus_sign:                                                                | Indicates if the live stream recording will be added to the library automatically | false                                                                             |
 | `onDemandVideo`                                                                   | *boolean*                                                                         | :heavy_minus_sign:                                                                | Indicates if the on demand video is available                                     | false                                                                             |
-| `sourceId`                                                                        | *string*                                                                          | :heavy_minus_sign:                                                                | Source Id of the webcast provider                                                 | kBBBAAcccdddd8U==                                                                 |
+| `sourceId`                                                                        | *string*                                                                          | :heavy_minus_sign:                                                                | Source ID of the webcast provider.                                                | kBBBAAcccdddd8U==                                                                 |
 | `title`                                                                           | *string*                                                                          | :heavy_minus_sign:                                                                | Title of the webcast                                                              | Webinar Connect Event                                                             |
-| `meetingId`                                                                       | *string*                                                                          | :heavy_minus_sign:                                                                | Id of meeting within a webcast.                                                   | 123ERt                                                                            |
-| `links`                                                                           | [components.WebcastLinks](../../models/components/webcastlinks.md)                | :heavy_minus_sign:                                                                | webcast link references                                                           |                                                                                   |
+| `meetingId`                                                                       | *string*                                                                          | :heavy_minus_sign:                                                                | ID of the meeting within a webcast.                                               | 123ERt                                                                            |
+| `links`                                                                           | [components.WebcastLinks](../../models/components/webcastlinks.md)                | :heavy_minus_sign:                                                                | The join, speaker, host, and recording links associated with a webcast.           |                                                                                   |
 | `details`                                                                         | *string*                                                                          | :heavy_minus_sign:                                                                | Additional information related to the webcast                                     | This is free of cost event                                                        |

@@ -4,7 +4,7 @@
 
 import * as z from "zod/v3";
 import { ClosedEnum } from "../../types/enums.js";
-import { Event4, Event4$Outbound, Event4$outboundSchema } from "./event4.js";
+import { Event5, Event5$Outbound, Event5$outboundSchema } from "./event5.js";
 
 /**
  * Type of the exhibitor category.
@@ -27,7 +27,7 @@ export type ExhibitorCategoryRequest = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Name of the exhibitor category.
    */
@@ -53,7 +53,7 @@ export const ExhibitorCategoryRequestType$outboundSchema: z.ZodNativeEnum<
 
 /** @internal */
 export type ExhibitorCategoryRequest$Outbound = {
-  event: Event4$Outbound;
+  event: Event5$Outbound;
   name: string;
   description?: string | undefined;
   order: number;
@@ -66,7 +66,7 @@ export const ExhibitorCategoryRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   ExhibitorCategoryRequest
 > = z.object({
-  event: Event4$outboundSchema,
+  event: Event5$outboundSchema,
   name: z.string(),
   description: z.string().optional(),
   order: z.number().int(),

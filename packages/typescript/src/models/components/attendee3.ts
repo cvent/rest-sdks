@@ -8,13 +8,13 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * An attendee identified by an ID.
+ * The reference to the attendee. Contains only the ID of the attendee.
  */
 export type Attendee3 = {
   /**
-   * A string that has to be a format matching the industry standard uuid
+   * Attendee ID.
    */
-  id?: string | undefined;
+  id: string;
 };
 
 /** @internal */
@@ -23,7 +23,7 @@ export const Attendee3$inboundSchema: z.ZodType<
   z.ZodTypeDef,
   unknown
 > = z.object({
-  id: z.string().optional(),
+  id: z.string(),
 });
 
 export function attendee3FromJSON(

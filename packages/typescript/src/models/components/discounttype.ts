@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 import { ClosedEnum } from "../../types/enums.js";
 
 /**
- * This is used to denote the type of discount
+ * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the percentage to discount, and `FlatPrice` is the final price after discount.
  */
 export const DiscountType = {
   Amount: "Amount",
@@ -14,7 +14,7 @@ export const DiscountType = {
   FlatPrice: "FlatPrice",
 } as const;
 /**
- * This is used to denote the type of discount
+ * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the percentage to discount, and `FlatPrice` is the final price after discount.
  */
 export type DiscountType = ClosedEnum<typeof DiscountType>;
 

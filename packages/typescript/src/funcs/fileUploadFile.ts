@@ -32,10 +32,10 @@ import { Result } from "../types/fp.js";
 import { isReadableStream } from "../types/streams.js";
 
 /**
- * Upload a File
+ * Upload File
  *
  * @remarks
- * Uploads a file and returns a unique ID to identify the file. The file must be less than 10MB. The file ID can be used with other APIs to associate the file with an entity. Unassociated files expire within 30 days.
+ * Uploads a file and returns the file ID. The size of the file must be less than 10 MB. Use the file ID in other operations to associate the file with an entity. A file without an association expires within 30 days.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

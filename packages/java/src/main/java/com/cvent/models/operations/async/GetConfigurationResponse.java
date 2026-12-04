@@ -33,7 +33,7 @@ public class GetConfigurationResponse implements AsyncResponse {
     private HttpResponse<Blob> rawResponse;
 
     /**
-     * Successfully retrieved the compliance configuration for the account
+     * Successfully retrieved the communication compliance configuration of your account.
      */
     private CommunicationConfiguration communicationConfiguration;
 
@@ -78,7 +78,7 @@ public class GetConfigurationResponse implements AsyncResponse {
     }
 
     /**
-     * Successfully retrieved the compliance configuration for the account
+     * Successfully retrieved the communication compliance configuration of your account.
      */
     public Optional<CommunicationConfiguration> communicationConfiguration() {
         return Optional.ofNullable(this.communicationConfiguration);
@@ -113,7 +113,7 @@ public class GetConfigurationResponse implements AsyncResponse {
     }
 
     /**
-     * Successfully retrieved the compliance configuration for the account
+     * Successfully retrieved the communication compliance configuration of your account.
      */
     public GetConfigurationResponse withCommunicationConfiguration(
             @Nullable CommunicationConfiguration communicationConfiguration) {
@@ -195,7 +195,7 @@ public class GetConfigurationResponse implements AsyncResponse {
         }
 
         /**
-         * Successfully retrieved the compliance configuration for the account
+         * Successfully retrieved the communication compliance configuration of your account.
          */
         public Builder communicationConfiguration(@Nullable CommunicationConfiguration communicationConfiguration) {
             this.communicationConfiguration = communicationConfiguration;

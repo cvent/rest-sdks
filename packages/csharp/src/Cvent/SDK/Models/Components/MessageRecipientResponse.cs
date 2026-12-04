@@ -25,9 +25,9 @@ namespace Cvent.SDK.Models.Components
         public MessageRecipientResponseAttendee Attendee { get; set; } = default!;
 
         /// <summary>
-        /// The channel object.
+        /// The channel that contains this member.
         /// </summary>
         [JsonProperty("channel")]
-        public Channel Channel { get; set; } = default!;
+        public MessageRecipientResponseChannel Channel { get; set; } = default!;
     }
 }
