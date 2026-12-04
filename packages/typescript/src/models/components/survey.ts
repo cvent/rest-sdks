@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Event5, Event5$inboundSchema } from "./event5.js";
+import { Event6, Event6$inboundSchema } from "./event6.js";
 import { SurveyAuthor, SurveyAuthor$inboundSchema } from "./surveyauthor.js";
 import { SurveyStatus, SurveyStatus$inboundSchema } from "./surveystatus.js";
 import { SurveyType, SurveyType$inboundSchema } from "./surveytype.js";
@@ -78,7 +78,7 @@ export type Survey = {
   /**
    * List of events with which this survey is linked.
    */
-  events?: Array<Event5> | undefined;
+  events?: Array<Event6> | undefined;
 };
 
 /** @internal */
@@ -106,7 +106,7 @@ export const Survey$inboundSchema: z.ZodType<Survey, z.ZodTypeDef, unknown> = z
     activateDate: z.string().datetime({ offset: true }).transform(v =>
       new Date(v)
     ).optional(),
-    events: z.array(Event5$inboundSchema).optional(),
+    events: z.array(Event6$inboundSchema).optional(),
   });
 
 export function surveyFromJSON(

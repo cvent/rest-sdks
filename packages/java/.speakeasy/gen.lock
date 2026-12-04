@@ -1,12 +1,12 @@
 lockVersion: 2.0.0
 id: 795b0bc6-b124-44d6-a714-d4fdbc56212b
 management:
-  docChecksum: f15f1ab7b68e8e4b7dc6c4538f9334d7
+  docChecksum: 7075695133b52ff8214967019ea8c241
   docVersion: ea
   speakeasyVersion: 1.752.0
   generationVersion: 2.859.2
-  releaseVersion: 1.8.0
-  configChecksum: e6ef562f9ee50b69ec1ab4273a15a22c
+  releaseVersion: 1.9.0
+  configChecksum: e487dcb918a3de55380409309a56957c
   published: true
 persistentEdits:
   generation_id: 6ad3309a-d2a1-4e74-a3ae-065e16d1999e
@@ -241,7 +241,7 @@ trackedFiles:
   docs/models/components/AirActual.md:
     last_write_checksum: sha1:527393a3bb4048107077f1774b01b74d096bd5a3
   docs/models/components/AirActualDetail1.md:
-    last_write_checksum: sha1:85aa77bd1ee30e5d12daa4f04b5522727b418fe3
+    last_write_checksum: sha1:276d0c853b168639eafbb6cbc944b65e55644829
   docs/models/components/AirActualDetail2.md:
     last_write_checksum: sha1:a703a3df6679e43e5af2d7c5883ed99b2e4b5eb2
   docs/models/components/AirRequest.md:
@@ -249,7 +249,7 @@ trackedFiles:
   docs/models/components/AirRequesterType.md:
     last_write_checksum: sha1:77b78c3cb12ac674b05dbdc47e9abc8bc5e0f109
   docs/models/components/AirReservationDetail1.md:
-    last_write_checksum: sha1:4b14318a7f114ff6d57d021407022249b78bee3b
+    last_write_checksum: sha1:6a2f09088f6167bbeddcc8ce4fd07086ff5a0961
   docs/models/components/AirReservationDetail2.md:
     last_write_checksum: sha1:fced61ea0b1f221d3d56c52aeaffc16357d82424
   docs/models/components/AirlinePreference.md:
@@ -269,7 +269,7 @@ trackedFiles:
   docs/models/components/AlternateQuestion.md:
     last_write_checksum: sha1:2b90d13aec59ba99cae358afaac2fd009d2ee54c
   docs/models/components/AlternateTravelDetail.md:
-    last_write_checksum: sha1:9725c3696d536ba45de2382a77d723e3507fa0f3
+    last_write_checksum: sha1:fed4d99d33956bf4ecbb8cc8af286f852b3e8834
   docs/models/components/AlternateTravelPaginatedResponse.md:
     last_write_checksum: sha1:d7bc50571d1fd750893b8d2e74b907e708823e40
   docs/models/components/AlternateTravelPaginatedResponsePaging.md:
@@ -436,26 +436,28 @@ trackedFiles:
     last_write_checksum: sha1:62d63848a016adbe4c57a70e5b35468d99461ed0
   docs/models/components/AssociatedRegistrationPath.md:
     last_write_checksum: sha1:0de033dc7bda67ecd3b82bad12f8840d1a44c23c
-  docs/models/components/AttachmentJson.md:
-    last_write_checksum: sha1:e430cdf97a8c5bfb739b8a02e9a3000c1c14304b
+  docs/models/components/Attachment2.md:
+    last_write_checksum: sha1:dabd79a71a14e113a49270f53daf89b88a9cc19c
   docs/models/components/AttachmentSource.md:
     last_write_checksum: sha1:df12e7200918599f08a3514f4e1a46c7fb3aa82d
   docs/models/components/Attendee.md:
-    last_write_checksum: sha1:3a634dbfbc69513b5696b61722ee00762ae82ae2
+    last_write_checksum: sha1:f9c4d5f918c6e7b51fd4c75ddabd4515eef9c84c
   docs/models/components/Attendee11.md:
     last_write_checksum: sha1:bf79e2b838a66a85d4ec8f64d7c041a1b3696cb3
   docs/models/components/Attendee12.md:
-    last_write_checksum: sha1:ab17cc914a4f8042d05372d24d88ffe22fd63996
+    last_write_checksum: sha1:57cca57e33d07c382c99a842cc958f50e4611f66
   docs/models/components/Attendee13.md:
-    last_write_checksum: sha1:6f0c2a0637d60b333c1e2752cfa1dafdf7667efc
+    last_write_checksum: sha1:13f8c2f5dbe2ff4e7e2baf0fc5b1aae2cba6e435
   docs/models/components/Attendee1Event.md:
     last_write_checksum: sha1:54dd58ae1be49d879a312b049c094621eadd7c4e
   docs/models/components/Attendee1Lookup.md:
     last_write_checksum: sha1:80a6d66b7e5c347b874bca85ea557ea0363662c8
   docs/models/components/Attendee2.md:
-    last_write_checksum: sha1:b6866c081aa80fa14ee0404cdf6b38fcabfb6652
+    last_write_checksum: sha1:1eff3fbe224e8f57b191261e4a02b9b35023ac96
   docs/models/components/Attendee3.md:
-    last_write_checksum: sha1:f3e4fb0e0dd0a7b21f5e4c1b78f91d4436db5738
+    last_write_checksum: sha1:8c5dfd748b6d7df7644e091b71f48b30c4c6009a
+  docs/models/components/Attendee4.md:
+    last_write_checksum: sha1:e57acab3779810311077e9494eaae4633266e0f3
   docs/models/components/AttendeeActivitiesPaginatedResponse.md:
     id: ceea5b023b77
     last_write_checksum: sha1:365e0265618fe0a83270737b509a315a8dccfd1e
@@ -532,7 +534,7 @@ trackedFiles:
     last_write_checksum: sha1:e2d8becdfe94eefae61b71efe2a8457b0bd0d05b
   docs/models/components/AttendeeInsights.md:
     id: 18b1352d9d5b
-    last_write_checksum: sha1:65c1d87eaf230c6422318422d06f60efa4c47a45
+    last_write_checksum: sha1:79ca870ab8502510091cca050ebf1ed8226fc41d
     pristine_git_object: 8b25540cdf3541df896dd6795a5d97134d288670
   docs/models/components/AttendeeInsightsPaginatedResponse.md:
     id: 56aaa76c4df1
@@ -564,14 +566,10 @@ trackedFiles:
     last_write_checksum: sha1:843957c6437b96345d0c1b59af966e2e0e35830d
   docs/models/components/AttendeeInvitesBulkResponseItem1Data2.md:
     last_write_checksum: sha1:1f479a8d0f58cd865cf089585af46c09203fb423
-  docs/models/components/AttendeeJson.md:
-    id: 1de519cefad5
-    last_write_checksum: sha1:64e40c30f0448139cca75a9d54af37ffd2413854
-    pristine_git_object: 71873ec021b2cfc6f9bebd884714382a93bd2384
   docs/models/components/AttendeeLink.md:
-    last_write_checksum: sha1:0c809608f039f9901a6ce32f39118e56cff85644
+    last_write_checksum: sha1:97847e2671e8c3212e5d4d05b4612dd7b3819b1f
   docs/models/components/AttendeeLinkBulkResponseItem.md:
-    last_write_checksum: sha1:33dd8f29cdd8466d70b62cf42294fab30873778b
+    last_write_checksum: sha1:6e2e1818f1acf0b61f13136ffca6c334de2b9289
   docs/models/components/AttendeeLinkBulkResponseItemData.md:
     last_write_checksum: sha1:1d40f5716aa314b11dbe8cdbdfbfcff72b7a33c3
   docs/models/components/AttendeeLinkPaginatedResponse.md:
@@ -651,7 +649,7 @@ trackedFiles:
     last_write_checksum: sha1:090730101577558737e619e90d603cc7120c9625
     pristine_git_object: 82c80bc49c366426449e4e7fccaae0563ce954f3
   docs/models/components/AttendeesPaginatedResponse.md:
-    last_write_checksum: sha1:f04d5587e567cb6d81e584b0c46827500644c22d
+    last_write_checksum: sha1:369be1c40c5b4ef8720ff41c423fc4583e1d03c9
   docs/models/components/AttractionAddress.md:
     last_write_checksum: sha1:b4e5bbab889849cc4b2db1a28cd4cb93adf9ba61
   docs/models/components/AttractionDistance.md:
@@ -715,7 +713,7 @@ trackedFiles:
     last_write_checksum: sha1:53757bb76f0e4e13322fe220f7a140f0372f3aae
     pristine_git_object: b1cb30881a2869fafdb612d5a630d419c063c502
   docs/models/components/AvailablePackage.md:
-    last_write_checksum: sha1:4487042c748cc1bda156f1b6cd58ce492805732a
+    last_write_checksum: sha1:00a2252ac164a80ae6e2d3c96995cc6b9a8f3de7
   docs/models/components/AvailableTimeJson.md:
     id: 8ba38648d684
     last_write_checksum: sha1:bfce92570917d397806701a5115db6ee65f12f71
@@ -726,11 +724,11 @@ trackedFiles:
     pristine_git_object: 310d69f01fea84e9d56f55c144a79065952c188d
   docs/models/components/Badge.md:
     id: 7b6f54e578a6
-    last_write_checksum: sha1:95c0f856ae917ed3d0690906d7258889eca9753c
+    last_write_checksum: sha1:1bf919bbb183799d5e8a03e061f63915d7078623
     pristine_git_object: 3a01b3f979782925482fb5a39fca33e876092dd4
   docs/models/components/BadgeInput.md:
     id: 8c0929e7fb73
-    last_write_checksum: sha1:1b2fea0d11621906e40cb6a31f3923226697e58c
+    last_write_checksum: sha1:35df6c6cff6dfebca97a228c744c276185c2b387
     pristine_git_object: ccecc17cf982724970f65571f4c9e60e8c56d584
   docs/models/components/BadgePaginatedResponse.md:
     id: 1c33b0cf226d
@@ -803,7 +801,7 @@ trackedFiles:
   docs/models/components/BidStayType.md:
     last_write_checksum: sha1:af4b23796ef13837acd87cc4d262ad73f06a9952
   docs/models/components/BillingAddress.md:
-    last_write_checksum: sha1:a7ba19129d3e7aa13b8d46519745586693826d65
+    last_write_checksum: sha1:e8792a62cc82fb2799c2d298a322d0e5e1f31bd6
   docs/models/components/BillingDetails1.md:
     last_write_checksum: sha1:b7b042cbb0431d8c9e0aa2016a7e5039580655cb
   docs/models/components/BookingContact.md:
@@ -820,11 +818,11 @@ trackedFiles:
     pristine_git_object: 7ee8df164814f5d40ce0c35b87febf39459959d2
   docs/models/components/BoothStaffRequest.md:
     id: 7b4eabe3d126
-    last_write_checksum: sha1:0d3e58b53b55d5e6f97111f72763a653025cc35e
+    last_write_checksum: sha1:e6c20ed70259843f3823c9713fd75e2411a98f36
     pristine_git_object: ebd4609baf85d157940042d385d30ba9a1439696
   docs/models/components/BoothStaffResponse.md:
     id: 13bd93c80a55
-    last_write_checksum: sha1:9d377bc9d2efc06fa8b95525604ee4366ce3f063
+    last_write_checksum: sha1:f167f8312c4a85365914d2693e39e6351957b40c
     pristine_git_object: ddd92462283c8accfa8aa7546d5bcd2ad3ffd840
   docs/models/components/BounceDetailsJson.md:
     id: dc3803508bfc
@@ -1108,32 +1106,20 @@ trackedFiles:
     pristine_git_object: 80354362c4ae4201420c7771545e057f1490d1a9
   docs/models/components/Channel.md:
     id: 1ccd9247e50a
-    last_write_checksum: sha1:18892b81d40ffc19bcfcbfb16609928800d27e0a
+    last_write_checksum: sha1:c39ab670a45cff95725561551e7cfdf1b414472f
     pristine_git_object: 7c2c43a90740102c277b5bd7710d0b5522e8ba6a
-  docs/models/components/ChannelJson.md:
-    id: 745e9c55b40c
-    last_write_checksum: sha1:0d60e4527c1b524738f754f200209737f62f6467
-    pristine_git_object: 6e175526c833c4ea8853dfd82980d42b51432315
-  docs/models/components/ChatActionTypeJson.md:
-    id: 04e9e31373dc
-    last_write_checksum: sha1:db7f15ccc4e4f7f208e78b921498f20dc52c7fb3
-    pristine_git_object: 05b22946924e13b0f67aac965ee4328ee22af5de
+  docs/models/components/ChatActionType.md:
+    last_write_checksum: sha1:2cbb57914cf09a04ff23d47de01118ace8e480a5
   docs/models/components/ChatMessage.md:
     id: 5a104f06640a
-    last_write_checksum: sha1:2e652cccd0541f8cbd30af9eb93dc6413e7ac159
+    last_write_checksum: sha1:e9ff08def2b843b701532a8af8b5c6304dc70566
     pristine_git_object: 0afd3244bd498ba40e6dac60825e49c08bb6afee
-  docs/models/components/ChatMessageDetailsJson.md:
-    id: a71488c8af87
-    last_write_checksum: sha1:f586523351a69e7132e25ad17162356bc322e5b2
-    pristine_git_object: 1f9d8b51af10afb7448eb5ef9aadd75f02f1badc
-  docs/models/components/ChatReactionJson.md:
-    id: 2f752375294f
-    last_write_checksum: sha1:aaff68cd5d7a1358005403ba30f1411124f7b4d6
-    pristine_git_object: 85e9171acb3df4b6273921731bccba0e723473e8
-  docs/models/components/ChatTypeJson.md:
-    id: 702cdf313fb3
-    last_write_checksum: sha1:f7c6a5d7c1d0f9461a4b13db210e1057c108341d
-    pristine_git_object: e52452e371bfb894560635dfde870836d867bbf5
+  docs/models/components/ChatMessageDetails.md:
+    last_write_checksum: sha1:445865c16960fabab8cee6b2eaee367e20f54f5b
+  docs/models/components/ChatReaction.md:
+    last_write_checksum: sha1:f2e48701a74cbdc58b9d9d71de62e53e92254f7f
+  docs/models/components/ChatType.md:
+    last_write_checksum: sha1:65716bf89ace138998435e9a3a11ab29ef058454
   docs/models/components/Checkin.md:
     last_write_checksum: sha1:e5d2513d6ead706d1e7ea4eb894a794698fe2c5b
   docs/models/components/Choice.md:
@@ -1170,20 +1156,16 @@ trackedFiles:
     last_write_checksum: sha1:89d6e8e81e8640647693fcf304d6da20d9e9e9dc
   docs/models/components/CommunicationConfiguration.md:
     id: c756924ff018
-    last_write_checksum: sha1:3ccab9b2f248d0aa7c61af865795f28000b7591b
+    last_write_checksum: sha1:a910e0759aba07bfea7b396dde615f22dc26c5c8
     pristine_git_object: 75bfb6d8e28bac340c06d09e50d09f97046572a9
-  docs/models/components/CommunicationLogMessageJson.md:
-    id: 181e7991963e
-    last_write_checksum: sha1:2baa664ddb1be98fcbf46d64e5584ed89f9edd3b
-    pristine_git_object: 88271aec5031f1b4fb00a344ce71a77300b47a1c
+  docs/models/components/CommunicationLogMessage.md:
+    last_write_checksum: sha1:4a85a2d571c26a27ed2116b8736863df5e38b286
   docs/models/components/CommunicationLogMessagePaginatedResponse.md:
     id: ff95d455157e
-    last_write_checksum: sha1:6523bc7b35760e64c6466fffbf0071045565fa79
+    last_write_checksum: sha1:3dd1b56acfb8eac0bcce6731d51960162ef594a0
     pristine_git_object: ef68f03fa7d48a1478390cde402230d34682c881
-  docs/models/components/CommunicationLogMessageTypeJson.md:
-    id: f2215f7894d0
-    last_write_checksum: sha1:6f55256cc5cfb3506be0d01db4c00991c4139499
-    pristine_git_object: e4ebfd0134e35f2413278a6a602a33a32dca3adf
+  docs/models/components/CommunicationLogMessageType.md:
+    last_write_checksum: sha1:0254da367ed2358b005695a580eca476d30123d8
   docs/models/components/Compliance.md:
     last_write_checksum: sha1:46f7ff24ddbc134149dc95426a027708fdcc439b
   docs/models/components/ComplianceScope.md:
@@ -1339,9 +1321,9 @@ trackedFiles:
     last_write_checksum: sha1:9356739d87577d2fbc27a1b8713a27d4ed301153
     pristine_git_object: f3d4595969907160fdff01e26f71ff65b7e43911
   docs/models/components/CreateTransactionResponse.md:
-    last_write_checksum: sha1:5f0b488165c8023c1481235344a8126f3669b18c
+    last_write_checksum: sha1:a86b53c44d6e9b2475707a5105ceaab76eb1f278
   docs/models/components/CreateTransactionResponseInput.md:
-    last_write_checksum: sha1:fe82991881fe960f21c8f7fff3deff2252b39a84
+    last_write_checksum: sha1:b407d2f3e2eaa2e0ce82863b88fff83c3cca63a8
   docs/models/components/CreateUpdateDiscount.md:
     id: 9f980183ccaf
     last_write_checksum: sha1:585f12d9f458de75a41a30078c5cb7e1fcb2da54
@@ -1509,13 +1491,13 @@ trackedFiles:
   docs/models/components/DiscountCapacityInput.md:
     last_write_checksum: sha1:a6999cab612c004893c776b69dc259edf53e372d
   docs/models/components/DiscountDetail.md:
-    last_write_checksum: sha1:f60cc233a76d352fb857aa6927564a2d51eb89df
+    last_write_checksum: sha1:57606bda5e765c5efca2a5ac35ee3828ce247432
   docs/models/components/DiscountMethod.md:
     last_write_checksum: sha1:50572897b55dbc412d92ac5e5a1304b236b69379
   docs/models/components/DiscountMethodType.md:
     last_write_checksum: sha1:c253c0b7c2f38a3ecff1edfdc70629c97d1aea63
   docs/models/components/DiscountType.md:
-    last_write_checksum: sha1:330fc32e2a7bc68b7de2f557d6ff444fb22c57ef
+    last_write_checksum: sha1:bac3fe9d2a7a46376d8e43518974de130019b1b2
   docs/models/components/DisplayInDataTag.md:
     last_write_checksum: sha1:47fe0360a6d56f34a4bb37b38d615f168259e1f6
   docs/models/components/DisplayType.md:
@@ -1604,7 +1586,7 @@ trackedFiles:
     last_write_checksum: sha1:a8415494e6809da2e5361e1069555721b21939ac
   docs/models/components/EmailMessage.md:
     id: 1b1e7ff73e3d
-    last_write_checksum: sha1:d80ae35dbcdc749e51e02df8982cf98d0051a088
+    last_write_checksum: sha1:893f9a1e7c805558eff03d35d9189d13ebacdaa4
     pristine_git_object: 1eab5cbde26a28b27665d815c667b2989f42b47a
   docs/models/components/EmailOpened.md:
     id: b131491ddd29
@@ -1677,13 +1659,13 @@ trackedFiles:
   docs/models/components/Event1Lookup.md:
     last_write_checksum: sha1:a846cd195160451ae7db1073aa91c5fc7683cb29
   docs/models/components/Event2.md:
-    last_write_checksum: sha1:8d13cba565ed2e49bf62c0ed32249ff6f3a56ec8
+    last_write_checksum: sha1:d748f8f08379cd6fcc1cb887033bb3f9c3b3c7e3
   docs/models/components/Event3.md:
     last_write_checksum: sha1:7563ccb023004a19da59baef491da2ad1d7e6df7
-  docs/models/components/Event4.md:
-    last_write_checksum: sha1:c625e6ba4ec2783b0cc27ef660b36b94976b044b
   docs/models/components/Event5.md:
-    last_write_checksum: sha1:f408ca0a0ca2b7490d80b2c3430716df22a65040
+    last_write_checksum: sha1:be5ec05910318e95436b2fa4412c91fd604db382
+  docs/models/components/Event6.md:
+    last_write_checksum: sha1:6980aec163700d958e29243f29e3d457afe89086
   docs/models/components/EventActivityDetail.md:
     last_write_checksum: sha1:080a0c91c21533e03e37563b4e8e6ca14afd462a
   docs/models/components/EventActivityDetailInput.md:
@@ -1806,10 +1788,10 @@ trackedFiles:
     last_write_checksum: sha1:410c6a2549a3609ad57b6a2066a39153f30b3d26
   docs/models/components/EventInsurance.md:
     last_write_checksum: sha1:d946e0ed15c6ce2d076eb77938fbe1aeef77dc52
+  docs/models/components/EventJson.md:
+    last_write_checksum: sha1:8314fb60a55684b51d5358bbed8d0a14d8baae40
   docs/models/components/EventJson1.md:
-    last_write_checksum: sha1:7bde5637ad52fa3884e1b4bae59f1b2b5c001973
-  docs/models/components/EventJson2.md:
-    last_write_checksum: sha1:9e6f05f3f3bd64bd875c10a0a971bbe8f22b8826
+    last_write_checksum: sha1:0f094ac61480cb73657af9c20bcab9928f28f872
   docs/models/components/EventLinks.md:
     last_write_checksum: sha1:53e802e2ec3d3231bf4a80c721e76c9278582a72
   docs/models/components/EventLite.md:
@@ -1920,7 +1902,7 @@ trackedFiles:
     pristine_git_object: fc72b1493d2b53a7b2a57415b58e08bfd95c9ea1
   docs/models/components/EventSurveyRespondent.md:
     id: c27efa567e53
-    last_write_checksum: sha1:30fe1105bb7db4b809777ca73a40fd4f9fe0aeda
+    last_write_checksum: sha1:65a02cef15a3ebefb849bc58c45d4c8157a0636d
     pristine_git_object: b250050aeee1d59666968fe261a090ce76a2145d
   docs/models/components/EventSurveyRespondentAttendee.md:
     id: 533fb3a2bf4d
@@ -1944,7 +1926,7 @@ trackedFiles:
     pristine_git_object: 645cb30ae4bdfcd53e5f0ecfd1b43ad82bf73441
   docs/models/components/EventSurveyResponse.md:
     id: 3f3bcee10b76
-    last_write_checksum: sha1:7c3556d955794d8c4ee134fd5378b23fbad6ccf1
+    last_write_checksum: sha1:39a26d49433f18d2fc8d4d9c65d558764d9a935d
     pristine_git_object: cc9a113b840ff54dc4cf9ac18fa9e1479ac5a92b
   docs/models/components/EventSurveyResponseInput.md:
     id: e6d991825c46
@@ -2058,7 +2040,7 @@ trackedFiles:
     pristine_git_object: c64aaebc29dfba1abe405e6b389d2ec423b3bcd7
   docs/models/components/ExhibitorCategoryRequest.md:
     id: a50885bfff1c
-    last_write_checksum: sha1:6bd5093abba3730e68f89870eeee55f421be0e5e
+    last_write_checksum: sha1:a25e66ef3262e0f3f978e7af82ee8fdb38a5fcc3
     pristine_git_object: e987c276bafdb76391052c0b95b7986ba10bf7ad
   docs/models/components/ExhibitorCategoryRequestType.md:
     id: 6423e7d864eb
@@ -2066,7 +2048,7 @@ trackedFiles:
     pristine_git_object: 839ac9742d3fab473a0e4d6f6c2f3f277d9c1b92
   docs/models/components/ExhibitorCategoryResponse.md:
     id: 8f5c005d66bc
-    last_write_checksum: sha1:73d22e245d4476910e6829bc3a427155774eedaa
+    last_write_checksum: sha1:0bf84a334f52fd6ebe6c600c3fd3a9c46165705f
     pristine_git_object: ffc0e6bdd5704de4a3143d8cf6af56a0e44698f5
   docs/models/components/ExhibitorCategoryResponseType.md:
     id: 5392d8b4198b
@@ -2094,11 +2076,11 @@ trackedFiles:
     pristine_git_object: 2d24a72c84f75944a5e14e1a4b57e73313f36ff6
   docs/models/components/ExhibitorRequest.md:
     id: b2968d7c4d8e
-    last_write_checksum: sha1:779fc8c1fd9e4db38e8bab4f2444a44d6e909042
+    last_write_checksum: sha1:0d9a6b6a73674f7b2e48cbfeef10565d4415b3b4
     pristine_git_object: 9e029619cc509ddcf5c82dcb341496924e900186
   docs/models/components/ExhibitorResponse.md:
     id: 057c82490dce
-    last_write_checksum: sha1:6880a80b970b8821a2aaeb9eb31a72e3e87b99ee
+    last_write_checksum: sha1:d4b0eebad7fee23f1ad9f8f27589e96a77140e21
     pristine_git_object: 758dc1a665157513ccbe26d4dcfc6a71379ea76e
   docs/models/components/ExhibitorSocialLinkOpened.md:
     id: b18993967fd4
@@ -2130,11 +2112,11 @@ trackedFiles:
     pristine_git_object: 56a634e8a7207b5fd126f6d0580bc11e31637cb5
   docs/models/components/ExistingAttendeeLink.md:
     id: dd3b452e2532
-    last_write_checksum: sha1:d5b217284eb5250c317af924b4442a9980589b8b
+    last_write_checksum: sha1:84c604875ab6dd4eb3c3a94ac7d72d9191f5fe27
     pristine_git_object: dc42854a26f2e3ccb4a947202f67ce217ca3294b
   docs/models/components/ExistingAttendeeLinkInput.md:
     id: 57b590ab87a7
-    last_write_checksum: sha1:2e91f5765fb51ac455aaf38c4912e1a0aa133887
+    last_write_checksum: sha1:5b677ba31bbb7740c15bac5c4b7202378da45aa5
     pristine_git_object: 47c2544f7c055d4bab49b9e0e80bf87a641be98f
   docs/models/components/ExistingAudienceSegment.md:
     id: add989d43d0b
@@ -2199,18 +2181,18 @@ trackedFiles:
     last_write_checksum: sha1:5aa55a0887fd391a7cb051d3e87deec94e6f842a
     pristine_git_object: d97bc86da54bb3813412776ce4a4d08c2008b26b
   docs/models/components/ExistingELiteratureRequestDataForLead.md:
-    last_write_checksum: sha1:775f19200ae5f62a0be31788945de1984f682e2c
+    last_write_checksum: sha1:6073e7193a139687ca33d5702dd7a396133b4ca5
   docs/models/components/ExistingExhibitorAnswer.md:
-    last_write_checksum: sha1:4106919d90cbacb97f2977b26d921cdbada33e85
+    last_write_checksum: sha1:af9ba6cc059fe114e1bb685f1b8a2e588c1910bb
   docs/models/components/ExistingExhibitorAnswerInput.md:
-    last_write_checksum: sha1:63d0a4fadfe3b696eb57a35e95fc2b890ebdbd77
+    last_write_checksum: sha1:47c55b4d629e271e8db999de6b26bd7afeedd251
   docs/models/components/ExistingExhibitorQuestion.md:
     id: e20537d22cbe
-    last_write_checksum: sha1:c228d1c6ff90af6bf2319ffdea5d04f6705d2686
+    last_write_checksum: sha1:dc2fd9edd8bedeca36965c6840605e44f7077983
     pristine_git_object: 7a67aeb4f9c35189951598a564816835bc93873b
   docs/models/components/ExistingFile.md:
     id: 9a1d8f9782d9
-    last_write_checksum: sha1:622d777673feae7c2d63ef1e62f4ab90df1a60ec
+    last_write_checksum: sha1:43ddf01455401fca0ac04225be52091c08bc7597
     pristine_git_object: d2e29383c0ca8986cc8ba2bf33c1bb6ef86a6734
   docs/models/components/ExistingHub.md:
     id: 048645617f7b
@@ -2234,7 +2216,7 @@ trackedFiles:
     last_write_checksum: sha1:d9696f1263bb6849f2cec0a93d88e8e4892091ae
   docs/models/components/ExistingPlayer.md:
     id: 0fa15ff70781
-    last_write_checksum: sha1:32709c9dc347719c42f5fdf15bdc498f27178064
+    last_write_checksum: sha1:445d620df2acbc16ae64d2ee9d332b09b0b4551e
     pristine_git_object: 7e27947dd5dfc211e56ddfc5f3ce465d821fcbc1
   docs/models/components/ExistingRegistrationPath.md:
     last_write_checksum: sha1:8a94fc498a5d679f0cf68e67611f86945752cace
@@ -2292,7 +2274,7 @@ trackedFiles:
     pristine_git_object: a686ae3e117d4a7118f6ac027c00c39ae2cd0390
   docs/models/components/ExistingSponsorshipLevel.md:
     id: d1778c7dd6be
-    last_write_checksum: sha1:172915f9e3aeb8466ca075dbb58345ed32143ad6
+    last_write_checksum: sha1:6e5ee3fe98d811b8132bc64e0d2bda63d09964b9
     pristine_git_object: 9343c86111de58b8f96ef8262b4915b1bdc6c916
   docs/models/components/ExistingTableWithSeats.md:
     id: 4c227c7b4073
@@ -2358,15 +2340,15 @@ trackedFiles:
     last_write_checksum: sha1:e79e962a8cc6057386f8406bd507f89cd21ed30b
   docs/models/components/ExistingWebcast.md:
     id: 66244f825928
-    last_write_checksum: sha1:29cb516942fe9f983dcc74995b18538f0e935b9d
+    last_write_checksum: sha1:221cae7400bf33c0c188580c6900b9d1ed70f881
     pristine_git_object: fe8d9700555c1922f164c1cd8a309aeaceb16949
   docs/models/components/ExistingWebcastInput.md:
     id: b6c1174e3949
-    last_write_checksum: sha1:53506193cb5400fffefd003a81047bffbcb0e9c7
+    last_write_checksum: sha1:8d93c03933a853eb0be84597b9f10f8aab644cc3
     pristine_git_object: 892ef3192f1b7d3534a6eb97325adc9d3b62cd22
   docs/models/components/ExistingWeblink.md:
     id: 771e8a68bcf9
-    last_write_checksum: sha1:5240ad8970738156f7ad1e82a35f58124ccef860
+    last_write_checksum: sha1:dfa3992d703cb2951a743b9366a681f87db207de
     pristine_git_object: a68541f4ab5136aa0da269a40ad27ccc1546d938
   docs/models/components/Expand.md:
     id: 10ee44fdfe91
@@ -2482,17 +2464,17 @@ trackedFiles:
     last_write_checksum: sha1:a426250139f98715d47976eb9a1bffaa2d393f75
   docs/models/components/FileInput.md:
     id: be770e3d5cdc
-    last_write_checksum: sha1:9138b573227c404c719299beb2c9bf8712d39891
+    last_write_checksum: sha1:d1d82fcdf8ec2d6b2052d6618a2de4f5eb01c221
     pristine_git_object: c403f64bc3c6ec83d21d832ec995aefdc132e748
   docs/models/components/FileLink.md:
-    last_write_checksum: sha1:c1f1b9a8fe9c7c1584bcab1396c83c44e46a1ae8
+    last_write_checksum: sha1:7dbcf84c47d6ee825a6f17ad6ca443113e52af07
   docs/models/components/FileListResponse.md:
     id: 7a775ad19ef0
     last_write_checksum: sha1:c3528185969146e618a10d882309e788bf9b0dd1
     pristine_git_object: 5e9c8c1b04a03bcc276e6a027dd4ce3bdd555a7e
   docs/models/components/FileUpload.md:
     id: 3446835b1fc6
-    last_write_checksum: sha1:1082a6af554633d81a2f6bcb558a5b75d193fbbf
+    last_write_checksum: sha1:f3266575aa54dc19f5aa92116070f270572570dd
     pristine_git_object: 0c053f3b0d63f34a43fc21a92c8ea6075ae96c89
   docs/models/components/FileUploadFile.md:
     id: c8e91a36d26a
@@ -2500,7 +2482,7 @@ trackedFiles:
     pristine_git_object: 9c1322d843fd25f4077d187e0fe47fe873086661
   docs/models/components/FileWithAudit.md:
     id: 3a70526ff415
-    last_write_checksum: sha1:a59616f54bd3c80cc94244a31d718d18ac7e81fe
+    last_write_checksum: sha1:bd8e2a2ba439da5512d566a8d7483aa1e9c46412
     pristine_git_object: 498b52e6b68bc9b41af7cf4a03a917f3fe2cc17f
   docs/models/components/Filter.md:
     id: 07d185f6f346
@@ -2523,13 +2505,17 @@ trackedFiles:
   docs/models/components/Gender1.md:
     last_write_checksum: sha1:9bb369ce999872aac2156807001dc03b7993ab65
   docs/models/components/GeneralLedger.md:
-    last_write_checksum: sha1:d4b010f9387aef628418b7c896f62335e534ddb0
+    last_write_checksum: sha1:48fa1629e5b9d799532c8e77532ece56607ecf0c
   docs/models/components/GeneralLedger1.md:
     last_write_checksum: sha1:db0e0e4660edde65db432c4aeacad1540ce8f0fb
   docs/models/components/GeneralLedger1Input.md:
     last_write_checksum: sha1:7c3b2acb0f6bd88010795cb945f8d8528bafd1a9
   docs/models/components/GeneralLedger2.md:
     last_write_checksum: sha1:ca7deb434db5f8a7fe2831aeaca176e3bd01b179
+  docs/models/components/GeneralLedgerAllocation.md:
+    last_write_checksum: sha1:ff8f0b37c9db4800a915d533b36ff45fbdedb67b
+  docs/models/components/GeneralLedgerAllocationType.md:
+    last_write_checksum: sha1:e0200e390f2b136f7dc1426f83d6472018e3d603
   docs/models/components/GrantType.md:
     last_write_checksum: sha1:f16f60040728ff5ea1305e9d4a8e7d32a6c57965
   docs/models/components/Group.md:
@@ -2537,7 +2523,7 @@ trackedFiles:
   docs/models/components/Group1.md:
     last_write_checksum: sha1:3f627b862d097c8dc60ad25e451cd639d986905e
   docs/models/components/Guest.md:
-    last_write_checksum: sha1:49c63ff6ed51528e1458c4e7dc920e04694af590
+    last_write_checksum: sha1:a331179522abbe2bc9bd6b4e52fe3bf1ae868bc6
   docs/models/components/Guest1.md:
     last_write_checksum: sha1:ae0c379e30684f9bacebe32fbbb9a1a799d0988a
   docs/models/components/GuestRoomOccupancy.md:
@@ -2583,7 +2569,7 @@ trackedFiles:
   docs/models/components/HotelRequest.md:
     last_write_checksum: sha1:6c2b22ffc63be9cb14552716264499fcd98bdf25
   docs/models/components/HotelReservationDetail1.md:
-    last_write_checksum: sha1:b5193dbd84cd959be4343d73fb576ebf8bf84eba
+    last_write_checksum: sha1:bb0bf3513e0224d31a43fd5b32548457f14b3e2e
   docs/models/components/HotelReservationDetail2.md:
     last_write_checksum: sha1:2a5c6de921f782bd68dfa052d350cc222ebd95c1
   docs/models/components/HotelRoomRate.md:
@@ -2627,7 +2613,7 @@ trackedFiles:
   docs/models/components/HousingReservationLink.md:
     last_write_checksum: sha1:ec865f142524cd59793c5f9bacc226934e551548
   docs/models/components/HousingReservationResponse.md:
-    last_write_checksum: sha1:129302a59357b889cf9a9a3d8a3d229095aa8b78
+    last_write_checksum: sha1:b3ae4f11744d48a9e694d8494703ee0474a59486
   docs/models/components/HubBackground.md:
     last_write_checksum: sha1:44c8ae8f33fb7598df18a55e8d204ee43eb86192
   docs/models/components/HubCalendar.md:
@@ -2723,7 +2709,7 @@ trackedFiles:
     last_write_checksum: sha1:6615bc50f0968a7a50d1294a2c686929e3f7bf9f
     pristine_git_object: abb03a87a53123c2848263da96c3b14bfb4a48c1
   docs/models/components/Lead.md:
-    last_write_checksum: sha1:522c283aaa86396e8508b71258b59c9465329283
+    last_write_checksum: sha1:42c31b6fb930ebdfee7be7a2296dbeafd391b60a
   docs/models/components/Lead2.md:
     last_write_checksum: sha1:93dac907356d350495e5fea4b771754f88a48a08
   docs/models/components/LeadCatcher.md:
@@ -2759,13 +2745,13 @@ trackedFiles:
   docs/models/components/LeadObjectActivityBoothStaff.md:
     last_write_checksum: sha1:21a697eaf3ae549ebbbd3cde108307210c1adf7b
   docs/models/components/LeadQualificationAnswers.md:
-    last_write_checksum: sha1:c01f312bd66ae8423f78094e08616b458a8d31b9
+    last_write_checksum: sha1:169a4e76f3d7d572fbae79bf1bb3494373efa06b
   docs/models/components/LeadQualificationAnswersListResponse.md:
     id: 77467f69dce4
     last_write_checksum: sha1:5d564c4ec8fe7046ec7a46e3cff381a72456e80e
     pristine_git_object: 6911694c9d01c3f310f63f3156a9cd52865607d0
   docs/models/components/LeadQualificationQuestion.md:
-    last_write_checksum: sha1:d814f86c7fc47529907b10cfea530061d4b1811f
+    last_write_checksum: sha1:1eb103ef441791891dbcb242d56676e46df3f4d7
   docs/models/components/LeadQualificationQuestionType.md:
     last_write_checksum: sha1:6b31d304447138ca020c25d4fcd0c4f2d0379481
   docs/models/components/LeadQualificationQuestionsListResponse.md:
@@ -2779,7 +2765,7 @@ trackedFiles:
   docs/models/components/LeadQualifiedAnswer.md:
     last_write_checksum: sha1:b8fe46f28ed2e7a1ef279814ab28dc69b4d0cc99
   docs/models/components/LeadQualifiedQuestionResponse.md:
-    last_write_checksum: sha1:036a4cb92e2626501531a27b51f7748f8eaf31b6
+    last_write_checksum: sha1:c9736885a075821334dc38d8ab042ce99eaf11ec
   docs/models/components/LeadScanned.md:
     id: 7e31666ffc67
     last_write_checksum: sha1:b4e9fde54fd26db1afcd225ec0761e66f4b3b05c
@@ -2803,13 +2789,13 @@ trackedFiles:
     last_write_checksum: sha1:714a6776c55a75cd91ba94803817993d1eedee7f
     pristine_git_object: 8c9fdc20138c2fad9f9fdac9e30c518d522a6d73
   docs/models/components/LiveStream.md:
-    last_write_checksum: sha1:196f2bae100b3321f1c70fe9d842f355bffc3dfe
+    last_write_checksum: sha1:cfff6d596f3ab59e390b699e17794155134d6103
   docs/models/components/LiveStreamRecording.md:
     last_write_checksum: sha1:0f8d74c290c0a629809384c229d9c097deb1feb6
   docs/models/components/LiveStreamRecordingStatus.md:
     last_write_checksum: sha1:306b19617c19abbf9fd5361e9e32897ec3fd4df4
   docs/models/components/LiveStreamSession.md:
-    last_write_checksum: sha1:6dcf7e529876a9c84c40e3468e0d882160fff992
+    last_write_checksum: sha1:91175ebcc9e497095cf07cc0cd1588867736610c
   docs/models/components/LiveStreamStatus.md:
     last_write_checksum: sha1:38169b8d502ec8bce2a0f0f905b18ab96639f5aa
   docs/models/components/LocaleLanguageVariant.md:
@@ -2936,12 +2922,14 @@ trackedFiles:
     last_write_checksum: sha1:3486334422bb4fcbdeaac496bfaa0d5566be926e
   docs/models/components/Message.md:
     id: c54b5da9650a
-    last_write_checksum: sha1:d5e8b0cd1e647534b236e3676fcc889b73b065d3
+    last_write_checksum: sha1:98221dad9cf458b8bd1ec46a8cff21dfbbe307fc
     pristine_git_object: 3c4a517c05025c85284f1643b60612e5088616d0
   docs/models/components/MessageRecipientResponse.md:
-    last_write_checksum: sha1:b56651447657c152f9b00686710b20509fb7c621
+    last_write_checksum: sha1:c5135f537276dd284fc9d82355aa7975160a1761
   docs/models/components/MessageRecipientResponseAttendee.md:
-    last_write_checksum: sha1:fd4e989d225b5928e566a3608848ce53615b9506
+    last_write_checksum: sha1:56e5022e0c6adb7dce02d65d131404ed0215b2c7
+  docs/models/components/MessageRecipientResponseChannel.md:
+    last_write_checksum: sha1:568ab5e08acdb4aab1e71f06e34294df8c7bd0b5
   docs/models/components/MessageRecipientsPaginatedResponse.md:
     id: 0564039be078
     last_write_checksum: sha1:05f18900c7835a3f720b6bec2a2266ba7bedcd5d
@@ -3006,7 +2994,7 @@ trackedFiles:
     last_write_checksum: sha1:757a84bc05fffeb0268c8c54e7dcb8de223b2132
   docs/models/components/OrderDetailsPaginatedResponse.md:
     id: 5cc8889cd2a2
-    last_write_checksum: sha1:fe04c74b9e07f4b211b8ea8d97d117934b74cb3e
+    last_write_checksum: sha1:480f3f3980104f2db6e8fe4f1a834186748b9fdb
     pristine_git_object: a47da8fc25d41fcb14d2123638011c845fb1441a
   docs/models/components/OrderItem.md:
     last_write_checksum: sha1:83d77ab260d08eeaabbfb865fb7f377c04c22ec5
@@ -3015,17 +3003,17 @@ trackedFiles:
     last_write_checksum: sha1:112f663f68bf21083600f9f279d9fab1e2bde91f
     pristine_git_object: 3dea49c96e8c923205e6df6b6969ff593b81838f
   docs/models/components/OrderItemRef.md:
-    last_write_checksum: sha1:38205145e7a52049a52ed78aaecc56ab8c91720f
+    last_write_checksum: sha1:7bbb4a7d46b2f454e65cb2e353217f3616cf8172
   docs/models/components/OrderItemResponse.md:
     id: 1e073b1478d8
-    last_write_checksum: sha1:d4771d83a8b5701ff55b7e4e88c995eb7f73ce85
+    last_write_checksum: sha1:8ca0b6fa738db2060921e5a093ba5af097704604
     pristine_git_object: aec28e63a269b7203ff79fbb5cea1193c9747b24
   docs/models/components/OrderItemsPaginatedResponse.md:
     id: 95448714dc41
-    last_write_checksum: sha1:267920c11c53884c4b910440c7d770bf572e0ebb
+    last_write_checksum: sha1:9e0b64a6f65caddd2d9a05fad5e72f246487de56
     pristine_git_object: 56ae49b83e216a70a435e4a51bd99e4825429c07
   docs/models/components/OrderRef.md:
-    last_write_checksum: sha1:fbd8a679fee0144689c58b367cf3a6d5809edaaf
+    last_write_checksum: sha1:3e3a15609ad2e3fef9ea8f81012b24871e4440f9
   docs/models/components/OrderType.md:
     last_write_checksum: sha1:259907447e2efa1b7341e4fb1de3b22df115e369
   docs/models/components/Organization.md:
@@ -3149,7 +3137,7 @@ trackedFiles:
   docs/models/components/PaymentType11.md:
     last_write_checksum: sha1:d05ae24df110f2c9834f66a499a563941fc5fc36
   docs/models/components/PaymentType12.md:
-    last_write_checksum: sha1:63b229f538bf5f1e8ce19d2d48f6048ffefe394b
+    last_write_checksum: sha1:a5018b575af14655095467a2d0d0988bc81e1cd8
   docs/models/components/PaymentTypes.md:
     last_write_checksum: sha1:9c396330f0c177a71fbe9b6fbd6eef76193bf446
   docs/models/components/PhoneNumber1.md:
@@ -3318,8 +3306,10 @@ trackedFiles:
     pristine_git_object: d9e45e418702aa33b4d14faf842f8b8a0acd323b
   docs/models/components/ProposalResponse.md:
     id: 63615c217b64
-    last_write_checksum: sha1:bfd47d35e35b2cbacbd7d7d3948de648734a811f
+    last_write_checksum: sha1:f9facd1ef1777ec869d809be06de90bf9ba40d2d
     pristine_git_object: fef99ea081d9848f4ef222d47f38c285ed5324a2
+  docs/models/components/ProposalSource.md:
+    last_write_checksum: sha1:057e19a3c1795a6885ce4c5220aa141c7ab8ab91
   docs/models/components/ProposalStatus.md:
     last_write_checksum: sha1:08a41f6921c06a146db18d9c8fc274afa2469974
   docs/models/components/ProposalStatusType.md:
@@ -3358,24 +3348,24 @@ trackedFiles:
     id: 0516fcd99369
     last_write_checksum: sha1:f0542b13258c513a623b756e41448de3feaf68b7
     pristine_git_object: 8917fb3438ee03ec8bffb9c88d320b7652280979
+  docs/models/components/Question1.md:
+    last_write_checksum: sha1:7a6f78b05ff7c2e12b349b65cd059265b762a7bf
   docs/models/components/Question11.md:
     last_write_checksum: sha1:9eaa27122cd1437421ab237516fc51c0324ed0e1
-  docs/models/components/Question2.md:
-    last_write_checksum: sha1:7e5ba9937b1cd7b1b30abf64e150cfb94e897f2c
   docs/models/components/Question3.md:
-    last_write_checksum: sha1:b0f56ad70ab5a3d3fc2ff0b95685f6d9e8993ee1
+    last_write_checksum: sha1:3b8bbe50830ebd825af312cd523e9058ada9557d
+  docs/models/components/Question4.md:
+    last_write_checksum: sha1:69d057b886c6dbff0b7eeb285cf0812f2271c9c7
   docs/models/components/QuestionClassificationType.md:
     last_write_checksum: sha1:44c1b41582e3c50cd841b2cae32b59c591a2a68d
   docs/models/components/QuestionDetail.md:
     last_write_checksum: sha1:7f2a55d82ed8549192eb8cf29c8a7d7333becebb
-  docs/models/components/QuestionJson.md:
-    last_write_checksum: sha1:91f38e33e3438f1cb4bc8de434535cc66d9ac9ad
   docs/models/components/QuestionPaginatedResponse.md:
     id: 1bf518a11044
     last_write_checksum: sha1:0f2e01526673c1ae576458a306c5360e2d620abc
     pristine_git_object: b231a60ce7e24089a5e90e9a6cc4a9c56630b4a1
   docs/models/components/QuestionResponse.md:
-    last_write_checksum: sha1:186d275b302004315a613b162464b3e693d29d27
+    last_write_checksum: sha1:d622c805bf112be23b28758d0d504a618e31bf55
   docs/models/components/QuestionResponseDataType.md:
     last_write_checksum: sha1:ce4e6ee8895a14e3c02a23ac19532854199af3d1
   docs/models/components/QuestionResponseFormat.md:
@@ -3400,7 +3390,7 @@ trackedFiles:
     last_write_checksum: sha1:f7ba5b46c35225d23e8f58b1f1872a2753ca6aa7
   docs/models/components/QuestionsPaginatedResponse.md:
     id: 100d16fb36c0
-    last_write_checksum: sha1:933c23e19285991f111dad8cae24e1f6d85b6e45
+    last_write_checksum: sha1:c0e20836362e1e27add950503648c973458849ca
     pristine_git_object: aec6f581339bf0b4b09c055dedec226ccaadf599
   docs/models/components/QuestionsPaginatedResponse1.md:
     id: 0bcad2d6eb9b
@@ -3474,11 +3464,11 @@ trackedFiles:
     pristine_git_object: a01eb3cec67e48abec69dd7bff04ea043e6641ee
   docs/models/components/RegistrationPackRequest.md:
     id: 0f3086c91ace
-    last_write_checksum: sha1:9371b9daca2cc88f79f569883063f76d7ffb0eef
+    last_write_checksum: sha1:6ef81facbaa4ebd4e4ea19c74dd2110bd70171d1
     pristine_git_object: 2066e94cb7f630f8ace54082bfee803321d8987d
   docs/models/components/RegistrationPackResponse.md:
     id: e87976c8fb63
-    last_write_checksum: sha1:df6895c3394ea6ea77014e00be10890a39fb143a
+    last_write_checksum: sha1:819f695deeb84447fc2a4499de5cbe9cc6db56da
     pristine_git_object: d515c2600289a2674c98e8cb192a1eb061486222
   docs/models/components/RegistrationPath.md:
     id: 0f9f624489f9
@@ -3566,7 +3556,7 @@ trackedFiles:
     last_write_checksum: sha1:d0994d6c12a02563fec8aed293388fe01c3f797f
   docs/models/components/Respondent.md:
     id: db66ad677671
-    last_write_checksum: sha1:4c2a2dcf374d8bd944c0da630c30e0b5934f03f5
+    last_write_checksum: sha1:9c3ef76de61949797b81c0bf1daf8c710a5af86e
     pristine_git_object: af26990edec2945bc3ccf0e63f148ce390588792
   docs/models/components/RespondentChapterReference.md:
     last_write_checksum: sha1:9e17c243665035049abd3d92a72765a2bff929c1
@@ -3730,7 +3720,7 @@ trackedFiles:
     pristine_git_object: da9026d8409fae09455780c680a1922e63d94bf6
   docs/models/components/ScoresJson.md:
     id: 58bebad45bf9
-    last_write_checksum: sha1:dd91eb77443fb7630fba95c9794b0cfef01e1a31
+    last_write_checksum: sha1:e444cc88cd28872da5567f512c61460e37da9668
     pristine_git_object: c2122d0915eb555f2bb722de994ea353342560de
   docs/models/components/ScoresJsonAttendee.md:
     id: ad06e9730b44
@@ -3778,11 +3768,11 @@ trackedFiles:
     pristine_git_object: a8f57bb561275e6e9f34a7b8f7a816664b3d3a14
   docs/models/components/SendEmailEventRequest.md:
     id: 02d4503238ea
-    last_write_checksum: sha1:3a583d5cb196c0ede279bfbd8360760c4fa006dc
+    last_write_checksum: sha1:e5d12c62a9ca53928a6198a61e7fa5a97240997b
     pristine_git_object: 088f50b109eb9a4202786a2a6d7a4a6d26629a2e
   docs/models/components/SendEmailEventResponse.md:
     id: 5592a72e132d
-    last_write_checksum: sha1:15890f70c81fa1cce683fd388173ffc6571725b7
+    last_write_checksum: sha1:7c170a0174337b735120a05e5f8bc3775606a8ae
     pristine_git_object: 3c43bfd9e007de7f13a7f6705212f80d73d8c98d
   docs/models/components/SendEmailRequest.md:
     id: c4e591ad94b9
@@ -3926,13 +3916,11 @@ trackedFiles:
     pristine_git_object: e6081d9d9287c0579e4647b5bd6ca66821255e52
   docs/models/components/SessionPollResponseSubmittedSessionActivity.md:
     last_write_checksum: sha1:6ca082f06c9b18a8f45acb163274f3a5027d8627
-  docs/models/components/SessionQaActionTypeJson.md:
-    id: 59cab0c4938d
-    last_write_checksum: sha1:fe352f9dd89fdc156ff4ac936b34af501bb6bb0e
-    pristine_git_object: a5fa4ffd7caa2654bd73b8be3385fb7f11a02e8e
+  docs/models/components/SessionQaActionType.md:
+    last_write_checksum: sha1:ca892f268b5a81c2ff8c6a3979108347671e28b5
   docs/models/components/SessionQaMessage.md:
     id: add6360021d5
-    last_write_checksum: sha1:a6a9a4d4edddab1961a0a9d32d96aba97b29c98f
+    last_write_checksum: sha1:1e3c0b8798b3222f262e4acca8a4da1a903e25ee
     pristine_git_object: a778e6486430957d618cad738bfa989e6e4e8b81
   docs/models/components/SessionQuestionAsked.md:
     id: 59585a5bd4b9
@@ -4007,11 +3995,11 @@ trackedFiles:
   docs/models/components/SleepingRoom2.md:
     last_write_checksum: sha1:12c1eba1c238d7ad4e2e640f07f21570a9e9c553
   docs/models/components/SleepingRoomBlock.md:
-    last_write_checksum: sha1:1ae51565ab18d7795b5068585e71f1ce6bd68020
+    last_write_checksum: sha1:494229d152c9067948c6301c89f8c1538d7e4027
   docs/models/components/SleepingRoomRequirement.md:
     last_write_checksum: sha1:b62ffae601c56592285f353be6546fdf4a338ad9
-  docs/models/components/SleepingRoomType1.md:
-    last_write_checksum: sha1:f084e2ba99ecfe07c51542f7896134c3cf0ae6e6
+  docs/models/components/SleepingRoomType.md:
+    last_write_checksum: sha1:725a07dcd4f2090e2ad0c21a7e7cfabbffb95f59
   docs/models/components/SocialMediaLinks.md:
     last_write_checksum: sha1:6cf02d67385b0fb508f1a8fa3bb0d80ea9a4cc98
   docs/models/components/Solution.md:
@@ -4216,7 +4204,7 @@ trackedFiles:
     last_write_checksum: sha1:8ca36eb7e6400bd0a61e02f738decfc2d20a5d5e
   docs/models/components/Survey.md:
     id: d0120cc1210b
-    last_write_checksum: sha1:7383dcdd36c67e36023054a348c805210803bb52
+    last_write_checksum: sha1:b8bdf602ccd194f4aed44349beb627d4fc8fdcb1
     pristine_git_object: b2b3310a0104876d7ce91f83291ae6bf71b561f7
   docs/models/components/SurveyAuthor.md:
     last_write_checksum: sha1:a48e87b5c329bfffc86aba76dbd5b2c1ac647f97
@@ -4307,26 +4295,26 @@ trackedFiles:
   docs/models/components/Transaction.md:
     last_write_checksum: sha1:51e4a5da54891d73dc733a630e4e0cd628c8e1aa
   docs/models/components/TransactionDetailResponse.md:
-    last_write_checksum: sha1:0f1ed745e56c4466483ea1f96e884c9b6ab63d4a
+    last_write_checksum: sha1:82b5b83cf71688df340d61d54a9e63278fb34cb7
   docs/models/components/TransactionDetailsPaginatedResponse.md:
     id: 5464c57b70f6
-    last_write_checksum: sha1:8d4dcd767dae0d801075dfd8981dcd78c9d3e4ae
+    last_write_checksum: sha1:2c45afec9c03d1e925ee3d2aa8266abbcd1edb0e
     pristine_git_object: 78a58e6de1153a656ecb87843ba4fb1aaf03e43e
   docs/models/components/TransactionId.md:
-    last_write_checksum: sha1:55f02dd7cbf77795d8eafe8cb0ba878e53f5cafc
+    last_write_checksum: sha1:f754cefff86c7b047d69c36f4fa21b43bd2ab68d
   docs/models/components/TransactionItemAccountResponse.md:
-    last_write_checksum: sha1:2c86570ee144c39908507f0e4554b66cf0c65e29
+    last_write_checksum: sha1:edeb6b6db305eea31b9530767ae10c80d6c5d69e
   docs/models/components/TransactionItemCreate.md:
-    last_write_checksum: sha1:5dd94f1549b1b46e0bab8c27d9b8dae07c15fc71
+    last_write_checksum: sha1:34f434b98b8d9389e6e45577ee24d60a7e275ae3
   docs/models/components/TransactionItemCreateInput.md:
-    last_write_checksum: sha1:785614bcb41d569017567a609fe14a6bc509b669
+    last_write_checksum: sha1:0e48eff47cc412dce983d8a77535eed82b695ea1
   docs/models/components/TransactionItemResponse.md:
-    last_write_checksum: sha1:f894345ebf86cd070ee86e5ceda171c98e9fb2fa
+    last_write_checksum: sha1:41bc154a84a02197b6898f1da4e93f10a32fc292
   docs/models/components/TransactionItemsAccountPaginatedResponse.md:
     last_write_checksum: sha1:2e40ac1b3874a862b2736e76a3a49aad45272e45
   docs/models/components/TransactionItemsPaginatedResponse.md:
     id: 8357b589f52f
-    last_write_checksum: sha1:d523e2f0e492f52b5b2da5a2695b0321c99b8475
+    last_write_checksum: sha1:2f234b529e7ed933491d3d6beca98ea9785a0f57
     pristine_git_object: 9836c6d0513ac89d16bf3900cea9dfcbe23b8e23
   docs/models/components/TransactionReconciliation.md:
     id: f9e7438fc0ca
@@ -4700,7 +4688,7 @@ trackedFiles:
     pristine_git_object: 1fe33e62638b15ad630e24464b32229f097d9625
   docs/models/components/Video.md:
     id: 01d3f407c130
-    last_write_checksum: sha1:4ab47303f5c9a8ed5238d75f550c5919ac9c50df
+    last_write_checksum: sha1:77c7fe24004bc73eed4142095682e86b51a62eb1
     pristine_git_object: c9a1e8ff582137df006cbcd986cf29dc5da0110a
   docs/models/components/Video1.md:
     last_write_checksum: sha1:70b31f1f2670b54bd16e27bf42f5c6891f1ea960
@@ -4711,7 +4699,7 @@ trackedFiles:
   docs/models/components/VideoError.md:
     last_write_checksum: sha1:77ce84c7619f0a8c12ad382fd8aaac54afadabca
   docs/models/components/VideoErrorCode.md:
-    last_write_checksum: sha1:3a8657f441cac3ea224c12f87e9ffe1f68a6cd49
+    last_write_checksum: sha1:bbd794a14cf6a7ff24b917f779fe37dea06f38a5
   docs/models/components/VideoRendition.md:
     last_write_checksum: sha1:c54bb12b767b70f401958689898f627aaa9fa3a7
   docs/models/components/VideoRenditionLink.md:
@@ -4774,14 +4762,14 @@ trackedFiles:
     last_write_checksum: sha1:e0b3f7afdc9b5b4a9eb0d1217c71d21532eb6b34
   docs/models/components/Webcast.md:
     id: ec318a968be5
-    last_write_checksum: sha1:5b63ab2d836f3b3e788984b983afd17180106f31
+    last_write_checksum: sha1:7d4e40e104619e00301f873f7117daf3c43689ed
     pristine_git_object: 9d654117342ef8eeded860d98005ba354d0868a8
   docs/models/components/WebcastHostLink.md:
-    last_write_checksum: sha1:d4224b4830621230eedfb830f03e34286aec2ea7
+    last_write_checksum: sha1:7ec38ca4510d99867a6c5a77ea9dbfa95a1691af
   docs/models/components/WebcastLink.md:
-    last_write_checksum: sha1:7f07d6226db552f9afc786558ccf95c27853be66
+    last_write_checksum: sha1:8805dfe04d659f4242b820946d5cf224bbdfe52a
   docs/models/components/WebcastLinks.md:
-    last_write_checksum: sha1:35c10199330e1df2a138a8da74a4a93c47aefdae
+    last_write_checksum: sha1:c4de6dabe1fbb58766d0fda5873539d9a1a87572
   docs/models/components/WebcastPaginatedResponse.md:
     id: 132254f9c28e
     last_write_checksum: sha1:17e09c9693abf7dd44509926b053a7156960ae83
@@ -4794,7 +4782,7 @@ trackedFiles:
     last_write_checksum: sha1:2dc762a5a1ac70e305be0c3a4a9ce85e674bdd67
   docs/models/components/Weblink.md:
     id: 185c565023f2
-    last_write_checksum: sha1:bd0e919fefe22da12cff38646730af2c7117c13b
+    last_write_checksum: sha1:8750b46b0e7456558e169d05176d4aaadd607afb
     pristine_git_object: 6a804dfa5f19a82b7cf9075a99edf38572909f2c
   docs/models/components/WeblinkListResponse.md:
     id: bbf7ab710399
@@ -4830,8 +4818,8 @@ trackedFiles:
     last_write_checksum: sha1:e4ea86d85ba49b7b3679566e2cc3e36784df98cd
   docs/models/errors/ErrorResponse12.md:
     last_write_checksum: sha1:d8cb6c3aac3efb2e59609c9c118859733075bc83
-  docs/models/errors/ErrorResponse17.md:
-    last_write_checksum: sha1:e9a4b3eaf829d536acf14815bbcd4a199f4e0324
+  docs/models/errors/ErrorResponse18.md:
+    last_write_checksum: sha1:3b900c6043ae424273aeb9f3874f62ddc857976f
   docs/models/errors/EventRoleAssignmentNotificationFailureResponseException.md:
     last_write_checksum: sha1:b3b3c0b3f14abd8a0b8db1ae972c17f243733296
   docs/models/errors/Oauth2TokenPostResponse0Exception.md:
@@ -5714,7 +5702,7 @@ trackedFiles:
     pristine_git_object: 060393012cb77341b1e131279a10dfbc76d9d552
   docs/models/operations/FilterCommunicationLogMessagesRequest.md:
     id: "627765619461"
-    last_write_checksum: sha1:64259ccf7b92df857eff52c6eeabddd065040b65
+    last_write_checksum: sha1:91d704060eb5d06ed2b40e9724b534970305e2d2
     pristine_git_object: 145c8d4dd8042b696e91a63327cb49ffeeef73dd
   docs/models/operations/FilterCommunicationLogMessagesResponse.md:
     id: 9e3bd6988614
@@ -5749,7 +5737,7 @@ trackedFiles:
   docs/models/operations/GetAccountOrderItemsByOrderIdResponse.md:
     last_write_checksum: sha1:2618bec3f6833841b43d01c6f2233c1be5cde427
   docs/models/operations/GetAccountOrdersRequest.md:
-    last_write_checksum: sha1:96f89d05b49df18ec8e577fc84a562f44959987d
+    last_write_checksum: sha1:559b00b86096a2d54e91e1437c129c978618ffba
   docs/models/operations/GetAccountOrdersResponse.md:
     last_write_checksum: sha1:cfa9ab71ab02d4bfff2514e1aafe40d2d95290f6
   docs/models/operations/GetAccountTransactionItemRequest.md:
@@ -6014,7 +6002,7 @@ trackedFiles:
     pristine_git_object: e4c222c9072603dd6580cd38fafb76d93adc2fa5
   docs/models/operations/GetCommunicationLogMessagesRequest.md:
     id: c66a6bc08bc3
-    last_write_checksum: sha1:cd82380c38bd7082464d4047d28036789006174b
+    last_write_checksum: sha1:7de33e47f7c49bbf7b0569c60d0aea1db5e56dba
     pristine_git_object: 029f19030813ba15f2502d4dae977def8d9ecbce
   docs/models/operations/GetCommunicationLogMessagesResponse.md:
     id: fceca0700b7b
@@ -6022,7 +6010,7 @@ trackedFiles:
     pristine_git_object: 1874e2e09fd8ce59a8b4783deb97b4be5e7573b0
   docs/models/operations/GetConfigurationResponse.md:
     id: 6dc26b81dfbc
-    last_write_checksum: sha1:e062992f604c14d2a6ee9f19215866c160583b2d
+    last_write_checksum: sha1:568a2f2ddb5e25ffd1f32ae4416b558a044ea0d9
     pristine_git_object: cb28957d7ba48e8f53d315de56ac181cd7af2b47
   docs/models/operations/GetContactByIdRequest.md:
     id: 013e9637a8b4
@@ -6318,11 +6306,11 @@ trackedFiles:
     pristine_git_object: 96d17e2bd3b09b3e8bdade9df25cb0d2d0312085
   docs/models/operations/GetFileRequest.md:
     id: f0e97a61cd47
-    last_write_checksum: sha1:53ace4ad1b28551620eee1d70a6af35d7329d5c7
+    last_write_checksum: sha1:c7190f3d1c760dc9c0b426a092e143b7562f06fc
     pristine_git_object: 2a8a9bbd51f5db2daf5ef0701652b43aa109e300
   docs/models/operations/GetFileResponse.md:
     id: 0970fe244a47
-    last_write_checksum: sha1:403ebd344f7fd74ebb914a1b3f2ae3391e1b862e
+    last_write_checksum: sha1:976bd030ff22e3b5ded9beb7171ac2b0cc05188a
     pristine_git_object: 66b507dab9b1efcbbc27f78f280c3ee837570f21
   docs/models/operations/GetHotelRequestsRequest.md:
     id: 004220d70385
@@ -6502,7 +6490,7 @@ trackedFiles:
     last_write_checksum: sha1:833e0d7ab6835eff71be2058fe4b2acab6353827
   docs/models/operations/GetOrderItemsRequest.md:
     id: a25656afeb07
-    last_write_checksum: sha1:1356a21bef93305075e05289f042d02aa97f73e2
+    last_write_checksum: sha1:6f033f8f0323f5523a6387c5455f9900b8a2743f
     pristine_git_object: d424717d05140064f94255d4d0749320c98e7e96
   docs/models/operations/GetOrderItemsResponse.md:
     id: 83078311e27e
@@ -6510,7 +6498,7 @@ trackedFiles:
     pristine_git_object: 47ec363e2163120f228396fbeeff238cacfd7027
   docs/models/operations/GetOrdersRequest.md:
     id: 4a78962b4cc9
-    last_write_checksum: sha1:12eede77a4723f2086ca4ca9d4de7240f95bcf2d
+    last_write_checksum: sha1:14adfa46251f8d05dba8fb8d3dfca2cee1fbae66
     pristine_git_object: b47800d598e51e37490a79b16a163c050ca74e7f
   docs/models/operations/GetOrdersResponse.md:
     id: e25b42ff04a6
@@ -6878,7 +6866,7 @@ trackedFiles:
     last_write_checksum: sha1:66349141f53d65067cd47683f984a455b740fe62
   docs/models/operations/GetTransactionsRequest.md:
     id: 0cbbd33ea548
-    last_write_checksum: sha1:0d8733c61953b2827204c2da724325e0d67bbeab
+    last_write_checksum: sha1:3281f1b75e62ebca110adfe6644ccb990cd28a2e
     pristine_git_object: ef5ce5ec598288c9211dd778712d88256b7e28bf
   docs/models/operations/GetTransactionsResponse.md:
     id: 1599a00c3fc6
@@ -7810,7 +7798,7 @@ trackedFiles:
     pristine_git_object: 9c7f1d0ee71e7a8114f6a1ca03e817e0bead7617
   docs/models/operations/ListWebcastsRequest.md:
     id: 40beda17f59d
-    last_write_checksum: sha1:fc2b2bad30f783c2d7968a789b74db1c6e7165d1
+    last_write_checksum: sha1:e496caa5101a7560657819c5bb2e3f73bb33f111
     pristine_git_object: 1de5527428cd37cf3f6d3f32356827c80abae989
   docs/models/operations/ListWebcastsResponse.md:
     id: 7c73392490c1
@@ -7906,7 +7894,7 @@ trackedFiles:
     pristine_git_object: cc156129e5f1728053c6f70af4df729b0d7db71d
   docs/models/operations/PostTransactionsResponse.md:
     id: 15d98e6f2e65
-    last_write_checksum: sha1:52d48d2b573d7cab69ed762f145c4b9446748fbf
+    last_write_checksum: sha1:12873b9b903649ac17643615e80c61ef9f704eed
     pristine_git_object: 82e99f70e2e880f53af4756e6783f675d205a9d2
   docs/models/operations/PropertyApiGetBrandRequest.md:
     id: 8140f5f9ae81
@@ -8134,7 +8122,7 @@ trackedFiles:
     pristine_git_object: 3a4f1855e47e14db2ee710cba26d2df3f5ed3ba5
   docs/models/operations/UpdateConfigurationResponse.md:
     id: 23fa3e48fb45
-    last_write_checksum: sha1:29e52eac0d2f9fa4f6eb3d24fc9c2feaab4b7683
+    last_write_checksum: sha1:584a9f8d28c74cfe72e4a86b6b2cef539719e6ea
     pristine_git_object: 3ddcb84f9ba3f524bb2ec65df7c4ae4dd569a658
   docs/models/operations/UpdateContactByIdRequest.md:
     id: 344c6fcb6898
@@ -8542,7 +8530,7 @@ trackedFiles:
     pristine_git_object: 609efe964e38edcf82fde793c37443b7539bd852
   docs/models/operations/UploadFileResponse.md:
     id: 84a0c8c7f1ef
-    last_write_checksum: sha1:3634f8615420ba242c4d8edce27fa598915bc038
+    last_write_checksum: sha1:4513f6c93549beadf7f9486bffb44b4526a58755
     pristine_git_object: f2068e67ee68debe701f0be0717dae06896d6302
   docs/models/operations/ValidateTokenResponse.md:
     id: 0430357c7563
@@ -8562,11 +8550,11 @@ trackedFiles:
     pristine_git_object: 10c9272859135fba61aa800bb85493661a66afae
   docs/sdks/attendeemessages/README.md:
     id: 24bccf18f737
-    last_write_checksum: sha1:c3b830bb88c35b6af0cc6b91c3dcd6463305969b
+    last_write_checksum: sha1:08f7b670f48133adb72fdcb425d0803ee70928c3
     pristine_git_object: 704005d199d199defd2dbf54d34ee99a49527bce
   docs/sdks/attendees/README.md:
     id: 99bffbf21091
-    last_write_checksum: sha1:26a60049a80febdf66616a25ee33078f9c8db5ab
+    last_write_checksum: sha1:d4e6e543299353b856d0af9467892c8dcd20b1d2
     pristine_git_object: 51133187a510f849cafd047132648b314d92466c
   docs/sdks/audiencesegments/README.md:
     id: a2ccf2d6ee02
@@ -8604,11 +8592,11 @@ trackedFiles:
     pristine_git_object: 188bd86fe814ad329945bba50e87c7acdfb46082
   docs/sdks/compliance/README.md:
     id: b4d24a1a4b65
-    last_write_checksum: sha1:2e13e76773f81d1138e518ff3432af1f80c12776
+    last_write_checksum: sha1:085ea6487d39008ed94eac92c70fc9412a2e232f
     pristine_git_object: 8640068862d51e6fb5f81c9a64571ababf83b978
   docs/sdks/contacts/README.md:
     id: 4174fb287a81
-    last_write_checksum: sha1:9e34ba6bf0d9bbbef4226ba45aa926f2144057c4
+    last_write_checksum: sha1:3a0028f5df917456a217a72bf691400118d57a77
     pristine_git_object: eeda9f92822eda06457447bb5c632a14f1b03f39
   docs/sdks/customfields/README.md:
     id: a205cef73249
@@ -8636,7 +8624,7 @@ trackedFiles:
     pristine_git_object: 9b702106766b9fcad1fd2dde1cb5b2b424719715
   docs/sdks/events/README.md:
     id: cf45a4390b9b
-    last_write_checksum: sha1:c9a723c71a1962d9cc9808848ba14a5bc9ab62f7
+    last_write_checksum: sha1:234262df6c88f37027f7961d64321d0231893571
     pristine_git_object: a155c9c995555e8cf43829631cc8a236fd354da4
   docs/sdks/eventsplushub/README.md:
     id: 5f184d5bdfcc
@@ -8648,19 +8636,19 @@ trackedFiles:
     pristine_git_object: eede402a85e1da20c1034fe85358d6075234a769
   docs/sdks/exhibitor/README.md:
     id: cb0578099210
-    last_write_checksum: sha1:438639366eb053fc97f08ba88356a65fa166b409
+    last_write_checksum: sha1:c9954920330395d4f8daca57b1698222320e4e51
     pristine_git_object: 0602007e1d41c51681c190985c6cff8d835cc46e
   docs/sdks/exhibitorcontent/README.md:
     id: 7cecd37f6b66
-    last_write_checksum: sha1:7acd6d03a116b2e061d901fb35850408b7dc110b
+    last_write_checksum: sha1:4f87a9d8b433131187f6dda6b9d3064e4f35f117
     pristine_git_object: e6d9116287aa63517ede1aed81dbf053cc7cbb46
   docs/sdks/exhibitorteam/README.md:
     id: f5b7c80d738e
-    last_write_checksum: sha1:29a53bbd7394d523aa16f0b4752a964de95e5dd0
+    last_write_checksum: sha1:0844e79dd1f82f9f5794a3dea209cd90fc5da4bf
     pristine_git_object: 1d1f063cae353ff50936d7fa265eda6a25650e28
   docs/sdks/file/README.md:
     id: 2e0e7ec90c9f
-    last_write_checksum: sha1:686278cc344f4d1469567319a042bbc502420826
+    last_write_checksum: sha1:d43b16e82a3b1e08d717fa04ab0a9fe3945e16bd
     pristine_git_object: 8e71c6a728d2f6dffe5fdcdc617bcb15c7b67f1a
   docs/sdks/hooks/README.md:
     id: 5ea596d7a5b4
@@ -8683,7 +8671,7 @@ trackedFiles:
     last_write_checksum: sha1:2484cc3927ae07da4b1b2bde6db8ceb5c44ea4e8
     pristine_git_object: 0179b4309efed6c06dc31e70ac235bf1de619337
   docs/sdks/orders/README.md:
-    last_write_checksum: sha1:afa5c5f4e3b9b5b8d75db33b33b407017219e8ad
+    last_write_checksum: sha1:e104294e3b78c008003903346a8004a0966375d1
   docs/sdks/processform/README.md:
     id: 0d23c161e66c
     last_write_checksum: sha1:eecb7f6446807344198b51ff903f339b72f58d6a
@@ -8721,7 +8709,7 @@ trackedFiles:
     last_write_checksum: sha1:5c779d8a2a59eca9b8bf31641dfb610ab72282ea
     pristine_git_object: f2ec0d237695846e602252d7349f640c49854768
   docs/sdks/transactions/README.md:
-    last_write_checksum: sha1:d0bd7910a123a2f8d34677ce76a0e5c9fcef15ea
+    last_write_checksum: sha1:b71ed55ebcacd748024d507ebbe383d221e4af4d
   docs/sdks/travelaccounts/README.md:
     id: 361add025274
     last_write_checksum: sha1:12627e025124fed7d84383bfb87c5e7f215e2c6a
@@ -8744,7 +8732,7 @@ trackedFiles:
     pristine_git_object: e340e49b38b5531e795df74195ccaed5136eb492
   docs/sdks/userscim/README.md:
     id: 50529a579425
-    last_write_checksum: sha1:a29dbb47914ec474005be9f724d52bcc855aed3b
+    last_write_checksum: sha1:6b136f12a1e2ff63852ba4a66808eb53f44970f6
     pristine_git_object: ce24bc35e6c90e161c09b86666c9b6463dafae29
   docs/sdks/venueavailability/README.md:
     last_write_checksum: sha1:3d4cb53827800b34f2265953bf7c821270c65673
@@ -8762,7 +8750,7 @@ trackedFiles:
     pristine_git_object: 739798bbab56dace58297b02ec7b27291cf60518
   docs/sdks/webcasts/README.md:
     id: c8f61e26dc11
-    last_write_checksum: sha1:384eddec21cb4b5f2578ab8abe7f521090ca0dd9
+    last_write_checksum: sha1:146919b3a8431e38f9e139755cc9613457d700d8
     pristine_git_object: dcef450efbeb41874b5e19dc4773bef15871843a
   docs/utils/Blob.md:
     id: 3d9a7c4ad67a
@@ -8770,7 +8758,7 @@ trackedFiles:
     pristine_git_object: cda742065b0bb30407900c4d39885b8db164b9b4
   gradle.properties:
     id: 2afbb999f001
-    last_write_checksum: sha1:c35d908bfe8d5edb89f2c3b69bad0248cc31daef
+    last_write_checksum: sha1:86cb2e6c7d49254ff1bb65a5ffc4983de7acad74
     pristine_git_object: 6da141a8453a679109d12dba513b6d08b9e37fd5
   gradle/wrapper/gradle-wrapper.jar:
     id: ec27dae6e852
@@ -8814,7 +8802,7 @@ trackedFiles:
     pristine_git_object: 50665005381cd4d93c1c835192ae9a9deeb8aaa7
   src/main/java/com/cvent/AsyncAttendeeMessages.java:
     id: 95e25d94b212
-    last_write_checksum: sha1:c1b54ddf94e1e746a225c2704072faf5fa881ed7
+    last_write_checksum: sha1:a65b3826f69b0da7137960299a30d4ef0cdb4e76
     pristine_git_object: 991e12fe47e43e8b4cbce15548f62dd4d12bd17d
   src/main/java/com/cvent/AsyncAttendees.java:
     id: 3f3b3c8aa99e
@@ -8856,11 +8844,11 @@ trackedFiles:
     pristine_git_object: bf652ca1993e5b73039cc72d8f5f849c99ae4b03
   src/main/java/com/cvent/AsyncCompliance.java:
     id: bf5663e1d9a8
-    last_write_checksum: sha1:67039c61b120542b4f00447552d8faea95517a6c
+    last_write_checksum: sha1:6fe6d717801eb3ae33316474d93a59ff5c1f4a38
     pristine_git_object: 077850aa68375b492df3478027b837ad2f431a17
   src/main/java/com/cvent/AsyncContacts.java:
     id: b077548feda0
-    last_write_checksum: sha1:7d07153bd588fc48e93de4e2e7bf3f9ab193ba4a
+    last_write_checksum: sha1:be33434a3ba7b7f2efdaa60e5d89a2a0cb2345df
     pristine_git_object: 35632463bcc7cc5e33926485582c55f22f797786
   src/main/java/com/cvent/AsyncCustomFields.java:
     id: a3be48d1def3
@@ -8868,7 +8856,7 @@ trackedFiles:
     pristine_git_object: d2750f4c1dd063e160ac8b42105e3350a77b9192
   src/main/java/com/cvent/AsyncCventSDK.java:
     id: 3d41ccbb3604
-    last_write_checksum: sha1:924fac68af6726362db1acc9f5f269ac3494e90c
+    last_write_checksum: sha1:59e9fd207a383130cceeff382ebe6a858aae008c
     pristine_git_object: 91ab4b576419398d5dfa7189f6dbf60c8f32176b
   src/main/java/com/cvent/AsyncDiscounts.java:
     id: 0e60d514801e
@@ -8896,7 +8884,7 @@ trackedFiles:
     pristine_git_object: 16d95816508b654f63c788cf9d926f65d4f51595
   src/main/java/com/cvent/AsyncEvents.java:
     id: f0df984cd544
-    last_write_checksum: sha1:927ffb6d0b687a9a79c77dcd78e48fb50adaad82
+    last_write_checksum: sha1:cf81fedcb52a597e247824723d8a5563fc240a2b
     pristine_git_object: 807ef57d30ff958436aa808f07a18f7315f48b5e
   src/main/java/com/cvent/AsyncEventsPlusHub.java:
     id: def02d8cf79e
@@ -8916,7 +8904,7 @@ trackedFiles:
     pristine_git_object: 4d5efabc7eb0ca795f8ae0d4dbe4ebac7081e31a
   src/main/java/com/cvent/AsyncFile.java:
     id: 3317b7a96e74
-    last_write_checksum: sha1:61126ecca64ed92c21d224ae0705a18a72ea8e36
+    last_write_checksum: sha1:7f9ddb3d05e5cb6805a80abed504363c5b46c63c
     pristine_git_object: aa45f2dd908dc7c27efc7f3b7d85989cf23f4c35
   src/main/java/com/cvent/AsyncHooks.java:
     id: f735bf2441de
@@ -8939,7 +8927,7 @@ trackedFiles:
     last_write_checksum: sha1:38e1c4bda3d44db44ce93a518d429990d2e613b9
     pristine_git_object: 2a363b46c900e245520578e3a2696ab46d5175e9
   src/main/java/com/cvent/AsyncOrders.java:
-    last_write_checksum: sha1:4b743f63236c623fc71e25685f38ef5b6d26fdb2
+    last_write_checksum: sha1:9ce3d7be6eded7c67678e23b7765cbffba77300d
   src/main/java/com/cvent/AsyncProcessForm.java:
     id: e0cb23c12345
     last_write_checksum: sha1:1cf032b69449c195a26e7052c0c335d7c8722277
@@ -8977,7 +8965,7 @@ trackedFiles:
     last_write_checksum: sha1:dfa0f04efb5d421c630e45cb925f56163bd976f4
     pristine_git_object: b32d2314045f274ed57bce3d17dcde552d6afa80
   src/main/java/com/cvent/AsyncTransactions.java:
-    last_write_checksum: sha1:94e20fd9e0e5f7f66e0af4e0315dd84ee07f923b
+    last_write_checksum: sha1:c37a18d6c85e09c6d17f2abd2b493852669bb768
   src/main/java/com/cvent/AsyncTravelAccounts.java:
     id: de4f45cf4a16
     last_write_checksum: sha1:2f1cfdf15a28c41515f6537973b3bebb2dafd05f
@@ -9018,7 +9006,7 @@ trackedFiles:
     pristine_git_object: 239e8d9dd6430d9ad45b8d24d41cc3f07bfedfe2
   src/main/java/com/cvent/AsyncWebcasts.java:
     id: 6af1024cd4f2
-    last_write_checksum: sha1:b2d3ff930d5b7da816a8b948bd18957caca31154
+    last_write_checksum: sha1:1714e69fd76c1c4a174d1bde9d161e84fc2394e7
     pristine_git_object: 6d7905fe3e71acd754f1951c43e44ce250550e44
   src/main/java/com/cvent/AttendeeActivities.java:
     id: 3734faf0d3ac
@@ -9030,7 +9018,7 @@ trackedFiles:
     pristine_git_object: 059d48c1a25ba3ea61c9a925100fed9fe4cfbd88
   src/main/java/com/cvent/AttendeeMessages.java:
     id: 026e40873e03
-    last_write_checksum: sha1:dcca5d52a929bad293b121acaedcf66d9b6b3dfd
+    last_write_checksum: sha1:171553235b657677792cef4974613679585f39ab
     pristine_git_object: e20b670d734140a4edb347dfddc3dce07925a392
   src/main/java/com/cvent/Attendees.java:
     id: 25510ead034d
@@ -9072,11 +9060,11 @@ trackedFiles:
     pristine_git_object: 8c07a9e176c3dc6f4506644c76ad807608b20955
   src/main/java/com/cvent/Compliance.java:
     id: e5f412bc9742
-    last_write_checksum: sha1:59497bf33f6cb202f73dcce6daf6108f38203ccd
+    last_write_checksum: sha1:750c6eac2b7484afcafdf358dcf3edf84db914ba
     pristine_git_object: 31c3ac7470c73368fccaff175fef0b428eeba138
   src/main/java/com/cvent/Contacts.java:
     id: e6db800d4233
-    last_write_checksum: sha1:480d40b847aa3bf0ff091617515434b37cc41893
+    last_write_checksum: sha1:7494fbf9818f2dcb2d4238cb0238a73267ab0a3d
     pristine_git_object: 05f85b6a11560a6baaf198f27a01768cb69ba14f
   src/main/java/com/cvent/CustomFields.java:
     id: 45e50996a2a1
@@ -9084,7 +9072,7 @@ trackedFiles:
     pristine_git_object: fba7bb77908632105cf2fcbe226b002da7001b0e
   src/main/java/com/cvent/CventSDK.java:
     id: 4a420697fa3d
-    last_write_checksum: sha1:eff228b809d5f7c5550ca2b7abc6b9c68102e490
+    last_write_checksum: sha1:9ad807616baab5d53679d00029d4c5f178604ef7
     pristine_git_object: 80c41313e2060978bc5d97ac0b629a1ec05252db
   src/main/java/com/cvent/Discounts.java:
     id: b320961e983a
@@ -9112,7 +9100,7 @@ trackedFiles:
     pristine_git_object: 9c4626406e5a8b2354048223d94a1bc35af42648
   src/main/java/com/cvent/Events.java:
     id: a10ccc6cdc25
-    last_write_checksum: sha1:360b2cebbbe498c3810c45383cc8124bac4d9cfd
+    last_write_checksum: sha1:df0ded704b78c7fadef1742415e1677fa1c21a9d
     pristine_git_object: 0ec187cf4b221451090af7411e098968c6c1df7b
   src/main/java/com/cvent/EventsPlusHub.java:
     id: b4035ceab44b
@@ -9132,7 +9120,7 @@ trackedFiles:
     pristine_git_object: cdcb5835480417b5fa74921fc0ad758cf9de2877
   src/main/java/com/cvent/File.java:
     id: 1c810c64d8d1
-    last_write_checksum: sha1:9e9d9a146c10f27b5f91a1270530c9d750df2890
+    last_write_checksum: sha1:10eb4dc32202abeebfb27da57e8305013442e73a
     pristine_git_object: 075ffbd3b981f43298db489dcdce1ab1024274b4
   src/main/java/com/cvent/Hooks.java:
     id: ef6a2eb9fb52
@@ -9155,7 +9143,7 @@ trackedFiles:
     last_write_checksum: sha1:939cba13fd7ce6dc74079c711e611b2c022fdcc3
     pristine_git_object: 7fac550da9fb7ddfccd9f9457297ff746a1cbf40
   src/main/java/com/cvent/Orders.java:
-    last_write_checksum: sha1:d213ca050dff819f0016e741f5a1745fe5fab42a
+    last_write_checksum: sha1:ca1125566c53b675e8a2923ebcbc989c77d0a85f
   src/main/java/com/cvent/ProcessForm.java:
     id: 37b1c5cc9454
     last_write_checksum: sha1:7e21dfafeb3562944644e867dd6a859edec7db16
@@ -9174,7 +9162,7 @@ trackedFiles:
     last_write_checksum: sha1:b9175279c296a727ce26feb93dc2e08bf72ba743
   src/main/java/com/cvent/SDKConfiguration.java:
     id: cdb9837839f5
-    last_write_checksum: sha1:a420b81e9d39c51583a5cc484214443d3413c314
+    last_write_checksum: sha1:9ae72a55fda1053d8f9b04109c1ef5855664f0b9
     pristine_git_object: 4b98b23f51bc18bad5890089f44055b6187ed9f0
   src/main/java/com/cvent/Seating.java:
     id: 70583b24bb9b
@@ -9201,7 +9189,7 @@ trackedFiles:
     last_write_checksum: sha1:888a3cd0dc3dd580f88241f48c0cb35846d7c9db
     pristine_git_object: 915b8a1565ca2469951ae31d0455d628f74b74a4
   src/main/java/com/cvent/Transactions.java:
-    last_write_checksum: sha1:a6796f3269a845de00861dc1e2fa57f126be9261
+    last_write_checksum: sha1:2c8ed9d6d7233d0c2f493fdb8488e0e879f75a28
   src/main/java/com/cvent/TravelAccounts.java:
     id: 5533601a56e1
     last_write_checksum: sha1:cea59da040e600ba949e4bfacc4d0ecfdc8e06f0
@@ -9242,7 +9230,7 @@ trackedFiles:
     pristine_git_object: 58b88ba4277007e360d972c52ee0133dc62ff10c
   src/main/java/com/cvent/Webcasts.java:
     id: 41fa8aed19c8
-    last_write_checksum: sha1:c974df2d51e609a83bc14020bf7b40227593563c
+    last_write_checksum: sha1:0ce03e5598016454c1f6fbe9a34582abc88bec08
     pristine_git_object: 9f52ab25e40400e59569655535332fd984f56e00
   src/main/java/com/cvent/hooks/ClientCredentialsHook.java:
     id: f663c5917629
@@ -9451,7 +9439,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/AirActual.java:
     last_write_checksum: sha1:97d5e320b4c6444ab1deae42ee290a57251f0636
   src/main/java/com/cvent/models/components/AirActualDetail1.java:
-    last_write_checksum: sha1:4a00ee60de5f8ad88af55a7f4b387ee56fb7ff46
+    last_write_checksum: sha1:01f5fe9f985a4fab50649b61956b82b985b04939
   src/main/java/com/cvent/models/components/AirActualDetail2.java:
     last_write_checksum: sha1:d8ac1a4ae6f0c9a16d158a6c5bd5ee062b896a62
   src/main/java/com/cvent/models/components/AirRequest.java:
@@ -9459,7 +9447,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/AirRequesterType.java:
     last_write_checksum: sha1:a2ffdc8d36b36c4638a3ef7edd3d56f9d5d387d2
   src/main/java/com/cvent/models/components/AirReservationDetail1.java:
-    last_write_checksum: sha1:197c525651d30b8213a4ed77dfe50ec35fda7661
+    last_write_checksum: sha1:b153d06c838153683f1fc14dae9e5e468080dc59
   src/main/java/com/cvent/models/components/AirReservationDetail2.java:
     last_write_checksum: sha1:275212deb75464bb31f39324201d10614c8913af
   src/main/java/com/cvent/models/components/AirlinePreference.java:
@@ -9479,7 +9467,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/AlternateQuestion.java:
     last_write_checksum: sha1:65278f95c9fd038b0bc6972744cf720401469175
   src/main/java/com/cvent/models/components/AlternateTravelDetail.java:
-    last_write_checksum: sha1:16fc4cc7b896f33e7594db8e9a0067cbb1e65682
+    last_write_checksum: sha1:aef0f5b47195f0dbdc41eebc0c5b6014fac306de
   src/main/java/com/cvent/models/components/AlternateTravelPaginatedResponse.java:
     last_write_checksum: sha1:d98fc885ab26aeb6c368e877b6c5f59147bac6c4
   src/main/java/com/cvent/models/components/AlternateTravelPaginatedResponsePaging.java:
@@ -9646,26 +9634,28 @@ trackedFiles:
     last_write_checksum: sha1:9a2d4200416ed10bb412474dc028d4973a33ea8d
   src/main/java/com/cvent/models/components/AssociatedRegistrationPath.java:
     last_write_checksum: sha1:63ac0e2ca4bf9d55000b74b8f2da258c9c6bd911
-  src/main/java/com/cvent/models/components/AttachmentJson.java:
-    last_write_checksum: sha1:4f99583773e055f54d0a1c333c70a35496febc12
+  src/main/java/com/cvent/models/components/Attachment2.java:
+    last_write_checksum: sha1:af1950e2eda95c0df01cfedef3679c3d854b4549
   src/main/java/com/cvent/models/components/AttachmentSource.java:
     last_write_checksum: sha1:5a43c9bdb8514114b9d824586c8880926cffcae0
   src/main/java/com/cvent/models/components/Attendee.java:
-    last_write_checksum: sha1:29e1cfbd20948b1811f0c21a6b149f7cc465b2a3
+    last_write_checksum: sha1:f1471a8e68341b167d5090e4b0adeb25e3bfc755
   src/main/java/com/cvent/models/components/Attendee11.java:
     last_write_checksum: sha1:9e82e98b39375caf010e20551c66d12590c348f0
   src/main/java/com/cvent/models/components/Attendee12.java:
-    last_write_checksum: sha1:eb1b004fefd433b7b9199cef7ec1cdb1add963cd
+    last_write_checksum: sha1:22d62d252c7805cb9dbf85d3ad4a5602d8c6091a
   src/main/java/com/cvent/models/components/Attendee13.java:
-    last_write_checksum: sha1:8c787a9eec12ed22e7f6f790a02a270222dab235
+    last_write_checksum: sha1:eb1b84dbcff18ac0941ef3f3f11a4be6ce167703
   src/main/java/com/cvent/models/components/Attendee1Event.java:
     last_write_checksum: sha1:f11df7e83ee9b7a7e034d08584d28e13541d82f8
   src/main/java/com/cvent/models/components/Attendee1Lookup.java:
     last_write_checksum: sha1:0e19d0ac24fad4f1233d37e1a2e061aa5dede320
   src/main/java/com/cvent/models/components/Attendee2.java:
-    last_write_checksum: sha1:1594338e47cad65fb5b2ed32b67a4ab1178cb02b
+    last_write_checksum: sha1:26fb2905f373dd7ba438f8dea9cc98b67aea9594
   src/main/java/com/cvent/models/components/Attendee3.java:
-    last_write_checksum: sha1:24fd047df41778f2537372ddc04556390336758c
+    last_write_checksum: sha1:ad57eb737fd1586a4b661a4f9c486635ba5cadbf
+  src/main/java/com/cvent/models/components/Attendee4.java:
+    last_write_checksum: sha1:5639b0369ca11d69590ecad428e569500598d162
   src/main/java/com/cvent/models/components/AttendeeActivitiesPaginatedResponse.java:
     id: fa1fb86e61be
     last_write_checksum: sha1:3aef2b736e1eeea8480847aa8c510b15c5ff1b7d
@@ -9742,7 +9732,7 @@ trackedFiles:
     last_write_checksum: sha1:a16bb875fcf137f1338d145295f3d6b9f07a498b
   src/main/java/com/cvent/models/components/AttendeeInsights.java:
     id: fe78fb341233
-    last_write_checksum: sha1:65234c978bf70fba424bb4a50ed6e829fd5a2ceb
+    last_write_checksum: sha1:f14d1d77016e415f774b69c6fdbe1531a5450de6
     pristine_git_object: 8ba31dfecd76e179bba633ba7dab3b74192e9ffc
   src/main/java/com/cvent/models/components/AttendeeInsightsPaginatedResponse.java:
     id: edd9cede4bde
@@ -9774,14 +9764,10 @@ trackedFiles:
     last_write_checksum: sha1:593516a76958f5265babdde66f98dd00a808779e
   src/main/java/com/cvent/models/components/AttendeeInvitesBulkResponseItem1Data2.java:
     last_write_checksum: sha1:8807fc220b3e8aa3a8d932da3355f765846d46db
-  src/main/java/com/cvent/models/components/AttendeeJson.java:
-    id: ec31e11ba87d
-    last_write_checksum: sha1:ce00786789a82d9271c09c7d6080d3ed1a1f8e4c
-    pristine_git_object: 039d4a58ffbbdcf1030c4d155b3b2af25e02493a
   src/main/java/com/cvent/models/components/AttendeeLink.java:
-    last_write_checksum: sha1:a9dea6927a1159d8001dca36c96d286fc9d8abc6
+    last_write_checksum: sha1:68722951ed59461a6cb726d29f71444d55603124
   src/main/java/com/cvent/models/components/AttendeeLinkBulkResponseItem.java:
-    last_write_checksum: sha1:e07575ac38e9983a024e4216109051bc97c9906c
+    last_write_checksum: sha1:429a59480f1d1c384c017c801821881f3b780120
   src/main/java/com/cvent/models/components/AttendeeLinkBulkResponseItemData.java:
     last_write_checksum: sha1:f3b016ffc2f9be278f773576caf883128d7f9939
   src/main/java/com/cvent/models/components/AttendeeLinkPaginatedResponse.java:
@@ -9861,7 +9847,7 @@ trackedFiles:
     last_write_checksum: sha1:55bf9ff236794da56a4d6874c8a1afa78671ebdf
     pristine_git_object: d84f035be6dc9e2bc438636e20f235fff842c711
   src/main/java/com/cvent/models/components/AttendeesPaginatedResponse.java:
-    last_write_checksum: sha1:c8e7026b5722d45f1f424f982acec0b5a657cda4
+    last_write_checksum: sha1:8e5057312003cf7a7827ee431244a523ac9d9564
   src/main/java/com/cvent/models/components/AttractionAddress.java:
     last_write_checksum: sha1:1b08abdb9f2467238bb0e24f6da3f612f1201e96
   src/main/java/com/cvent/models/components/AttractionDistance.java:
@@ -9925,7 +9911,7 @@ trackedFiles:
     last_write_checksum: sha1:c802a19176b8742f0d17493aed295b0d87399574
     pristine_git_object: 85113bca6597845f9a97a96bd1425fbbd58032c6
   src/main/java/com/cvent/models/components/AvailablePackage.java:
-    last_write_checksum: sha1:e55a8fd6e730992d6cb1df0bc65f0ce966690a91
+    last_write_checksum: sha1:e31ffc2d277d7fb0e7bd960b5eb600a05344599c
   src/main/java/com/cvent/models/components/AvailableTimeJson.java:
     id: f1a03870db39
     last_write_checksum: sha1:71d34637f056027f767b2367abbc8f676b93ed43
@@ -9936,11 +9922,11 @@ trackedFiles:
     pristine_git_object: f472561bd6bc06dbf2b877dd22f50987e9d23706
   src/main/java/com/cvent/models/components/Badge.java:
     id: 7ecfc5e18e3d
-    last_write_checksum: sha1:a78fdea2eb76a9391abb22c4f3036346b6738d98
+    last_write_checksum: sha1:4a94bd95a5ed68918ebc943dbd4165e0d2657a0b
     pristine_git_object: 0b376698e68dfb00fb46c8faa6430cd2f94aefb7
   src/main/java/com/cvent/models/components/BadgeInput.java:
     id: 0cd497db7949
-    last_write_checksum: sha1:fa74017c346c04a2d49bf2f9cb65e1367d56063a
+    last_write_checksum: sha1:70cdcdaf9cf40c44f660027ddca6e2ede8844cf3
     pristine_git_object: d6b20fad5c2fb2077d56d83179aa24ee21a69b4a
   src/main/java/com/cvent/models/components/BadgePaginatedResponse.java:
     id: 8cb015807241
@@ -10013,7 +9999,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/BidStayType.java:
     last_write_checksum: sha1:eacf9a01dfaf342a634674958bd2a0d3b50d2fec
   src/main/java/com/cvent/models/components/BillingAddress.java:
-    last_write_checksum: sha1:8c5d94c40a2ea3034f8517784ac854ada3b981f1
+    last_write_checksum: sha1:3f92616016016797019ce8767c79bcf0f42efb42
   src/main/java/com/cvent/models/components/BillingDetails1.java:
     last_write_checksum: sha1:b667aa3ab97265659613aa4fefec3022ad3cd0d3
   src/main/java/com/cvent/models/components/BookingContact.java:
@@ -10030,11 +10016,11 @@ trackedFiles:
     pristine_git_object: fbd7670f5bb185876c733a87acf3cee1cc27365f
   src/main/java/com/cvent/models/components/BoothStaffRequest.java:
     id: 2a08c9383f1a
-    last_write_checksum: sha1:3fbaa3857c340d815271167c2389369183724348
+    last_write_checksum: sha1:ca3dd1204c547eb8312bb8727474983bce1b517d
     pristine_git_object: e0f02d6322b4471ddda6e3937320c429c2163404
   src/main/java/com/cvent/models/components/BoothStaffResponse.java:
     id: 3bb640c0e34c
-    last_write_checksum: sha1:a0442c34a2bbeec5bcdf2df6e3ce31ea591972db
+    last_write_checksum: sha1:777feadb39e0ef4ada6aa9e5fc8199676ef296af
     pristine_git_object: d3664e714d7ef53336c05431b9f009afa8817836
   src/main/java/com/cvent/models/components/BounceDetailsJson.java:
     id: 1de4c454d411
@@ -10318,32 +10304,20 @@ trackedFiles:
     pristine_git_object: 62987d732b43db2b8c4cd347e03f1a06534c7692
   src/main/java/com/cvent/models/components/Channel.java:
     id: 407796ddedc9
-    last_write_checksum: sha1:34f8eaefdc044da97a82204676907cd2f982d6cc
+    last_write_checksum: sha1:733d9a7dafad0ce10a453694abd6bb77078602da
     pristine_git_object: bc8d46e97b97ddb86034041060fbf0ead731ec17
-  src/main/java/com/cvent/models/components/ChannelJson.java:
-    id: 5364711338d5
-    last_write_checksum: sha1:cd8545d7291e681ed3f53f729888d59c019287ea
-    pristine_git_object: 6f3eec81ae35daba9cd315a951cab5e67a6937b2
-  src/main/java/com/cvent/models/components/ChatActionTypeJson.java:
-    id: a275ca154b4a
-    last_write_checksum: sha1:510359e2695d64d1d6ae937946537ceef179a0a3
-    pristine_git_object: f396249516544dc62a732d29c4ee9c96231138e5
+  src/main/java/com/cvent/models/components/ChatActionType.java:
+    last_write_checksum: sha1:a0e28d1dd24dc0e953d4f9979bfeea52d3f59120
   src/main/java/com/cvent/models/components/ChatMessage.java:
     id: 2e5c626b431a
-    last_write_checksum: sha1:43cbf6c8cc247a3436b9ce751f68d7980eaf4b51
+    last_write_checksum: sha1:f1ec18c3ccd6b84a04d02f2745bbb91d535445f0
     pristine_git_object: 0ebb37c4af7a682793126eec71531c36374f827d
-  src/main/java/com/cvent/models/components/ChatMessageDetailsJson.java:
-    id: 32b3f60989bd
-    last_write_checksum: sha1:fb80a27ecf7ee3e0a3602aff0ab198069158e254
-    pristine_git_object: 78912c8541f82829336ac105fc244ba7aac5b7ca
-  src/main/java/com/cvent/models/components/ChatReactionJson.java:
-    id: 372e95e4e861
-    last_write_checksum: sha1:a28bac60edbcb1682a06e3a36eb9bf4b0f1ee227
-    pristine_git_object: baf33ce29b8d4fcb85dc9cf77685b0802b4514f8
-  src/main/java/com/cvent/models/components/ChatTypeJson.java:
-    id: 4319927ecfe4
-    last_write_checksum: sha1:434709f67bca8f37cb6db8ff9116b051c4fdb390
-    pristine_git_object: 88d371a27997b07865c894ec2ce1248a61153636
+  src/main/java/com/cvent/models/components/ChatMessageDetails.java:
+    last_write_checksum: sha1:83d483fc99819a0e9d4c3b4b390eecbc135b2751
+  src/main/java/com/cvent/models/components/ChatReaction.java:
+    last_write_checksum: sha1:1a494f68ba401e6bd0c3fe6e38e5ec651e2204c3
+  src/main/java/com/cvent/models/components/ChatType.java:
+    last_write_checksum: sha1:68c11ed8f55a99eb671a937126bbad25460a75f8
   src/main/java/com/cvent/models/components/Checkin.java:
     last_write_checksum: sha1:640cad49b961a6359ceb3fe587ac04b491a1f474
   src/main/java/com/cvent/models/components/Choice.java:
@@ -10380,20 +10354,16 @@ trackedFiles:
     last_write_checksum: sha1:16b917fda9b8a7d05ff09c36ba634d7325459b68
   src/main/java/com/cvent/models/components/CommunicationConfiguration.java:
     id: e757882c89f2
-    last_write_checksum: sha1:717f91f4acebef326af419ab1781ebb565ef6763
+    last_write_checksum: sha1:540dca83ac95e6b2eb877a4d7afff54fdf53944a
     pristine_git_object: 1c72766f5f3a1e2fb57fd38c287155456cbe914c
-  src/main/java/com/cvent/models/components/CommunicationLogMessageJson.java:
-    id: aa1fc36f0666
-    last_write_checksum: sha1:96e3d8447f028bbc9bdb595f2998dbd2b7841a6b
-    pristine_git_object: 2d515e3619f1c00da1003af3d7ebe226d393de6f
+  src/main/java/com/cvent/models/components/CommunicationLogMessage.java:
+    last_write_checksum: sha1:0f0fe5c60103e9dd479a11fa4d8305ca28bde980
   src/main/java/com/cvent/models/components/CommunicationLogMessagePaginatedResponse.java:
     id: 25930f8b3a36
-    last_write_checksum: sha1:51d9a44088e109bd34f75b057b4319edd37d5d9a
+    last_write_checksum: sha1:229514248e5e000120051987ae00989c610f0bdb
     pristine_git_object: ae8a23d81c570d8a9fd9792f0b548605998c74d9
-  src/main/java/com/cvent/models/components/CommunicationLogMessageTypeJson.java:
-    id: a6a2c12524f9
-    last_write_checksum: sha1:fca3d6f8bd9ceb9be384d2dd00f715fce86b39c9
-    pristine_git_object: 5ccd086c7a4dd224c8e361b437bbd012cbef56c1
+  src/main/java/com/cvent/models/components/CommunicationLogMessageType.java:
+    last_write_checksum: sha1:2c5fd0134afa8e550c9aa46e4637864a3c52de48
   src/main/java/com/cvent/models/components/Compliance.java:
     last_write_checksum: sha1:c3980678e80deed42c2c65638a9b2ab446131ccc
   src/main/java/com/cvent/models/components/ComplianceScope.java:
@@ -10549,9 +10519,9 @@ trackedFiles:
     last_write_checksum: sha1:c1f30d50d323d84adf6f23d636b8dc10b197b67f
     pristine_git_object: f7e8eb1ba6f4fd33d753839231802ac7c3c62ae0
   src/main/java/com/cvent/models/components/CreateTransactionResponse.java:
-    last_write_checksum: sha1:36549fb9f9fb166e4c0530748c5f71b404b4070a
+    last_write_checksum: sha1:92380435948071cbfcfc4ad254cf14eabad72645
   src/main/java/com/cvent/models/components/CreateTransactionResponseInput.java:
-    last_write_checksum: sha1:654175ad294e0a7802ac43b2451b7113dc9fd100
+    last_write_checksum: sha1:a1e6777c9f15f2855f5c74d4bbc9e19b05344fc9
   src/main/java/com/cvent/models/components/CreateUpdateDiscount.java:
     id: 635aa0244100
     last_write_checksum: sha1:869e490170a4f55005b6dc297ed42a5338a53fe3
@@ -10727,13 +10697,13 @@ trackedFiles:
   src/main/java/com/cvent/models/components/DiscountCapacityInput.java:
     last_write_checksum: sha1:1ce0b99d1de169f079746b0f0a0d65b661f45331
   src/main/java/com/cvent/models/components/DiscountDetail.java:
-    last_write_checksum: sha1:1b00a7002e9fe2a531fed19847e7926bcd22b2aa
+    last_write_checksum: sha1:354d6992c466850cebdff7d9ac911aeac46c9d6f
   src/main/java/com/cvent/models/components/DiscountMethod.java:
     last_write_checksum: sha1:cd0a85bedc1e307819e5a3e5a28252d26cdbbd22
   src/main/java/com/cvent/models/components/DiscountMethodType.java:
     last_write_checksum: sha1:590ca33317a71c6e4b60bd44b44d098e35fb2004
   src/main/java/com/cvent/models/components/DiscountType.java:
-    last_write_checksum: sha1:3011d1fa225ddc94e2ca44c40230b5bb25370fe1
+    last_write_checksum: sha1:1d3d20c1d50603b9064585c531766ddcd5cf2b1a
   src/main/java/com/cvent/models/components/DisplayInDataTag.java:
     last_write_checksum: sha1:83708609b9a2db1745fa260ac6dbba96b8557d6a
   src/main/java/com/cvent/models/components/DisplayType.java:
@@ -10822,7 +10792,7 @@ trackedFiles:
     last_write_checksum: sha1:56837c5765d6a688d75b37f7e1e4af56cdb81e06
   src/main/java/com/cvent/models/components/EmailMessage.java:
     id: d2d2e7278eb5
-    last_write_checksum: sha1:89d5c70df0a9b2f2583e65b7ca7967910d89a7bd
+    last_write_checksum: sha1:1f3ba6100dea6cae2b91b1cae101cdbbfeb3a2e6
     pristine_git_object: 44d222c397351f5a7748c12a12271692f9759a46
   src/main/java/com/cvent/models/components/EmailOpened.java:
     id: 28fb48c170df
@@ -10895,13 +10865,13 @@ trackedFiles:
   src/main/java/com/cvent/models/components/Event1Lookup.java:
     last_write_checksum: sha1:9936ea60d6e30f5ba344017b37de27c94256505d
   src/main/java/com/cvent/models/components/Event2.java:
-    last_write_checksum: sha1:bfb1e3031be918c535633179207215fb727074f3
+    last_write_checksum: sha1:3ef8c973a6e8885a516a499cd05d41892c997f14
   src/main/java/com/cvent/models/components/Event3.java:
     last_write_checksum: sha1:25e8b94f7a9706fdcc03c8402375f6d262eaf11a
-  src/main/java/com/cvent/models/components/Event4.java:
-    last_write_checksum: sha1:83b22a29ab6b1072ddfdd51c4cc44c8aadf0d9a7
   src/main/java/com/cvent/models/components/Event5.java:
-    last_write_checksum: sha1:2c0d9424abcf3c326b0a479e81f5507b9ff959d2
+    last_write_checksum: sha1:d781814250a1f114e21a8ddb76ea030c9b50f90d
+  src/main/java/com/cvent/models/components/Event6.java:
+    last_write_checksum: sha1:d915cc4e889d950b16cdf5a58aa0a9fc38616d8d
   src/main/java/com/cvent/models/components/EventActivityDetail.java:
     last_write_checksum: sha1:4513e5d143e20006827821c08eaeab081ab75331
   src/main/java/com/cvent/models/components/EventActivityDetailInput.java:
@@ -11024,10 +10994,10 @@ trackedFiles:
     last_write_checksum: sha1:aa63b8120573750c8e8d234ff6ec9157870a80f3
   src/main/java/com/cvent/models/components/EventInsurance.java:
     last_write_checksum: sha1:f3a3cde04d955771f98b0d7d442c57550954780a
+  src/main/java/com/cvent/models/components/EventJson.java:
+    last_write_checksum: sha1:36350bd47023955515a0391ebebbee00fcbb5ecb
   src/main/java/com/cvent/models/components/EventJson1.java:
-    last_write_checksum: sha1:0a01630a503b20568625903dbdd4b47fc1e8c053
-  src/main/java/com/cvent/models/components/EventJson2.java:
-    last_write_checksum: sha1:3178111f2c7ae7f35d228c1c15812eabca1d6d43
+    last_write_checksum: sha1:f1c5b7f883e5c199722547a33729b06c8db0ce9b
   src/main/java/com/cvent/models/components/EventLinks.java:
     last_write_checksum: sha1:56731ef5c3e8a6f20a3248c393512d2eb888ef47
   src/main/java/com/cvent/models/components/EventLite.java:
@@ -11138,7 +11108,7 @@ trackedFiles:
     pristine_git_object: f3dd98dbaff03e5d5eb96fbccffd3c25c9414ab7
   src/main/java/com/cvent/models/components/EventSurveyRespondent.java:
     id: 96906eb1f3a0
-    last_write_checksum: sha1:b07c4bbc338f45c42ed7c1892a624a7c397f9f99
+    last_write_checksum: sha1:5fe082542f14cc250d22d98e92c5325903926916
     pristine_git_object: 7b08b58451bd62d6a18711f2024603f318e25ce9
   src/main/java/com/cvent/models/components/EventSurveyRespondentAttendee.java:
     id: d98606531eb9
@@ -11162,7 +11132,7 @@ trackedFiles:
     pristine_git_object: 8a7e66711acec90188b99abe026249ba11f1dba0
   src/main/java/com/cvent/models/components/EventSurveyResponse.java:
     id: 6d78f9acfb39
-    last_write_checksum: sha1:d336cfbc042ab59bc77ab92b689995ba3c56b886
+    last_write_checksum: sha1:f9105b81cfe36774e8c879f6bc3899eb4d4ed7b8
     pristine_git_object: 5c692b24a11079a4b334e7ae3a3177dfc8152694
   src/main/java/com/cvent/models/components/EventSurveyResponseInput.java:
     id: b11d97b0a73b
@@ -11276,7 +11246,7 @@ trackedFiles:
     pristine_git_object: ac9f362479c72941272138ec80ef040bc855d47a
   src/main/java/com/cvent/models/components/ExhibitorCategoryRequest.java:
     id: 7ce608752bd9
-    last_write_checksum: sha1:f23464d9b8763a3d0e12f8ea4cb0d5ed76fedd6e
+    last_write_checksum: sha1:55bd9f341019535bab8183cde4f674af293438e8
     pristine_git_object: 62c58cf3eb21dbfd6690d25cb17654d7790febc4
   src/main/java/com/cvent/models/components/ExhibitorCategoryRequestType.java:
     id: 7ceea87d2a3b
@@ -11284,7 +11254,7 @@ trackedFiles:
     pristine_git_object: 8db9ac4d6fc85ce83f093004523c3c42f14b61ed
   src/main/java/com/cvent/models/components/ExhibitorCategoryResponse.java:
     id: 0e8e4d4d257b
-    last_write_checksum: sha1:caf3b820f757e925972adad345c894fc14ee0fca
+    last_write_checksum: sha1:1004018d84916fa911e7e2166971be1750b985cd
     pristine_git_object: cc33abbb5472d580085d0edfaffce7205cf3865b
   src/main/java/com/cvent/models/components/ExhibitorCategoryResponseType.java:
     id: 010c800ff22b
@@ -11312,11 +11282,11 @@ trackedFiles:
     pristine_git_object: 18ba3342f9b8fd609ee8c978a1dfd9953a987be8
   src/main/java/com/cvent/models/components/ExhibitorRequest.java:
     id: b35b33ec27cb
-    last_write_checksum: sha1:b6edca8da8161c7201e94e6a83a40b43ef275328
+    last_write_checksum: sha1:5e20b5ec54d33d6d4cde121be1a2969a5405880e
     pristine_git_object: 2e296dfbe718594517a5156b7468530f72a7a17b
   src/main/java/com/cvent/models/components/ExhibitorResponse.java:
     id: d7937d1f8730
-    last_write_checksum: sha1:fe82a2b27f2be4d1f521da226a769d229e71f0a3
+    last_write_checksum: sha1:6afba662c8cfc32fb9c47ecc422a5eb47c130dba
     pristine_git_object: 556699e2ff65fc913e44e892259d475b30126cf7
   src/main/java/com/cvent/models/components/ExhibitorSocialLinkOpened.java:
     id: 29d9942b1df5
@@ -11348,11 +11318,11 @@ trackedFiles:
     pristine_git_object: 1d0bdaf9f1d8c1942279f0a4e5d4ee9a0dd0310a
   src/main/java/com/cvent/models/components/ExistingAttendeeLink.java:
     id: bb6ac84449ac
-    last_write_checksum: sha1:26abe2d2a4d205a5e9901d9e088ab77d24bb7f5b
+    last_write_checksum: sha1:7de68ae45368df5b8f495638ef36c355ec2fa8a2
     pristine_git_object: c09f6623fd15d2e536163108ebbad1eb562421f7
   src/main/java/com/cvent/models/components/ExistingAttendeeLinkInput.java:
     id: 88b2c2f45c50
-    last_write_checksum: sha1:410dbb942f4c47f4134e8a9c8c816c6aa5bfe003
+    last_write_checksum: sha1:21702e254aef965f7e7cf978e3bd7ea7ff0ca945
     pristine_git_object: be8678f4998d7df7fe7937fa0f679a7ea603564a
   src/main/java/com/cvent/models/components/ExistingAudienceSegment.java:
     id: 82a4df73d052
@@ -11421,18 +11391,18 @@ trackedFiles:
     last_write_checksum: sha1:1348a31b5e1ad5a15cfa38e89ed746699000efbc
     pristine_git_object: 9e153de03eee9f8c02e7472910c4560dd9aaed3a
   src/main/java/com/cvent/models/components/ExistingELiteratureRequestDataForLead.java:
-    last_write_checksum: sha1:e96a91d9f34aa6f5f524ffcadd0f6645f7e58574
+    last_write_checksum: sha1:0ab83fd700194af078186112beb48588f1c2f26a
   src/main/java/com/cvent/models/components/ExistingExhibitorAnswer.java:
-    last_write_checksum: sha1:8c23dbf33e0152c41eb18afd33193f89c4c0b3e1
+    last_write_checksum: sha1:68a61d83ee405ccd86ddbfc197977d5bcf5c748f
   src/main/java/com/cvent/models/components/ExistingExhibitorAnswerInput.java:
-    last_write_checksum: sha1:acb8bdf667b415352bf0b1f41dac1094f469ca8d
+    last_write_checksum: sha1:d0abfe8449ac38c8237df1128acc116e6a1e7ad8
   src/main/java/com/cvent/models/components/ExistingExhibitorQuestion.java:
     id: 90d58d855cb3
-    last_write_checksum: sha1:bdeeb91d233b4b9a734ee4384652197c8fdcbe40
+    last_write_checksum: sha1:f59941eecc00f08e536912d32dec416471ecc10c
     pristine_git_object: 3b4a4b6fd109a5d266b44e6390c0560b0d6182ba
   src/main/java/com/cvent/models/components/ExistingFile.java:
     id: 36bfcded78ea
-    last_write_checksum: sha1:236b4b55827aa86cef2dad79f54240e2652dbaab
+    last_write_checksum: sha1:dd80dd2267467454691dcaec13ea7e7a661ab2d0
     pristine_git_object: 4a31b2c63f939e105eea07bd0384c509c57166a8
   src/main/java/com/cvent/models/components/ExistingHub.java:
     id: 53ba93218b9b
@@ -11456,7 +11426,7 @@ trackedFiles:
     last_write_checksum: sha1:4a40218c6d78e1d708a8b33c77c3cbe2e2fc4d09
   src/main/java/com/cvent/models/components/ExistingPlayer.java:
     id: ec4b1cc739c0
-    last_write_checksum: sha1:5d0a86463145775081ef4b8fbeb6a8251d08e8a7
+    last_write_checksum: sha1:0bba4d4737395129175c39fa822f0908d63cdbfc
     pristine_git_object: dfbd05c4de4d60d914649125e464e17375061370
   src/main/java/com/cvent/models/components/ExistingRegistrationPath.java:
     last_write_checksum: sha1:a6146ff58f5fcde73ca919080da2a5068b471a36
@@ -11514,7 +11484,7 @@ trackedFiles:
     pristine_git_object: f204782b984cccf21a000a428c457d776ded4b11
   src/main/java/com/cvent/models/components/ExistingSponsorshipLevel.java:
     id: f1bce41adc84
-    last_write_checksum: sha1:e7dbff98d35604c1be8fee086ef327455a950f2f
+    last_write_checksum: sha1:9729c6ac9d361969b8fd119b03d5623a2f0c3d9e
     pristine_git_object: 589fcef577097aa0033a549918719a7a110ef7fd
   src/main/java/com/cvent/models/components/ExistingTableWithSeats.java:
     id: 5a6175928799
@@ -11580,15 +11550,15 @@ trackedFiles:
     last_write_checksum: sha1:d23aeadd6d95a08238d5fe65e856393c0b2e59f3
   src/main/java/com/cvent/models/components/ExistingWebcast.java:
     id: 66edfc99f734
-    last_write_checksum: sha1:842ecedb7bf3ecbd3165c631181f18819674bed8
+    last_write_checksum: sha1:9aa6ec9f6aa32302bf805dc67e5049869cff520d
     pristine_git_object: dae57d2542595739c0b9c9d8e127d59d998b79ea
   src/main/java/com/cvent/models/components/ExistingWebcastInput.java:
     id: db2011701131
-    last_write_checksum: sha1:91d59cb68e0f959eafa3af668aa1b0e982a7f930
+    last_write_checksum: sha1:bed4154ca119b818ac743a43380b275bbb585ae5
     pristine_git_object: 12e344efb46fef052e6c22e697d3d73651961e39
   src/main/java/com/cvent/models/components/ExistingWeblink.java:
     id: 4483ffb9a015
-    last_write_checksum: sha1:328519f292e71b3799f392bebe9f16a708e53acf
+    last_write_checksum: sha1:265e8015ad7a360ffff1104cb72ad8052d88b18c
     pristine_git_object: e0a97f4f1b34ed277b95877362b41b5e43818f36
   src/main/java/com/cvent/models/components/Expand.java:
     id: d6ed54071997
@@ -11704,17 +11674,17 @@ trackedFiles:
     last_write_checksum: sha1:2b7d2377d2c83c9ff9afc033280815cdb6258453
   src/main/java/com/cvent/models/components/FileInput.java:
     id: a286ac4e1af0
-    last_write_checksum: sha1:75f463327be10c89a28d623fdce1a13e813eb62b
+    last_write_checksum: sha1:4c225a730119e57ba4688fa1e840ebe19c308f69
     pristine_git_object: 8863c4aa0d630b0df0d22df23bde910f534d0b46
   src/main/java/com/cvent/models/components/FileLink.java:
-    last_write_checksum: sha1:702d70c5b51d481b0a8aaf166e9547aab1f5158f
+    last_write_checksum: sha1:5125e2dfaacd1461de6fd77fb65497c63e195728
   src/main/java/com/cvent/models/components/FileListResponse.java:
     id: 7decb7f655f3
     last_write_checksum: sha1:a301ad94bdc46a303d08393641ad3d5ef4c5029e
     pristine_git_object: 567467498ed909036a7765bc8e21c909555e1739
   src/main/java/com/cvent/models/components/FileUpload.java:
     id: 49b3d3d6f19e
-    last_write_checksum: sha1:2d410407527fac96e4cc1020ab5e1b55fef5251d
+    last_write_checksum: sha1:19dc3f84cc58130ae6028d6084e3412a8c29f91a
     pristine_git_object: 7eda7fe82d3d62224099987f8dc47b0acac4801e
   src/main/java/com/cvent/models/components/FileUploadFile.java:
     id: 3801d89f0028
@@ -11722,7 +11692,7 @@ trackedFiles:
     pristine_git_object: 5187b37969f15328351ab3c51c766b0fcd031f48
   src/main/java/com/cvent/models/components/FileWithAudit.java:
     id: 8bc5cc21beaa
-    last_write_checksum: sha1:fa10338aad1c1e04e01183dd1df0a54cd3df67d5
+    last_write_checksum: sha1:fdb9a487746e095c485742378f455f259e59d987
     pristine_git_object: d31b149d7a49d13d16a8ba58d5a0cd317626d36f
   src/main/java/com/cvent/models/components/Filter.java:
     id: b256e474474f
@@ -11745,13 +11715,17 @@ trackedFiles:
   src/main/java/com/cvent/models/components/Gender1.java:
     last_write_checksum: sha1:a5ff783442a3222680b5e323a1eb6230e96af1a2
   src/main/java/com/cvent/models/components/GeneralLedger.java:
-    last_write_checksum: sha1:337db936b8976be446ccd53f153ffe78bd395f36
+    last_write_checksum: sha1:456d65667e2b2c7435e32085ee7de26190d33196
   src/main/java/com/cvent/models/components/GeneralLedger1.java:
     last_write_checksum: sha1:757d40e8283c571d4d8045d31c41eea17a4a92b6
   src/main/java/com/cvent/models/components/GeneralLedger1Input.java:
     last_write_checksum: sha1:d02124a1c61e55e88f58af357e229f474fbd8e54
   src/main/java/com/cvent/models/components/GeneralLedger2.java:
     last_write_checksum: sha1:2bb8a518e717cec5c4114bd37558a7b3d1523cfb
+  src/main/java/com/cvent/models/components/GeneralLedgerAllocation.java:
+    last_write_checksum: sha1:c4c33af81d658ed75bc8ade6f4332c2300e1cedc
+  src/main/java/com/cvent/models/components/GeneralLedgerAllocationType.java:
+    last_write_checksum: sha1:077718a2983e96301c5feff82df2e95fd42ae7f2
   src/main/java/com/cvent/models/components/GrantType.java:
     last_write_checksum: sha1:41751b3f425b7cc83e3a824df8868f09bfc40bf3
   src/main/java/com/cvent/models/components/Group.java:
@@ -11759,7 +11733,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/Group1.java:
     last_write_checksum: sha1:c5501af69eb030977e7a298398c52ceb20a2b2f0
   src/main/java/com/cvent/models/components/Guest.java:
-    last_write_checksum: sha1:44b869f9a727fcb76ff000abbba222f055320e8c
+    last_write_checksum: sha1:e7942fa888c2a3fdc831a19284ec2c7a2e63497f
   src/main/java/com/cvent/models/components/Guest1.java:
     last_write_checksum: sha1:0af6d846ed8dba787ef008404c6065d972d438ba
   src/main/java/com/cvent/models/components/GuestRoomOccupancy.java:
@@ -11805,7 +11779,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/HotelRequest.java:
     last_write_checksum: sha1:d98b31f310b3b05440040eef075f7e01472957da
   src/main/java/com/cvent/models/components/HotelReservationDetail1.java:
-    last_write_checksum: sha1:63e67ee961fdad57cfbb9d4c9704ecb89cdc78dd
+    last_write_checksum: sha1:3c8716ae55b667b0cb44ae4eb0131b7b6b05b647
   src/main/java/com/cvent/models/components/HotelReservationDetail2.java:
     last_write_checksum: sha1:c65ee0a5ac5d7f8957400319e74a962f0eb2ede7
   src/main/java/com/cvent/models/components/HotelRoomRate.java:
@@ -11849,7 +11823,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/HousingReservationLink.java:
     last_write_checksum: sha1:baab7c51962df511e2b9dfbfab40480663c5d9fd
   src/main/java/com/cvent/models/components/HousingReservationResponse.java:
-    last_write_checksum: sha1:d90c814c5cec2c90332bd2a42e408ee2b6891507
+    last_write_checksum: sha1:9fafc134591cde49ed3a31247c9bbb63327a1a7b
   src/main/java/com/cvent/models/components/HubBackground.java:
     last_write_checksum: sha1:8ef3b2097f34999f30f71d967f34eed5fd910586
   src/main/java/com/cvent/models/components/HubCalendar.java:
@@ -11945,7 +11919,7 @@ trackedFiles:
     last_write_checksum: sha1:a468f37dca8956ba1c32ffcf098394e04b7e20ea
     pristine_git_object: 7ffa9c83f07937253f7c5a0f2222cfd63256c57d
   src/main/java/com/cvent/models/components/Lead.java:
-    last_write_checksum: sha1:3d5d1f5818019743b7e4cbd07f6a369cf7f9c8bc
+    last_write_checksum: sha1:5c6dd968da548253ad3b385857b81bd4e557f513
   src/main/java/com/cvent/models/components/Lead2.java:
     last_write_checksum: sha1:eaf02d8ce35e3ec2dfa7840100afd111a15b9ce6
   src/main/java/com/cvent/models/components/LeadCatcher.java:
@@ -11981,13 +11955,13 @@ trackedFiles:
   src/main/java/com/cvent/models/components/LeadObjectActivityBoothStaff.java:
     last_write_checksum: sha1:8180477d14d07f68483b1b09772553720df2f220
   src/main/java/com/cvent/models/components/LeadQualificationAnswers.java:
-    last_write_checksum: sha1:ce96e59e782527f7a793974975a8897367e22883
+    last_write_checksum: sha1:cc09cb176f4e8bdfe0608ef26e2f9839397a905d
   src/main/java/com/cvent/models/components/LeadQualificationAnswersListResponse.java:
     id: 48d0e73e6b6c
     last_write_checksum: sha1:8092f3e0d47803a0edd9e63a06da7aac173e7b8c
     pristine_git_object: bfa51c9686d979b19b0cf9d82526c1c9d07f49a1
   src/main/java/com/cvent/models/components/LeadQualificationQuestion.java:
-    last_write_checksum: sha1:917359b1bbc5c5b6451a5b6f24442c07d24109b2
+    last_write_checksum: sha1:cc2f86e8645688e2cd1091dd9feb390231550c7c
   src/main/java/com/cvent/models/components/LeadQualificationQuestionType.java:
     last_write_checksum: sha1:9e9b3d43bc7637174f602ea11260359391745965
   src/main/java/com/cvent/models/components/LeadQualificationQuestionsListResponse.java:
@@ -12001,7 +11975,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/LeadQualifiedAnswer.java:
     last_write_checksum: sha1:af32aaaacb1d9a01ac8e1b82484dcc6f16c7ba18
   src/main/java/com/cvent/models/components/LeadQualifiedQuestionResponse.java:
-    last_write_checksum: sha1:04436fe04ceb50993a4ed1ff4730770095a5438f
+    last_write_checksum: sha1:86fbd442a496545b650cc6c2d300687d21d075f1
   src/main/java/com/cvent/models/components/LeadScanned.java:
     id: 35af737c7cee
     last_write_checksum: sha1:f6e5660bc781bd573a59f1ad057321e4e23bb70b
@@ -12025,13 +11999,13 @@ trackedFiles:
     last_write_checksum: sha1:e7aab9d367a93ce8e9f9514b44d197ed7bfe6852
     pristine_git_object: 8f910b8b9531b8e3a14fafc23d04ea20865b5721
   src/main/java/com/cvent/models/components/LiveStream.java:
-    last_write_checksum: sha1:9de557f1e603f11301cd2363ee9f8bd46b8b8da6
+    last_write_checksum: sha1:6b8ba63e918e760fac65ea6bfd31162655921378
   src/main/java/com/cvent/models/components/LiveStreamRecording.java:
     last_write_checksum: sha1:ce9c80b290e475149aae59ce3f8de63a7953186b
   src/main/java/com/cvent/models/components/LiveStreamRecordingStatus.java:
     last_write_checksum: sha1:d3b580bb8630a12f55bc4903419085d1ffda6dc9
   src/main/java/com/cvent/models/components/LiveStreamSession.java:
-    last_write_checksum: sha1:a6564c6a3800e6f41c35dcd3cf05c89eb9db374f
+    last_write_checksum: sha1:ebd85b86061bfddd441aacec8deea58e71a730ac
   src/main/java/com/cvent/models/components/LiveStreamStatus.java:
     last_write_checksum: sha1:9002ab2a3c6da056970249f05bb75f24192d8c8b
   src/main/java/com/cvent/models/components/LocaleLanguageVariant.java:
@@ -12160,12 +12134,14 @@ trackedFiles:
     last_write_checksum: sha1:0fb73dd93f7d490b6e1d3c09be10d03a509c2d11
   src/main/java/com/cvent/models/components/Message.java:
     id: 9a7faa8ca1a9
-    last_write_checksum: sha1:678bba888199cba27d4833bb7ace6a8074b6cc12
+    last_write_checksum: sha1:eed60b036529b08f5fcf9324b009758944bb0fef
     pristine_git_object: 990747372ced1f4ef3679e82a0341374fd84526e
   src/main/java/com/cvent/models/components/MessageRecipientResponse.java:
-    last_write_checksum: sha1:0a5d40774ddff4cd4a7220e61ec85c9822a7d1a6
+    last_write_checksum: sha1:8e49193cab5a978b6e06c044455c4d81d5e489ab
   src/main/java/com/cvent/models/components/MessageRecipientResponseAttendee.java:
-    last_write_checksum: sha1:26e6d5e26b406af9fccabadf1e0149d40b1d8bf1
+    last_write_checksum: sha1:d3f7dc17494cf05a0004a514e6085c6f086a5fa7
+  src/main/java/com/cvent/models/components/MessageRecipientResponseChannel.java:
+    last_write_checksum: sha1:40932f2f2de63c525e6dd696b508893ebde595e8
   src/main/java/com/cvent/models/components/MessageRecipientsPaginatedResponse.java:
     id: 15fee29e42a6
     last_write_checksum: sha1:a53512a8f7f6d48adb92487c8d008daefc60ec13
@@ -12230,7 +12206,7 @@ trackedFiles:
     last_write_checksum: sha1:d0e3620561703affad2897d9f3ea527de1132fe7
   src/main/java/com/cvent/models/components/OrderDetailsPaginatedResponse.java:
     id: 07283149875a
-    last_write_checksum: sha1:296a90ad0e448117003741e0e513bc280af46144
+    last_write_checksum: sha1:947da589778b9804e299af792036cbd7685f6711
     pristine_git_object: ef4337dfd1c749d80002a25e13fe825f876d99a0
   src/main/java/com/cvent/models/components/OrderItem.java:
     last_write_checksum: sha1:adc250405bd6267774371fbd30e939974dc38819
@@ -12239,17 +12215,17 @@ trackedFiles:
     last_write_checksum: sha1:3744176dea5b6d247f227edff0dca24791074336
     pristine_git_object: e0d5caecd3d5c625da769f92871c756a1d3b08a8
   src/main/java/com/cvent/models/components/OrderItemRef.java:
-    last_write_checksum: sha1:469336a2704b54e7d3acc198d96b9cffe4e78818
+    last_write_checksum: sha1:d2bcd948b0233f21969c11212c686e02c6c934bd
   src/main/java/com/cvent/models/components/OrderItemResponse.java:
     id: 608e94e1dc0c
-    last_write_checksum: sha1:5b106a1cf289e18c394a7628aabdc6cf95f9dc26
+    last_write_checksum: sha1:ce488d41f0dca9c2532b9d35048174dead4081d2
     pristine_git_object: 993add3fe16d44b83fab4cbcbf695ff05154af7c
   src/main/java/com/cvent/models/components/OrderItemsPaginatedResponse.java:
     id: 31a39e57d250
-    last_write_checksum: sha1:cf6bda03bb6430f08d5ff93c02570cf1b8ab713d
+    last_write_checksum: sha1:d8aeac9beba75c4651053be984fad45228c82e9d
     pristine_git_object: e9f7a43f450e648077a02604993d08a22f045061
   src/main/java/com/cvent/models/components/OrderRef.java:
-    last_write_checksum: sha1:85eb32a7272e39042d5b88cc4b80e859ad940d07
+    last_write_checksum: sha1:d4c45d2dea45d8d7086959ee6a69215cfb34acc5
   src/main/java/com/cvent/models/components/OrderType.java:
     last_write_checksum: sha1:59de47b57798c9350747624b4d4e7838bd39fca2
   src/main/java/com/cvent/models/components/Organization.java:
@@ -12373,7 +12349,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/PaymentType11.java:
     last_write_checksum: sha1:c0f8c1522179a85c29a82d58c1dea479e9f18f17
   src/main/java/com/cvent/models/components/PaymentType12.java:
-    last_write_checksum: sha1:104913cbb87c8401ec210b2e42297cef1b83bd95
+    last_write_checksum: sha1:2a4aec030c339926050f401cb8007106de983f05
   src/main/java/com/cvent/models/components/PaymentTypes.java:
     last_write_checksum: sha1:dc37970f3cd02ae7ddadf767d19ab826ebeb1697
   src/main/java/com/cvent/models/components/PhoneNumber1.java:
@@ -12542,8 +12518,10 @@ trackedFiles:
     pristine_git_object: 230471452557d9ef4c0bd93caabf5270db01acbf
   src/main/java/com/cvent/models/components/ProposalResponse.java:
     id: 55759a09c520
-    last_write_checksum: sha1:2f81f0bc2affb5b853d3e9672f510af35493ae87
+    last_write_checksum: sha1:02f87559b58fd9a48b9853e6431cc4e23609cbd8
     pristine_git_object: 4dfd6830f6e3e80bf0b74745634d914a57a8a6d8
+  src/main/java/com/cvent/models/components/ProposalSource.java:
+    last_write_checksum: sha1:349ab64133c9172bccf360bfbca3cf9df7e92217
   src/main/java/com/cvent/models/components/ProposalStatus.java:
     last_write_checksum: sha1:fa377466eb3f1cdc1aca266d4002f961eec34ddc
   src/main/java/com/cvent/models/components/ProposalStatusType.java:
@@ -12582,24 +12560,24 @@ trackedFiles:
     id: 189d3e47424f
     last_write_checksum: sha1:49653cb92301c87fc5dbf077db4873555ab5c01a
     pristine_git_object: b57c5597ab2416f24bdbdb2c1eb92a2ef63c2601
+  src/main/java/com/cvent/models/components/Question1.java:
+    last_write_checksum: sha1:2e251c1659d1987c4cad6dbef09e50b3b6334f1a
   src/main/java/com/cvent/models/components/Question11.java:
     last_write_checksum: sha1:3aea8db426d475c2b7001a9feb194cf7b0f9e284
-  src/main/java/com/cvent/models/components/Question2.java:
-    last_write_checksum: sha1:2cca11fbdbfc8a5e20efc8ca57551e2f483e3b89
   src/main/java/com/cvent/models/components/Question3.java:
-    last_write_checksum: sha1:4635a14c4f14601f30dfcad43f1383efae0e9ccb
+    last_write_checksum: sha1:5ce3a92bdfbdfb2fed76972351b63c1f8374027c
+  src/main/java/com/cvent/models/components/Question4.java:
+    last_write_checksum: sha1:004ae09fe1e8ac565ceb8f9151591d4782db926e
   src/main/java/com/cvent/models/components/QuestionClassificationType.java:
     last_write_checksum: sha1:36ff0b25ac17ba9ae54b17d20df223485fc75df4
   src/main/java/com/cvent/models/components/QuestionDetail.java:
     last_write_checksum: sha1:e746539341957c2a6468f11332b2d044e33d3d3b
-  src/main/java/com/cvent/models/components/QuestionJson.java:
-    last_write_checksum: sha1:ffd93676a3e614f08f2dbbe6ef786b48b80d0286
   src/main/java/com/cvent/models/components/QuestionPaginatedResponse.java:
     id: 1b874f01a8f7
     last_write_checksum: sha1:12df51771975b3bbf08b6d5ab0ee4390a9f72283
     pristine_git_object: f75080c44d019eed60ffd501fdd4589363e40dde
   src/main/java/com/cvent/models/components/QuestionResponse.java:
-    last_write_checksum: sha1:56376f05d9071898ad6f8ab1b3a575cc7012e3fc
+    last_write_checksum: sha1:adde9c2295ab84e8aae12e16ba81ed27e90a5432
   src/main/java/com/cvent/models/components/QuestionResponseDataType.java:
     last_write_checksum: sha1:ea02540b37f6858d94be09836fb2207cec9591ff
   src/main/java/com/cvent/models/components/QuestionResponseFormat.java:
@@ -12624,7 +12602,7 @@ trackedFiles:
     last_write_checksum: sha1:a90982367adb8d38ab3b3cb7ecc605f653058543
   src/main/java/com/cvent/models/components/QuestionsPaginatedResponse.java:
     id: bf440f2c87c0
-    last_write_checksum: sha1:5c6d0b5e18724182e3a74a9356c5e69621ef1111
+    last_write_checksum: sha1:f91ee5675fc8c408aecea8ba7b525bb5d0288669
     pristine_git_object: 187d0c26fea51c54c8d5e8758144766cecf3fa2c
   src/main/java/com/cvent/models/components/QuestionsPaginatedResponse1.java:
     id: 6600e640367d
@@ -12698,11 +12676,11 @@ trackedFiles:
     pristine_git_object: 11381f0ae40aebad166ad29477bbf40ebecf33d9
   src/main/java/com/cvent/models/components/RegistrationPackRequest.java:
     id: c1c50f445453
-    last_write_checksum: sha1:953d298aaa5bb472b4f6a82c981af1a71dfa65aa
+    last_write_checksum: sha1:bc5d72bfd9dec48cf924685eb323beee0b93841c
     pristine_git_object: 75348d28b685b41ae983d87f009b8355036a335a
   src/main/java/com/cvent/models/components/RegistrationPackResponse.java:
     id: 40cf5ab5672e
-    last_write_checksum: sha1:0a5105dbd3f8627a9074dc56afa4f56f1523d07e
+    last_write_checksum: sha1:14d7372de2e76f72c3c932a52f8d6e43edc1df87
     pristine_git_object: 29f440c6daa352d0855c19b22af75654f7ae86ab
   src/main/java/com/cvent/models/components/RegistrationPath.java:
     id: a7f5a453dce6
@@ -12790,7 +12768,7 @@ trackedFiles:
     last_write_checksum: sha1:5ec68c10991df4f09644df94e80784264fd00d32
   src/main/java/com/cvent/models/components/Respondent.java:
     id: 3df3f544f09b
-    last_write_checksum: sha1:d6cb7149160ccf7d24368ffd9e26322e49dac05e
+    last_write_checksum: sha1:38c638cd71bbcf2b04e0821c81ad50e3e6dc7dff
     pristine_git_object: 26156dcc360deef399c2e0407256e4d78be1cb0f
   src/main/java/com/cvent/models/components/RespondentChapterReference.java:
     last_write_checksum: sha1:86a6dd3e3c1f6f668413f57ab8d85c6d6d5089aa
@@ -12954,7 +12932,7 @@ trackedFiles:
     pristine_git_object: 544b9edb947aa3c67d0df88da037ae89ab126abe
   src/main/java/com/cvent/models/components/ScoresJson.java:
     id: 8c82a1866ecb
-    last_write_checksum: sha1:2e95075c9a6381096541b8c4ccf55917b1387856
+    last_write_checksum: sha1:9b5ff6f3f038f323887a9ea49a0405f3a10dcc00
     pristine_git_object: d66190b2231ff1b3340acaffcc2e350ad73110a7
   src/main/java/com/cvent/models/components/ScoresJsonAttendee.java:
     id: 52d6981ce25f
@@ -13002,11 +12980,11 @@ trackedFiles:
     pristine_git_object: 1509670c45c7e29e7340de919cceaccc27b96918
   src/main/java/com/cvent/models/components/SendEmailEventRequest.java:
     id: fd543ffecb83
-    last_write_checksum: sha1:e88a4599a650820db70e43efd58b231caf443df7
+    last_write_checksum: sha1:971d53b621bbd4763ad54daf1bef3ca3c5de025f
     pristine_git_object: ca5bc80bf0ae54ff8df61cc10cf967e7f331fb4e
   src/main/java/com/cvent/models/components/SendEmailEventResponse.java:
     id: 86586ab4dbdc
-    last_write_checksum: sha1:f4b3d8fb58e4e5e7d73d3d0cebbd943aa08bf09d
+    last_write_checksum: sha1:98b0edfdc7cf9e8d8282c02c84fdb0035c62fdb6
     pristine_git_object: f63d410337a131885643bdf0881a1b43c34a3116
   src/main/java/com/cvent/models/components/SendEmailRequest.java:
     id: 4f4111e7fcb4
@@ -13150,13 +13128,11 @@ trackedFiles:
     pristine_git_object: f1e849da42420d513e798bd7ca23c528f6e76a6b
   src/main/java/com/cvent/models/components/SessionPollResponseSubmittedSessionActivity.java:
     last_write_checksum: sha1:4715bf1b608d70f4c1fbcaab2d417e789feeb4be
-  src/main/java/com/cvent/models/components/SessionQaActionTypeJson.java:
-    id: f4ec8f5b0a17
-    last_write_checksum: sha1:32bc06f2efcf5eee48a350d94607e1d46655c136
-    pristine_git_object: b118a99c1be4befccf4f708e1fb19a0948711955
+  src/main/java/com/cvent/models/components/SessionQaActionType.java:
+    last_write_checksum: sha1:ef12721380100968c5e4ac81eafc25b85528a2f3
   src/main/java/com/cvent/models/components/SessionQaMessage.java:
     id: a76970dfa7b2
-    last_write_checksum: sha1:6b06ef64c4dfef818f4acbe797979df095ba5d32
+    last_write_checksum: sha1:4589941ab6b18c706e1854019202804c6c0ca7de
     pristine_git_object: 609d0f3c7e96c65b7953206b043a91d093de9ac0
   src/main/java/com/cvent/models/components/SessionQuestionAsked.java:
     id: 6627c12db3a9
@@ -13231,11 +13207,11 @@ trackedFiles:
   src/main/java/com/cvent/models/components/SleepingRoom2.java:
     last_write_checksum: sha1:5d2530bc34fc6c0f93a09f28ee3f7d6694f85512
   src/main/java/com/cvent/models/components/SleepingRoomBlock.java:
-    last_write_checksum: sha1:b41fae6a5c3364811e183a54dbb7050a17f526ec
+    last_write_checksum: sha1:3dfda51a310c7e53cac682aef205679ceeecd54d
   src/main/java/com/cvent/models/components/SleepingRoomRequirement.java:
     last_write_checksum: sha1:a7f42789e711ed0663b2b2003995acaafb598f29
-  src/main/java/com/cvent/models/components/SleepingRoomType1.java:
-    last_write_checksum: sha1:3c0595ee4d698a2a00870325517a44c387c635f6
+  src/main/java/com/cvent/models/components/SleepingRoomType.java:
+    last_write_checksum: sha1:903ed4dabeaf88027b9daba7ae27cdb3af218ee8
   src/main/java/com/cvent/models/components/SocialMediaLinks.java:
     last_write_checksum: sha1:75e387b9a02402f33cabd36200c6f741579458a4
   src/main/java/com/cvent/models/components/Solution.java:
@@ -13444,7 +13420,7 @@ trackedFiles:
     pristine_git_object: 099a95ab954764c7b0dc700016392df9972c7cc9
   src/main/java/com/cvent/models/components/Survey.java:
     id: 5092c2634015
-    last_write_checksum: sha1:5a039c65d82469615010841b2577790fbd9ab13d
+    last_write_checksum: sha1:406fd00a1b127677cf45c03cb67b9dc53e07408b
     pristine_git_object: 46d2674954752704972626604c7f2d833c327777
   src/main/java/com/cvent/models/components/SurveyAuthor.java:
     last_write_checksum: sha1:528e1997660c1b71a826268b8a93cd16051bd0a1
@@ -13535,26 +13511,26 @@ trackedFiles:
   src/main/java/com/cvent/models/components/Transaction.java:
     last_write_checksum: sha1:9f8c6eb94684b484aba78ce0fce1432df28e1a66
   src/main/java/com/cvent/models/components/TransactionDetailResponse.java:
-    last_write_checksum: sha1:673ce8e5bb052168235b6230e1afd3ac92a795d2
+    last_write_checksum: sha1:5fe3054d6eb369a52477a8f72d4ddcd3d6a82b2f
   src/main/java/com/cvent/models/components/TransactionDetailsPaginatedResponse.java:
     id: fdaa5babc58f
-    last_write_checksum: sha1:27c01b07fbb46a8ba9d42a5651e965d293cac3ee
+    last_write_checksum: sha1:54fae89d0048fdbf27cc4ae2f2eefa86efe682c8
     pristine_git_object: e057c9e54267921cf109328d5bb2e3d4ee039a97
   src/main/java/com/cvent/models/components/TransactionId.java:
-    last_write_checksum: sha1:ff6c526c3ef97b8e20fd9feaf43dd052f49f538c
+    last_write_checksum: sha1:f6a20c43373544c0c478790076a8326fb30f10c4
   src/main/java/com/cvent/models/components/TransactionItemAccountResponse.java:
-    last_write_checksum: sha1:6421f7bc739aadddecd181c636c1bce4bafb3c9d
+    last_write_checksum: sha1:7919f6ea97dd1ec98a2621c1b24236eee64980cf
   src/main/java/com/cvent/models/components/TransactionItemCreate.java:
-    last_write_checksum: sha1:e1f3593b6750c7698796ae90b8f70b4d406ff9f9
+    last_write_checksum: sha1:876ed8d11d81cdaf4890c3b5789931b150c2fdd4
   src/main/java/com/cvent/models/components/TransactionItemCreateInput.java:
-    last_write_checksum: sha1:c15061a1f1e6bfa3806b6dd1abfe059f46a58f8a
+    last_write_checksum: sha1:b7ca280e86744d79041a059a4f005f0d9c993088
   src/main/java/com/cvent/models/components/TransactionItemResponse.java:
-    last_write_checksum: sha1:92f860b171e870628ae225cd16f7dcd1593275df
+    last_write_checksum: sha1:25ed80904d73451853e5913efb78824a176a4c53
   src/main/java/com/cvent/models/components/TransactionItemsAccountPaginatedResponse.java:
     last_write_checksum: sha1:a885e713e264d150078d1b5beb6e3703bcbe6ba7
   src/main/java/com/cvent/models/components/TransactionItemsPaginatedResponse.java:
     id: 46d4ae3990b6
-    last_write_checksum: sha1:9037a6b5942d7dfcde2ba8c7cb3c4edfd30f5f45
+    last_write_checksum: sha1:2ed9cd0e7ce95c6d2201e32ce27d193c40d5b044
     pristine_git_object: 69114b80ff7d0f784c92e6102993d04956ca8e6a
   src/main/java/com/cvent/models/components/TransactionReconciliation.java:
     id: edb86739f510
@@ -13946,7 +13922,7 @@ trackedFiles:
     pristine_git_object: 5161e4b12dc52b4a7565c70fef4dfcd0fb27f1f5
   src/main/java/com/cvent/models/components/Video.java:
     id: 4a471d256a88
-    last_write_checksum: sha1:26ee49a571854d2874fbccb93f161cbd227aea80
+    last_write_checksum: sha1:2699e3d1799df796306a950f5c5d597d99da74b2
     pristine_git_object: 3c07dcb65e5145b6f67254777db65598dc5941cc
   src/main/java/com/cvent/models/components/Video1.java:
     last_write_checksum: sha1:59d864165d1562576de9e843568f96e3711d874e
@@ -13957,7 +13933,7 @@ trackedFiles:
   src/main/java/com/cvent/models/components/VideoError.java:
     last_write_checksum: sha1:009372f168a34170d680a4c5e14bdd37b7a05b37
   src/main/java/com/cvent/models/components/VideoErrorCode.java:
-    last_write_checksum: sha1:bae211184417d76b7cd565444f1367d3375c67e3
+    last_write_checksum: sha1:e8cd725c176f6b162b7652b157c80d7f969fc129
   src/main/java/com/cvent/models/components/VideoRendition.java:
     last_write_checksum: sha1:75b94df12190c1c37ec69da1408e4c98fe9c5311
   src/main/java/com/cvent/models/components/VideoRenditionLink.java:
@@ -14020,14 +13996,14 @@ trackedFiles:
     last_write_checksum: sha1:5bfb8f8eba721181035227649c7cd2bc64df22a6
   src/main/java/com/cvent/models/components/Webcast.java:
     id: 5a713fe001b8
-    last_write_checksum: sha1:d323a64c48078c06ea9419bbc4cbde43ead059e1
+    last_write_checksum: sha1:0933c9d11520c6e273a44c1f175c2125c0229587
     pristine_git_object: e2a5bab430e11610994cd4cc9bc86796ab4660dc
   src/main/java/com/cvent/models/components/WebcastHostLink.java:
     last_write_checksum: sha1:0273ca8c23945af1cc6dba67fa92d1696331980b
   src/main/java/com/cvent/models/components/WebcastLink.java:
     last_write_checksum: sha1:3456cfcb4e5052820790a60a1af9cecc9335df4f
   src/main/java/com/cvent/models/components/WebcastLinks.java:
-    last_write_checksum: sha1:be7541b4275757f87ce030089341d16f0e374933
+    last_write_checksum: sha1:cc385663db6684b6cfa1b0a99503fc312a9e384b
   src/main/java/com/cvent/models/components/WebcastPaginatedResponse.java:
     id: 30e516fd0d1d
     last_write_checksum: sha1:62bba4d1bc4f692f502abb9a8e15c1da452d0dcd
@@ -14040,7 +14016,7 @@ trackedFiles:
     last_write_checksum: sha1:5dc491880a9ee9eda4a84d1e421fb2c010f6c08d
   src/main/java/com/cvent/models/components/Weblink.java:
     id: 39ba41132d98
-    last_write_checksum: sha1:4b0d1155d60840d6950334f5780334cb9dec1a48
+    last_write_checksum: sha1:2d4f1c9c15bcff4cc76373eb79c1c18f2552af99
     pristine_git_object: 083b9e763c7d783ac57ff8229f4876cee5c92d50
   src/main/java/com/cvent/models/components/WeblinkListResponse.java:
     id: c219485f518d
@@ -14092,8 +14068,8 @@ trackedFiles:
     last_write_checksum: sha1:f5a25f55c07cc403f63cea280e38943a3692fcea
   src/main/java/com/cvent/models/errors/ErrorResponse12.java:
     last_write_checksum: sha1:ac24d29127339525582436a340527c533ec2ba1f
-  src/main/java/com/cvent/models/errors/ErrorResponse17.java:
-    last_write_checksum: sha1:558b802dc477ddcb25eb13314e36c89aedaf375d
+  src/main/java/com/cvent/models/errors/ErrorResponse18.java:
+    last_write_checksum: sha1:2af3195f36eb853dd72b701d958e18e39c1eed90
   src/main/java/com/cvent/models/errors/EventRoleAssignmentNotificationFailureResponseException.java:
     last_write_checksum: sha1:db8d86b3480959d38062f1b70354c97a6e871cf7
   src/main/java/com/cvent/models/errors/Oauth2TokenPostResponse0Exception.java:
@@ -17380,7 +17356,7 @@ trackedFiles:
     pristine_git_object: 277d2c4270371dd12d7cfc9571e643868511c7f8
   src/main/java/com/cvent/models/operations/FilterCommunicationLogMessagesRequest.java:
     id: 467ec3fef257
-    last_write_checksum: sha1:cc0a68b4cb6a741e2d9941c741c5846f95d9ef79
+    last_write_checksum: sha1:a2c98cb0b21223e856d4b8f039f9ef5b2e646ab6
     pristine_git_object: f88987326ad2f1bcd1ac7912b1bd3edeaf51c014
   src/main/java/com/cvent/models/operations/FilterCommunicationLogMessagesRequestBuilder.java:
     id: c3f4eb02def2
@@ -17830,7 +17806,7 @@ trackedFiles:
     pristine_git_object: e0efb7b6d5116a23f2785b0f6b6c15dae6eacb0d
   src/main/java/com/cvent/models/operations/GetCommunicationLogMessagesRequest.java:
     id: ff671bbef8d3
-    last_write_checksum: sha1:e396fbca802d87f38abd856e0848f85efda30c4e
+    last_write_checksum: sha1:ac0c1251358d182c62420070d95f4ec631a9d8c1
     pristine_git_object: 222b9f87b7a8eb56f6af46d616b43f693716a1db
   src/main/java/com/cvent/models/operations/GetCommunicationLogMessagesRequestBuilder.java:
     id: 13c49db30ea2
@@ -17846,7 +17822,7 @@ trackedFiles:
     pristine_git_object: 4ba0149511581e511abe573cc71e376a7d0575db
   src/main/java/com/cvent/models/operations/GetConfigurationResponse.java:
     id: 7694505bd7e0
-    last_write_checksum: sha1:4d3cef4e9fafcbd3cddc6e94d40a217767573bba
+    last_write_checksum: sha1:77f853b74f5a43486656a423ed68a13fb1c47033
     pristine_git_object: 25f56bcb3fb766f56402be338327be0f8c1ad495
   src/main/java/com/cvent/models/operations/GetContactByIdRequest.java:
     id: 9e78fd838c43
@@ -18288,7 +18264,7 @@ trackedFiles:
     pristine_git_object: ceac6dc841f5b25e027a9f1475472087aeea9076
   src/main/java/com/cvent/models/operations/GetFileRequest.java:
     id: fee7c0450673
-    last_write_checksum: sha1:20b8635eb5feeaae01ec930deb6fdb943ebeffab
+    last_write_checksum: sha1:a4f1da9bfa29ba582b8362e9e05fe794d73e61be
     pristine_git_object: 7c0e7b7ef0bd9b283a01f205d8e816245d431094
   src/main/java/com/cvent/models/operations/GetFileRequestBuilder.java:
     id: 0e2c1d30ce96
@@ -18296,7 +18272,7 @@ trackedFiles:
     pristine_git_object: db64059c7693988c3af7c57aea26cd6609cc9f4f
   src/main/java/com/cvent/models/operations/GetFileResponse.java:
     id: 15ed4c10efa4
-    last_write_checksum: sha1:5e1f8eafdb3a4915a2fbc0eef3e8128ed975cd34
+    last_write_checksum: sha1:e059826d5471001e1722a8467f15d0f25fbafc9c
     pristine_git_object: 6fcc3292aea6d77824f344b9dc99a3aefae89c5b
   src/main/java/com/cvent/models/operations/GetHotelRequestsRequest.java:
     id: f6bea4bba1ab
@@ -18564,7 +18540,7 @@ trackedFiles:
     last_write_checksum: sha1:1b5eeb294c538d7eb329ae85d7185e715860fd7d
   src/main/java/com/cvent/models/operations/GetOrderItemsRequest.java:
     id: a2d1a4bd88bf
-    last_write_checksum: sha1:ca870950024a633a5400b2014128b52f06eb0a82
+    last_write_checksum: sha1:3b5f7175fb645cb64304de488117711d74d3ce92
     pristine_git_object: 56b1ec27f74ed3b7d876bb039ca9e935a0cbfc0a
   src/main/java/com/cvent/models/operations/GetOrderItemsRequestBuilder.java:
     id: 685f6df041b6
@@ -18576,7 +18552,7 @@ trackedFiles:
     pristine_git_object: 3326b99ef5e764c19e69e4856e79918e78629db8
   src/main/java/com/cvent/models/operations/GetOrdersRequest.java:
     id: 98ec161e52f0
-    last_write_checksum: sha1:3e16c8dc95b44d2e6e98b0383c54894c659b354a
+    last_write_checksum: sha1:29e9c8bb602abe708bafed26374bb8ccfd759738
     pristine_git_object: 361fcfd0e385703834f4cde89300a0cf088262cb
   src/main/java/com/cvent/models/operations/GetOrdersRequestBuilder.java:
     id: 53f5cf9164fa
@@ -19134,7 +19110,7 @@ trackedFiles:
     last_write_checksum: sha1:4bca0e33dcd6f9cb15a2bf607eb9d5caa9ecf08f
   src/main/java/com/cvent/models/operations/GetTransactionsRequest.java:
     id: 086434f32999
-    last_write_checksum: sha1:69d9ef44f27fffa5a97e509e27adf04943e2baaf
+    last_write_checksum: sha1:2688ad449c3fa78939e4a5ae1165b3508bb9b0f7
     pristine_git_object: a242166f96b3f89e74a3b0a5fe71d1a080775a0a
   src/main/java/com/cvent/models/operations/GetTransactionsRequestBuilder.java:
     id: 2ae64f7c36a8
@@ -20534,7 +20510,7 @@ trackedFiles:
     pristine_git_object: eb5b9cf96cf2e7dbeb288541d3e27d956cf0ee8a
   src/main/java/com/cvent/models/operations/ListWebcastsRequest.java:
     id: 48760ce7ba3d
-    last_write_checksum: sha1:25e1b2905d9e0398bff7ccbb4953d14f861a8cdd
+    last_write_checksum: sha1:7557b0852ad250f8ec3ee942532b07e4d846237b
     pristine_git_object: d4b4a34c28cfb05a752662376ad0decf28e28805
   src/main/java/com/cvent/models/operations/ListWebcastsRequestBuilder.java:
     id: 5485819aabb9
@@ -20682,7 +20658,7 @@ trackedFiles:
     pristine_git_object: d689e3bfb70077811c6186de386403f0759e1c28
   src/main/java/com/cvent/models/operations/PostTransactionsResponse.java:
     id: 47959c196711
-    last_write_checksum: sha1:7392525fa7a9e1906078ac2d58f24d6ab492bd60
+    last_write_checksum: sha1:e1b4e2cd6b8262faa3ebc4a2a9a499808afd4a7b
     pristine_git_object: d2d04edcd878b3db2db897e4a4b608db8b0e68f9
   src/main/java/com/cvent/models/operations/PropertyApiGetBrandRequest.java:
     id: b7df1a83ea06
@@ -21028,7 +21004,7 @@ trackedFiles:
     pristine_git_object: 6c334b8740e3eb307416366f9db2c765b6e20d83
   src/main/java/com/cvent/models/operations/UpdateConfigurationResponse.java:
     id: da43d0de7b6d
-    last_write_checksum: sha1:70ebf7171be67f778fdab0c2faf96392b8399cc6
+    last_write_checksum: sha1:b4330e1e3b1e0c329871b8065ed0f960b37684c3
     pristine_git_object: 56c988aecc3083baba4e4b76968f5b537fd519c9
   src/main/java/com/cvent/models/operations/UpdateContactByIdRequest.java:
     id: f383ad8369c7
@@ -21644,7 +21620,7 @@ trackedFiles:
     pristine_git_object: 23103fbd662dc24c5d2eab33f1ec2b1cb88c4263
   src/main/java/com/cvent/models/operations/UploadFileResponse.java:
     id: d9a848f738c6
-    last_write_checksum: sha1:f941f6a71e787ccf571aa47282eed321d2e89f6f
+    last_write_checksum: sha1:4cec962a7bd2778beba0eca7ced45f5863dfc29a
     pristine_git_object: 489c7f39247686e9c2fa34249650fb65f28e1f9e
   src/main/java/com/cvent/models/operations/ValidateTokenRequestBuilder.java:
     id: c35e4015cea5
@@ -22292,7 +22268,7 @@ trackedFiles:
     pristine_git_object: 0abdcc59dc26846643a75ead48696395b9512c91
   src/main/java/com/cvent/models/operations/async/GetConfigurationResponse.java:
     id: 08dbd1385a46
-    last_write_checksum: sha1:dfe39cd5025381918e97effa27ebeafdb2d850c2
+    last_write_checksum: sha1:37de7a226922ab643fba6a736cd597b9d4e6f004
     pristine_git_object: 7d203dc833d31b1561606195ebe567fffbe4101b
   src/main/java/com/cvent/models/operations/async/GetContactByIdResponse.java:
     id: 3ef0ab188746
@@ -22442,7 +22418,7 @@ trackedFiles:
     pristine_git_object: 4f4594f7f350cc044c2817f72a994b2077863b74
   src/main/java/com/cvent/models/operations/async/GetFileResponse.java:
     id: 08de2e516a5f
-    last_write_checksum: sha1:733ae4395939dfc456b0a6e445ed5a1b375a7fb8
+    last_write_checksum: sha1:5f9827fd5b9c12ad6a9a0c7d79ea3e39c0e81fb3
     pristine_git_object: c088c9f1d7e93bb328d34bba0d8128f75007bc6e
   src/main/java/com/cvent/models/operations/async/GetHotelRequestsResponse.java:
     id: 05d31ec9bb6c
@@ -23244,7 +23220,7 @@ trackedFiles:
     pristine_git_object: 99d4fa23e90049e32314b6828f61244e3a32ae88
   src/main/java/com/cvent/models/operations/async/PostTransactionsResponse.java:
     id: 816e1d0083fa
-    last_write_checksum: sha1:15c97429581368ba6bf6fba5ede95d6ca041f776
+    last_write_checksum: sha1:dab07719eab9edfaceb19ef304b1a3a526deb03f
     pristine_git_object: a9718169ad0d561baf782bebca68679e41dfbd04
   src/main/java/com/cvent/models/operations/async/PropertyApiGetBrandResponse.java:
     id: 844807cc1768
@@ -23362,7 +23338,7 @@ trackedFiles:
     pristine_git_object: b5e49510c48e6c1cfcc15862f6576fd9963e311f
   src/main/java/com/cvent/models/operations/async/UpdateConfigurationResponse.java:
     id: 8b66b5137eb9
-    last_write_checksum: sha1:5f0ddb2f4e356922da612d2e90085b75d4146cbc
+    last_write_checksum: sha1:adb6350411447f19851c7a6d7f645409b34272ab
     pristine_git_object: 8fa10b2a6fdbdf89c5f9c02c1f7d2a25bc3faf4a
   src/main/java/com/cvent/models/operations/async/UpdateContactByIdResponse.java:
     id: 9c0c131d233f
@@ -23570,7 +23546,7 @@ trackedFiles:
     pristine_git_object: a66e3ace1283164845aea5f84b46efe30b71e1bd
   src/main/java/com/cvent/models/operations/async/UploadFileResponse.java:
     id: 1310ea75bb35
-    last_write_checksum: sha1:a1ec549524008f617b0b73adcaaca77dd07de547
+    last_write_checksum: sha1:39e2f277e81f4dc7f819135bb94c0236347a145e
     pristine_git_object: 5de850d1ad21cbd464b0e0b65be59789b1ad57e6
   src/main/java/com/cvent/models/operations/async/ValidateTokenResponse.java:
     id: 9609e676a90e
@@ -23860,7 +23836,7 @@ trackedFiles:
     pristine_git_object: 4fccfc09479abbdc6d8793e6754765de85436e60
   src/main/java/com/cvent/operations/CreateUser.java:
     id: cdcc335c4d47
-    last_write_checksum: sha1:4ee0ae25c980c65b5ad6cae08cffaca31f4e4a52
+    last_write_checksum: sha1:76b16fae101f098233d0533374846ea44e279cd7
     pristine_git_object: a8401a03536193a7c7eb98f79f0da7c0f472dcd4
   src/main/java/com/cvent/operations/CreateVenueAttraction.java:
     last_write_checksum: sha1:18dca7c53163fcde83eb26f05c891265e58ab919
@@ -24014,7 +23990,7 @@ trackedFiles:
     pristine_git_object: f2d193e2174c777e6b70f4c233143932f5c91e02
   src/main/java/com/cvent/operations/DeleteUser.java:
     id: fbfe0431857b
-    last_write_checksum: sha1:3ad1b8bfe6d074a68bd3bd81437ba24ad04cf875
+    last_write_checksum: sha1:66b116ae5d3df300bcff0a8ed942ed6b8e6aad9e
     pristine_git_object: c877fcb4ab596b3ca7889b9a51abc18608762a2c
   src/main/java/com/cvent/operations/DeleteUserFromAccountUserGroup.java:
     id: c514b47f3578
@@ -24494,11 +24470,11 @@ trackedFiles:
     pristine_git_object: d8e07c1d5a79c99cd82f18cb129645404bd3622e
   src/main/java/com/cvent/operations/GetResourceType.java:
     id: 5c98363bc64d
-    last_write_checksum: sha1:1a45acf71608a3a5db915f91df67bd60707db090
+    last_write_checksum: sha1:0fc9649cb7ef6d11b9dfadfd16f11d1c3b72f713
     pristine_git_object: f527d9b88758644bc5773299946fb75a700cadca
   src/main/java/com/cvent/operations/GetResourceTypes.java:
     id: b8d5ddbb4ecc
-    last_write_checksum: sha1:47d963895eeb37284d9e7d3487e1108b29b5454b
+    last_write_checksum: sha1:b183b738e92568989b4245706c0a787da5bd34ed
     pristine_git_object: b76611c6bb6b57ce59f9f80bd30fd21b89d067a9
   src/main/java/com/cvent/operations/GetRespondents.java:
     id: 45ffb26515fa
@@ -24540,11 +24516,11 @@ trackedFiles:
     pristine_git_object: e01d531b192bf344870e4391e01ddbf7ffeaaa8d
   src/main/java/com/cvent/operations/GetSchema.java:
     id: ae6da26d9e26
-    last_write_checksum: sha1:e4a9ddffd546c04e63efadfbe1b0b0a41697c782
+    last_write_checksum: sha1:ded65a2e38b2aface9fdfaf1280aea1f1ef07c58
     pristine_git_object: b5b4a06b2105640aa44f1645b47277dc346353b7
   src/main/java/com/cvent/operations/GetSchemas.java:
     id: 31c0fc716578
-    last_write_checksum: sha1:010974b648ff87d010d727c96158c67196a8386c
+    last_write_checksum: sha1:472599b0a00e7b866c578fa9a28799796a9198de
     pristine_git_object: 37c27c13ce7d1238b91405138d0f289006ddb7c7
   src/main/java/com/cvent/operations/GetScores.java:
     id: aba25aff0866
@@ -24560,7 +24536,7 @@ trackedFiles:
     pristine_git_object: 0465d8ee644b2150ee989e1c6935fef53b7d8a6d
   src/main/java/com/cvent/operations/GetServiceProviderConfig.java:
     id: a52ebf7a1e59
-    last_write_checksum: sha1:5834ae562682e16fbfcc4b265fa930e5537eee72
+    last_write_checksum: sha1:89a2cb59e0f57818d3bea3a3e10d5dc577fc0c05
     pristine_git_object: 1b491e015758d55b19e0cd234140e9c6c819e3a3
   src/main/java/com/cvent/operations/GetSessionById.java:
     id: f732c34fca75
@@ -24686,11 +24662,11 @@ trackedFiles:
     pristine_git_object: 83edf3bece97e4bbb3e8cd18a7ac85224183a4a9
   src/main/java/com/cvent/operations/GetUser.java:
     id: ac3638999268
-    last_write_checksum: sha1:27895cea6850d69052e96d6357f47afed10d9fcc
+    last_write_checksum: sha1:3e4a428d8a1b1c932ea54d27a816e26b6b74e007
     pristine_git_object: 4338b251df5316a859945907653723fefbb0258c
   src/main/java/com/cvent/operations/GetUserGroups.java:
     id: 642c9ddeba82
-    last_write_checksum: sha1:819eba848d414dcd8737fa0f6fcf7f89976ce318
+    last_write_checksum: sha1:c8c7e9d08d0b5ca4b72dd7d90f3a061da01bfcd6
     pristine_git_object: f94d9973b34828b8f374a36636562d1b61bf87da
   src/main/java/com/cvent/operations/GetVenueAmenities.java:
     last_write_checksum: sha1:47b1a7f0662fc6636dcfdd1c10cbe32f541b0fe6
@@ -25092,7 +25068,7 @@ trackedFiles:
     pristine_git_object: bf484bab257e5749171a09dbb61e49731e473844
   src/main/java/com/cvent/operations/ListUsers.java:
     id: 2fa915b80d05
-    last_write_checksum: sha1:0dc8819dec4cef643498266a7b600fc8de9663fa
+    last_write_checksum: sha1:30dd87ba44fc7903361ce8194fb5b04dab1b139c
     pristine_git_object: a0e2c6e45b2d1416466025e55f166a76b1f27466
   src/main/java/com/cvent/operations/ListVenueAttractions.java:
     last_write_checksum: sha1:94c093a8f47d217e0fe7c9f283f0a97501a4c851
@@ -25142,7 +25118,7 @@ trackedFiles:
     pristine_git_object: f1cd9bcbb4ab107c4f0a93ade39d5422eccfe88a
   src/main/java/com/cvent/operations/PatchContactById.java:
     id: 08f2c4caf4af
-    last_write_checksum: sha1:7d7d0fe5a77e35fad0a6d4adc34c1b6071aa1181
+    last_write_checksum: sha1:a8a0296c6055f0bd800b8ea0c695e356b86ef17d
     pristine_git_object: 9fb67d0592929387232f4b88bd2125bd3c6ecce8
   src/main/java/com/cvent/operations/PatchContacts.java:
     id: fb82af4da6b3
@@ -25292,7 +25268,7 @@ trackedFiles:
     pristine_git_object: 8f2fad9d01f8edf9d8b5ea52a441fc7bdaf812a5
   src/main/java/com/cvent/operations/UpdateContactById.java:
     id: 6774e9e5eab3
-    last_write_checksum: sha1:acd5c5e30572e95d185f6aa80da15fe8632d39ac
+    last_write_checksum: sha1:3efb35d91c88bd3a8ac5b970cb9f543799d99050
     pristine_git_object: 215a8cfb1b1eeeb9ecb86ef29d851ddf6a2000c5
   src/main/java/com/cvent/operations/UpdateContactCustomFieldAnswers.java:
     id: 5584cb9be318
@@ -25468,7 +25444,7 @@ trackedFiles:
     pristine_git_object: bae74c35c4b713c1c50295b289cf82c600ea7566
   src/main/java/com/cvent/operations/UpdateUser.java:
     id: e4341afd373a
-    last_write_checksum: sha1:5b1119fbfbd305462c281528c750d9882103171a
+    last_write_checksum: sha1:9e5cc7b97b403ad7f757fa9eaac256ca4e85c130
     pristine_git_object: aee46a839ea9098a2e95de42e7ea8481c18872cd
   src/main/java/com/cvent/operations/UpdateVenueAmenities.java:
     last_write_checksum: sha1:dc7edd878c8d735b640d783516b10b78664a4713
@@ -30366,7 +30342,7 @@ examples:
         application/json: {"scpTemplateId": "a633b01c-e461-4cc2-8c66-8ae036115658", "type": "VENUE", "supplierSummary": {"supplier": {"type": "VENUE"}}, "rfpSummary": {"id": "385b9a4c-3f00-4b67-99ca-8dddc82a95b5"}, "eventSummary": {"id": "bedc1f8e-f68b-40cf-b901-487e407f637a"}, "statusSummary": {"reason": "Other", "comment": "Not as per requirement"}, "introduction": "Let us design the day of your dreams at our property.", "commissionableBid": true, "commissionRate": 10.12, "name": "Proposal for Royal Bank of Spain.", "blockCode": "ABDCFD-234535-3535", "proposalDates": [{"dateType": "PREFERRED", "startDate": "2021-01-13", "endDate": "2021-01-13"}], "sleepingRooms": [{"proposalDateType": "PREFERRED", "checkInDate": "2021-01-13", "checkOutDate": "2021-01-13", "peakRoomNights": 2, "totalRoomNights": 200, "lowestRate": 140, "maximumRate": 200, "lowestAverageDailyRate": 140, "highestAverageDailyRate": 200, "totalRoomCost": 300, "budgetedRoomRate": 135, "lowestAvailableRoomCount": 10, "highestAvailableRoomCount": 10, "notes": "Premier Suite not available for the selected dates.", "sleepingRoomBlocks": [{"proposalDateType": "PREFERRED", "date": "2021-01-13", "quantity": 20, "rate": 150}]}], "aggregatedCost": {"totalFoodAndBeverageCost": 396.56, "totalMiscCost": 644.96}, "estimatedCost": {"guestRoom": 100, "meetingRoom": 10, "foodAndBeverage": 100, "foodAndBeverageMinimum": 10, "notes": "Estimated cost includes taxes."}, "contacts": [{"contactType": "PRIMARY", "firstName": "Saurabh", "lastName": "Sachdeva", "organizationWebsite": "www.cvent.com", "organization": "Cvent", "title": "Co-founder", "email": "saurabhsachdeva@xyz.com", "countryCode": "1", "phone": "198752236", "fax": "2487234567", "mobile": "2487649053", "streetAddress1": "299 ABC Street", "streetAddress2": "Unit 1A", "streetAddress3": "Seattle, Washington", "city": "Seattle", "postalCode": "110079", "notes": "Available between 8am - 5pm."}], "plannerContacts": [{"contactType": "PRIMARY", "firstName": "Saurabh", "lastName": "Sachdeva", "organizationWebsite": "www.cvent.com", "organization": "Cvent", "title": "Co-founder", "email": "saurabhsachdeva@xyz.com", "countryCode": "1", "phone": "198752236", "fax": "2487234567", "mobile": "2487649053", "streetAddress1": "299 ABC Street", "streetAddress2": "Unit 1A", "streetAddress3": "Seattle, Washington", "city": "Seattle", "postalCode": "110079", "notes": "Available between 8am - 5pm."}], "meetingRoom": {"name": "Conference Room A", "notes": "This meeting room has the best audio quality."}, "agendaItems": {"items": [{"name": "Cvent Connect Intro", "number": 1, "startTime": "2021-01-13T14:06:20.080Z", "endTime": "2021-01-13T14:06:20.080Z", "requiredRoomSize": 100, "expectedNumberOfPeople": 500, "roomInfoRequired": true, "roomHoldRequired": true, "twentyFourHourHoldRequired": true, "locatedAtPrimeEventVenue": true, "days": [{"dayNumber": 1, "date": "2021-07-03"}], "roomOptedOut": true, "audioVideoNeeds": "Audio", "notes": "Video is good to have for this event.", "meetingRoom": [{"name": "Conference Room A", "notes": "This meeting room has the best audio quality."}]}], "roomRequirementsMet": true, "responseNotes": "We cannot accommodate agenda items starting before 8am."}, "packages": [{"dateType": "PREFERRED", "checkInDate": "2016-10-13", "availablePackages": [{"day": {"dayNumber": 1, "date": "2021-07-03"}, "rate": 100, "quantity": 100, "notes": "We will give complimentary access of jacuzzi."}], "additionalInfo": "The offered packages are best-in-class.", "totalPackageCost": 100}]}
       responses:
         "201":
-          application/json: {"created": "2017-01-02T02:00:00Z", "createdBy": "hporter", "lastModified": "2019-02-12T03:00:00Z", "lastModifiedBy": "hporter", "scpTemplateId": "a633b01c-e461-4cc2-8c66-8ae036115658", "type": "VENUE", "supplierSummary": {"supplier": {"type": "VENUE"}}, "rfpSummary": {"id": "385b9a4c-3f00-4b67-99ca-8dddc82a95b5"}, "eventSummary": {"id": "bedc1f8e-f68b-40cf-b901-487e407f637a"}, "statusSummary": {"reason": "Other", "comment": "Not as per requirement"}, "introduction": "Let us design the day of your dreams at our property.", "commissionableBid": true, "commissionRate": 10.12, "name": "Proposal for Royal Bank of Spain.", "blockCode": "ABDCFD-234535-3535", "proposalDates": [{"dateType": "PREFERRED", "startDate": "2021-01-13", "endDate": "2021-01-13"}], "sleepingRooms": [{"proposalDateType": "PREFERRED", "checkInDate": "2021-01-13", "checkOutDate": "2021-01-13", "peakRoomNights": 2, "totalRoomNights": 200, "lowestRate": 140, "maximumRate": 200, "lowestAverageDailyRate": 140, "highestAverageDailyRate": 200, "totalRoomCost": 300, "budgetedRoomRate": 135, "lowestAvailableRoomCount": 10, "highestAvailableRoomCount": 10, "notes": "Premier Suite not available for the selected dates.", "sleepingRoomBlocks": [{"proposalDateType": "PREFERRED", "date": "2021-01-13", "quantity": 20, "rate": 150}]}], "aggregatedCost": {"totalFoodAndBeverageCost": 396.56, "totalMiscCost": 644.96}, "estimatedCost": {"guestRoom": 100, "meetingRoom": 10, "foodAndBeverage": 100, "foodAndBeverageMinimum": 10, "notes": "Estimated cost includes taxes."}, "contacts": [{"contactType": "PRIMARY", "firstName": "Saurabh", "lastName": "Sachdeva", "organizationWebsite": "www.cvent.com", "organization": "Cvent", "title": "Co-founder", "email": "saurabhsachdeva@xyz.com", "countryCode": "1", "phone": "198752236", "fax": "2487234567", "mobile": "2487649053", "streetAddress1": "299 ABC Street", "streetAddress2": "Unit 1A", "streetAddress3": "Seattle, Washington", "city": "Seattle", "postalCode": "110079", "notes": "Available between 8am - 5pm."}], "plannerContacts": [{"contactType": "PRIMARY", "firstName": "Saurabh", "lastName": "Sachdeva", "organizationWebsite": "www.cvent.com", "organization": "Cvent", "title": "Co-founder", "email": "saurabhsachdeva@xyz.com", "countryCode": "1", "phone": "198752236", "fax": "2487234567", "mobile": "2487649053", "streetAddress1": "299 ABC Street", "streetAddress2": "Unit 1A", "streetAddress3": "Seattle, Washington", "city": "Seattle", "postalCode": "110079", "notes": "Available between 8am - 5pm."}], "meetingRoom": {"name": "Conference Room A", "notes": "This meeting room has the best audio quality."}, "agendaItems": {"items": [{"name": "Cvent Connect Intro", "number": 1, "startTime": "2021-01-13T14:06:20.080Z", "endTime": "2021-01-13T14:06:20.080Z", "requiredRoomSize": 100, "expectedNumberOfPeople": 500, "roomInfoRequired": true, "roomHoldRequired": true, "twentyFourHourHoldRequired": true, "locatedAtPrimeEventVenue": true, "days": [{"dayNumber": 1, "date": "2021-07-03"}], "roomOptedOut": true, "audioVideoNeeds": "Audio", "notes": "Video is good to have for this event.", "meetingRoom": [{"name": "Conference Room A", "notes": "This meeting room has the best audio quality."}]}], "roomRequirementsMet": true, "responseNotes": "We cannot accommodate agenda items starting before 8am."}, "packages": [{"dateType": "PREFERRED", "checkInDate": "2016-10-13", "availablePackages": [{"day": {"dayNumber": 1, "date": "2021-07-03"}, "rate": 100, "quantity": 100, "notes": "We will give complimentary access of jacuzzi."}], "additionalInfo": "The offered packages are best-in-class.", "totalPackageCost": 100}], "transaction": {"id": "cf5fd2cc-3d09-11ee-be56-0242ac120002", "time": "2023-02-12T03:00:00Z"}, "id": "cf5fd2cc-3d09-11ee-be56-0242ac120002", "proposalCode": "P230810-G7T9DR", "status": "NOT_SENT", "version": 1, "lastSubmittedTime": "2023-02-12T03:00:00Z", "responseReason": "BOOKED_ANOTHER_VENUE_DESTINATION", "responseDetails": "The location is far from the event venue."}
+          application/json: {"created": "2017-01-02T02:00:00Z", "createdBy": "hporter", "lastModified": "2019-02-12T03:00:00Z", "lastModifiedBy": "hporter", "scpTemplateId": "a633b01c-e461-4cc2-8c66-8ae036115658", "type": "VENUE", "supplierSummary": {"supplier": {"type": "VENUE"}}, "rfpSummary": {"id": "385b9a4c-3f00-4b67-99ca-8dddc82a95b5"}, "eventSummary": {"id": "bedc1f8e-f68b-40cf-b901-487e407f637a"}, "statusSummary": {"reason": "Other", "comment": "Not as per requirement"}, "introduction": "Let us design the day of your dreams at our property.", "commissionableBid": true, "commissionRate": 10.12, "name": "Proposal for Royal Bank of Spain.", "blockCode": "ABDCFD-234535-3535", "proposalDates": [{"dateType": "PREFERRED", "startDate": "2021-01-13", "endDate": "2021-01-13"}], "sleepingRooms": [{"proposalDateType": "PREFERRED", "checkInDate": "2021-01-13", "checkOutDate": "2021-01-13", "peakRoomNights": 2, "totalRoomNights": 200, "lowestRate": 140, "maximumRate": 200, "lowestAverageDailyRate": 140, "highestAverageDailyRate": 200, "totalRoomCost": 300, "budgetedRoomRate": 135, "lowestAvailableRoomCount": 10, "highestAvailableRoomCount": 10, "notes": "Premier Suite not available for the selected dates.", "sleepingRoomBlocks": [{"proposalDateType": "PREFERRED", "date": "2021-01-13", "quantity": 20, "rate": 150}]}], "aggregatedCost": {"totalFoodAndBeverageCost": 396.56, "totalMiscCost": 644.96}, "estimatedCost": {"guestRoom": 100, "meetingRoom": 10, "foodAndBeverage": 100, "foodAndBeverageMinimum": 10, "notes": "Estimated cost includes taxes."}, "contacts": [{"contactType": "PRIMARY", "firstName": "Saurabh", "lastName": "Sachdeva", "organizationWebsite": "www.cvent.com", "organization": "Cvent", "title": "Co-founder", "email": "saurabhsachdeva@xyz.com", "countryCode": "1", "phone": "198752236", "fax": "2487234567", "mobile": "2487649053", "streetAddress1": "299 ABC Street", "streetAddress2": "Unit 1A", "streetAddress3": "Seattle, Washington", "city": "Seattle", "postalCode": "110079", "notes": "Available between 8am - 5pm."}], "plannerContacts": [{"contactType": "PRIMARY", "firstName": "Saurabh", "lastName": "Sachdeva", "organizationWebsite": "www.cvent.com", "organization": "Cvent", "title": "Co-founder", "email": "saurabhsachdeva@xyz.com", "countryCode": "1", "phone": "198752236", "fax": "2487234567", "mobile": "2487649053", "streetAddress1": "299 ABC Street", "streetAddress2": "Unit 1A", "streetAddress3": "Seattle, Washington", "city": "Seattle", "postalCode": "110079", "notes": "Available between 8am - 5pm."}], "meetingRoom": {"name": "Conference Room A", "notes": "This meeting room has the best audio quality."}, "agendaItems": {"items": [{"name": "Cvent Connect Intro", "number": 1, "startTime": "2021-01-13T14:06:20.080Z", "endTime": "2021-01-13T14:06:20.080Z", "requiredRoomSize": 100, "expectedNumberOfPeople": 500, "roomInfoRequired": true, "roomHoldRequired": true, "twentyFourHourHoldRequired": true, "locatedAtPrimeEventVenue": true, "days": [{"dayNumber": 1, "date": "2021-07-03"}], "roomOptedOut": true, "audioVideoNeeds": "Audio", "notes": "Video is good to have for this event.", "meetingRoom": [{"name": "Conference Room A", "notes": "This meeting room has the best audio quality."}]}], "roomRequirementsMet": true, "responseNotes": "We cannot accommodate agenda items starting before 8am."}, "packages": [{"dateType": "PREFERRED", "checkInDate": "2016-10-13", "availablePackages": [{"day": {"dayNumber": 1, "date": "2021-07-03"}, "rate": 100, "quantity": 100, "notes": "We will give complimentary access of jacuzzi."}], "additionalInfo": "The offered packages are best-in-class.", "totalPackageCost": 100}], "transaction": {"id": "cf5fd2cc-3d09-11ee-be56-0242ac120002", "time": "2023-02-12T03:00:00Z"}, "id": "cf5fd2cc-3d09-11ee-be56-0242ac120002", "proposalCode": "P230810-G7T9DR", "status": "NOT_SENT", "source": "CVENT", "version": 1, "lastSubmittedTime": "2023-02-12T03:00:00Z", "responseReason": "BOOKED_ANOTHER_VENUE_DESTINATION", "responseDetails": "The location is far from the event venue."}
         "400":
           application/json: {"code": 400, "message": "Bad Request", "target": "example target", "details": [{"code": 400, "message": "Bad Request", "target": "example target"}]}
   getUserGroups:

@@ -7,7 +7,7 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Paging, Paging$inboundSchema } from "./paging.js";
-import { Question2, Question2$inboundSchema } from "./question2.js";
+import { Question3, Question3$inboundSchema } from "./question3.js";
 
 /**
  * Response include paging and collection of questions of surveys
@@ -20,7 +20,7 @@ export type QuestionsPaginatedResponse = {
   /**
    * Collection of questions for surveys.
    */
-  data: Array<Question2>;
+  data: Array<Question3>;
 };
 
 /** @internal */
@@ -30,7 +30,7 @@ export const QuestionsPaginatedResponse$inboundSchema: z.ZodType<
   unknown
 > = z.object({
   paging: Paging$inboundSchema,
-  data: z.array(Question2$inboundSchema),
+  data: z.array(Question3$inboundSchema),
 });
 
 export function questionsPaginatedResponseFromJSON(

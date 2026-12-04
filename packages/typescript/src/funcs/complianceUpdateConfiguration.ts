@@ -29,7 +29,9 @@ import { Result } from "../types/fp.js";
  * Update Communication Config
  *
  * @remarks
- * Update the communication compliance configuration for an account.  For example, configure which communication types will be recorded in the communication log.
+ * Updates the communication compliance configuration of your account using the details provided in the body of the request.
+ * The configuration sets the communication types that the communication log records. When your account has no configuration,
+ * this operation creates the configuration.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

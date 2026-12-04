@@ -9,11 +9,11 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { DiscountType, DiscountType$inboundSchema } from "./discounttype.js";
 
 /**
- * This is used to denote the discount details
+ * A discount applied to an order or order item, including its method, value, and savings.
  */
 export type DiscountDetail = {
   /**
-   * A unique identifier for the discount.
+   * A unique ID for the discount.
    */
   id?: string | undefined;
   /**
@@ -25,7 +25,7 @@ export type DiscountDetail = {
    */
   code?: string | undefined;
   /**
-   * This is used to denote the type of discount
+   * The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the percentage to discount, and `FlatPrice` is the final price after discount.
    */
   type?: DiscountType | undefined;
   /**

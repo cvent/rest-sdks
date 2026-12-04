@@ -23,7 +23,7 @@ import {
 import { WebcastType, WebcastType$outboundSchema } from "./webcasttype.js";
 
 /**
- * A webcast
+ * Webcast details for an event, including the provider, status, and player type.
  */
 export type Webcast = {
   /**
@@ -79,7 +79,7 @@ export type Webcast = {
    */
   onDemandVideo?: boolean | undefined;
   /**
-   * Source Id of the webcast provider
+   * Source ID of the webcast provider.
    */
   sourceId?: string | undefined;
   /**
@@ -87,11 +87,11 @@ export type Webcast = {
    */
   title?: string | undefined;
   /**
-   * Id of meeting within a webcast.
+   * ID of the meeting within a webcast.
    */
   meetingId?: string | undefined;
   /**
-   * webcast link references
+   * The join, speaker, host, and recording links associated with a webcast.
    */
   links?: WebcastLinks | undefined;
   /**

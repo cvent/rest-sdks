@@ -1,10 +1,10 @@
 # Channel
 
-The channel object
+The channel of the chat.
 
 
 ## Fields
 
-| Field                                                 | Type                                                  | Required                                              | Description                                           | Example                                               |
-| ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------- |
-| `id`                                                  | *String*                                              | :heavy_check_mark:                                    | Identifier for the channel.                           | production_group_0cb93bab-32d2-4f82-b430-e1911f2348ac |
+| Field                                                | Type                                                 | Required                                             | Description                                          | Example                                              |
+| ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
+| `id`                                                 | *String*                                             | :heavy_check_mark:                                   | The ID of the chat channel.                          | !members-l_YMstmzbS4lmlS0rQ3XexWJSdQwyEfsCHP1zrSd4uM |

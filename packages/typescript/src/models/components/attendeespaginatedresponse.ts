@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Attendee2, Attendee2$inboundSchema } from "./attendee2.js";
+import { Attendee3, Attendee3$inboundSchema } from "./attendee3.js";
 import { Paging, Paging$inboundSchema } from "./paging.js";
 
 /**
@@ -20,7 +20,7 @@ export type AttendeesPaginatedResponse = {
   /**
    * Collection of attendees who have redeemed the voucher.
    */
-  data: Array<Attendee2>;
+  data: Array<Attendee3>;
 };
 
 /** @internal */
@@ -30,7 +30,7 @@ export const AttendeesPaginatedResponse$inboundSchema: z.ZodType<
   unknown
 > = z.object({
   paging: Paging$inboundSchema,
-  data: z.array(Attendee2$inboundSchema),
+  data: z.array(Attendee3$inboundSchema),
 });
 
 export function attendeesPaginatedResponseFromJSON(

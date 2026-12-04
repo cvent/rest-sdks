@@ -41,7 +41,7 @@ namespace Cvent.SDK.Models.Components
         /// Sleeping room type.
         /// </summary>
         [JsonProperty("roomType")]
-        public SleepingRoomType1? RoomType { get; set; }
+        public SleepingRoomType? RoomType { get; set; }
 
         /// <summary>
         /// Package cost.

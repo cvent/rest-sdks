@@ -35,8 +35,7 @@ let value: ListPlayersResponse = {
           id: "04ca6ae2-0dc3-487b-953e-86d6abbdf7d3",
         },
         videoId: "123ERt",
-        videoUrl:
-          "https://80a8541ebf4d.us-east-1.playback.live-video.net/api/video/v1/us-east-1.572724207364.channel.L7FiQgC4MUt6.m3u8",
+        videoUrl: "https://example.com/video/stream.m3u8",
         password: "123ERt",
         stream: {
           id: "stream1256wet",
@@ -46,7 +45,7 @@ let value: ListPlayersResponse = {
           session: {
             id: "st-1A2b3c4D5e6F78ghij9Klmn",
           },
-          page: "https://cvent.zoom.aspx/j/7566652259",
+          page: "https://example.com/live",
           recording: {
             id: "62989518f9294e19b2f7e184e8141d72",
             status: "finished",

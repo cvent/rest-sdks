@@ -29,7 +29,7 @@ import { Result } from "../types/fp.js";
  * Create Webcast
  *
  * @remarks
- * Used to create a new webcast for a specific event.
+ * Create a webcast for a specific event using the details you provide in the request body.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

@@ -19,7 +19,7 @@ namespace Cvent.SDK.Models.Components
     public class MessageRecipientResponseAttendee
     {
         /// <summary>
-        /// Unique identifier for the attendee.
+        /// Attendee ID.
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; } = default!;

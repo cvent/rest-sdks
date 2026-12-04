@@ -52,14 +52,14 @@ public class TransactionDetailResponse {
     private String lastModifiedBy;
 
     /**
-     * A unique id representing the transaction.
+     * A unique ID representing the transaction.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
     /**
-     * This denotes the online processor transaction Id for transactions.
+     * This denotes the online processor transaction ID for transactions.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("processorTransactionId")
@@ -95,7 +95,7 @@ public class TransactionDetailResponse {
 
     /**
      * Denotes the type of payment made by an attendee. Authorization: Online payment that has been
-     * approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved
+     * approved by the cardholder's bank but has not been executed. Online Charge: Online payment received
      * in Cvent.
      *
      * <p>Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a
@@ -171,14 +171,14 @@ public class TransactionDetailResponse {
     private String nameOnCreditCard;
 
     /**
-     * The expiration date of the attendee's credit card.
+     * The expiration date of the attendee's credit card in ISO 8601 date-time format.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("expirationDateOfCreditCard")
     private OffsetDateTime expirationDateOfCreditCard;
 
     /**
-     * Billing Address Details
+     * The billing address associated with a transaction.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("billingAddress")
@@ -287,14 +287,14 @@ public class TransactionDetailResponse {
     }
 
     /**
-     * A unique id representing the transaction.
+     * A unique ID representing the transaction.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
 
     /**
-     * This denotes the online processor transaction Id for transactions.
+     * This denotes the online processor transaction ID for transactions.
      */
     public Optional<String> processorTransactionId() {
         return Optional.ofNullable(this.processorTransactionId);
@@ -330,7 +330,7 @@ public class TransactionDetailResponse {
 
     /**
      * Denotes the type of payment made by an attendee. Authorization: Online payment that has been
-     * approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved
+     * approved by the cardholder's bank but has not been executed. Online Charge: Online payment received
      * in Cvent.
      *
      * <p>Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a
@@ -406,14 +406,14 @@ public class TransactionDetailResponse {
     }
 
     /**
-     * The expiration date of the attendee's credit card.
+     * The expiration date of the attendee's credit card in ISO 8601 date-time format.
      */
     public Optional<OffsetDateTime> expirationDateOfCreditCard() {
         return Optional.ofNullable(this.expirationDateOfCreditCard);
     }
 
     /**
-     * Billing Address Details
+     * The billing address associated with a transaction.
      */
     public Optional<BillingAddress> billingAddress() {
         return Optional.ofNullable(this.billingAddress);
@@ -456,7 +456,7 @@ public class TransactionDetailResponse {
     }
 
     /**
-     * A unique id representing the transaction.
+     * A unique ID representing the transaction.
      */
     public TransactionDetailResponse withId(@Nullable String id) {
         this.id = id;
@@ -464,7 +464,7 @@ public class TransactionDetailResponse {
     }
 
     /**
-     * This denotes the online processor transaction Id for transactions.
+     * This denotes the online processor transaction ID for transactions.
      */
     public TransactionDetailResponse withProcessorTransactionId(@Nullable String processorTransactionId) {
         this.processorTransactionId = processorTransactionId;
@@ -505,7 +505,7 @@ public class TransactionDetailResponse {
 
     /**
      * Denotes the type of payment made by an attendee. Authorization: Online payment that has been
-     * approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved
+     * approved by the cardholder's bank but has not been executed. Online Charge: Online payment received
      * in Cvent.
      *
      * <p>Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a
@@ -591,7 +591,7 @@ public class TransactionDetailResponse {
     }
 
     /**
-     * The expiration date of the attendee's credit card.
+     * The expiration date of the attendee's credit card in ISO 8601 date-time format.
      */
     public TransactionDetailResponse withExpirationDateOfCreditCard(
             @Nullable OffsetDateTime expirationDateOfCreditCard) {
@@ -600,7 +600,7 @@ public class TransactionDetailResponse {
     }
 
     /**
-     * Billing Address Details
+     * The billing address associated with a transaction.
      */
     public TransactionDetailResponse withBillingAddress(@Nullable BillingAddress billingAddress) {
         this.billingAddress = billingAddress;
@@ -801,7 +801,7 @@ public class TransactionDetailResponse {
         }
 
         /**
-         * A unique id representing the transaction.
+         * A unique ID representing the transaction.
          */
         public Builder id(@Nullable String id) {
             this.id = id;
@@ -809,7 +809,7 @@ public class TransactionDetailResponse {
         }
 
         /**
-         * This denotes the online processor transaction Id for transactions.
+         * This denotes the online processor transaction ID for transactions.
          */
         public Builder processorTransactionId(@Nullable String processorTransactionId) {
             this.processorTransactionId = processorTransactionId;
@@ -850,7 +850,7 @@ public class TransactionDetailResponse {
 
         /**
          * Denotes the type of payment made by an attendee. Authorization: Online payment that has been
-         * approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved
+         * approved by the cardholder's bank but has not been executed. Online Charge: Online payment received
          * in Cvent.
          *
          * <p>Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a
@@ -936,7 +936,7 @@ public class TransactionDetailResponse {
         }
 
         /**
-         * The expiration date of the attendee's credit card.
+         * The expiration date of the attendee's credit card in ISO 8601 date-time format.
          */
         public Builder expirationDateOfCreditCard(@Nullable OffsetDateTime expirationDateOfCreditCard) {
             this.expirationDateOfCreditCard = expirationDateOfCreditCard;
@@ -944,7 +944,7 @@ public class TransactionDetailResponse {
         }
 
         /**
-         * Billing Address Details
+         * The billing address associated with a transaction.
          */
         public Builder billingAddress(@Nullable BillingAddress billingAddress) {
             this.billingAddress = billingAddress;

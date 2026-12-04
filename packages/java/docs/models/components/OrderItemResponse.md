@@ -1,6 +1,6 @@
 # OrderItemResponse
 
-This is used to denote an item in the order
+An order item with its product, quantity, amount, and discount details.
 
 
 ## Fields

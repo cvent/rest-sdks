@@ -25,5 +25,7 @@ namespace Cvent.SDK.Models.Components
         SixHundredAndSix = 606,
         SixHundredAndSeven = 607,
         SixHundredAndEight = 608,
+        SixHundredAndNine = 609,
+        SixHundredAndTen = 610,
     }
 }

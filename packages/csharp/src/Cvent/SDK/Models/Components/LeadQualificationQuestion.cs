@@ -54,7 +54,7 @@ namespace Cvent.SDK.Models.Components
         /// Associated event.
         /// </summary>
         [JsonProperty("event")]
-        public Event4? Event { get; set; }
+        public Event5? Event { get; set; }
 
         /// <summary>
         /// Associated exhibitor.

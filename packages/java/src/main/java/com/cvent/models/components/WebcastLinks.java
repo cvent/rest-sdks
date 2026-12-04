@@ -16,7 +16,7 @@ import java.util.Optional;
 /**
  * WebcastLinks
  *
- * <p>webcast link references
+ * <p>The join, speaker, host, and recording links associated with a webcast.
  */
 public class WebcastLinks {
     /**

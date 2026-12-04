@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Delete Attendee Link
  *
  * @remarks
- * Delete attendee links for webcast.
+ * Deletes the attendee link you specify for the webcast.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

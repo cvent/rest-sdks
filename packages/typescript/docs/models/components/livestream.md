@@ -1,6 +1,6 @@
 # LiveStream
 
-A webcast Live Stream.
+Live stream details, including its status, session, and recording.
 
 ## Example Usage
 
@@ -15,7 +15,7 @@ let value: LiveStream = {
   session: {
     id: "st-1A2b3c4D5e6F78ghij9Klmn",
   },
-  page: "https://cvent.zoom.aspx/j/7566652259",
+  page: "https://example.com/live",
   recording: {
     id: "62989518f9294e19b2f7e184e8141d72",
     status: "finished",
@@ -32,5 +32,5 @@ let value: LiveStream = {
 | `key`                                                                            | *string*                                                                         | :heavy_minus_sign:                                                               | Access key of the stream.                                                        | 145asa16ZS78                                                                     |
 | `status`                                                                         | [components.LiveStreamStatus](../../models/components/livestreamstatus.md)       | :heavy_minus_sign:                                                               | This is used to denote the status of the stream                                  | Standby                                                                          |
 | `session`                                                                        | [components.LiveStreamSession](../../models/components/livestreamsession.md)     | :heavy_minus_sign:                                                               | Provides information about the livestream's current streaming session            |                                                                                  |
-| `page`                                                                           | *string*                                                                         | :heavy_minus_sign:                                                               | A url of the page where live stream to be streamed.                              | https://cvent.zoom.aspx/j/7566652259                                             |
+| `page`                                                                           | *string*                                                                         | :heavy_minus_sign:                                                               | A url of the page where live stream to be streamed.                              | https://example.com/live                                                         |
 | `recording`                                                                      | [components.LiveStreamRecording](../../models/components/livestreamrecording.md) | :heavy_minus_sign:                                                               | Provides information about the livestream's recording                            |                                                                                  |

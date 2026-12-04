@@ -18,7 +18,7 @@ namespace Cvent.SDK.Models.Components
     public class Event2
     {
         /// <summary>
-        /// Unique identifier of the event.
+        /// Unique ID of the event.
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; } = default!;

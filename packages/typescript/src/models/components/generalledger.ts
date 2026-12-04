@@ -6,13 +6,17 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
+import {
+  GeneralLedgerAllocation,
+  GeneralLedgerAllocation$inboundSchema,
+} from "./generalledgerallocation.js";
 
 /**
  * This is used to denote the general ledger detail in an order item
  */
 export type GeneralLedger = {
   /**
-   * A unique identifier for the general ledger.
+   * A unique ID for the general ledger.
    */
   id?: string | undefined;
   /**
@@ -28,9 +32,15 @@ export type GeneralLedger = {
    */
   description?: string | undefined;
   /**
-   * This denotes the percentage allocation of the general ledger code for an order item.
+   * DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this general ledger code. Where allocation is present, this is the same percentage as allocation.value on a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.
+   *
+   * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
    */
   allocationPercentage?: number | undefined;
+  /**
+   * This denotes how a general ledger code's share of an order item was allocated, as booked on the order.
+   */
+  allocation?: GeneralLedgerAllocation | undefined;
 };
 
 /** @internal */
@@ -44,6 +54,7 @@ export const GeneralLedger$inboundSchema: z.ZodType<
   code: z.string().optional(),
   description: z.string().optional(),
   allocationPercentage: z.number().optional(),
+  allocation: GeneralLedgerAllocation$inboundSchema.optional(),
 });
 
 export function generalLedgerFromJSON(

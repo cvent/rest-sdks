@@ -45,13 +45,13 @@ namespace Cvent.SDK.Models.Components
         public string? LastModifiedBy { get; set; }
 
         /// <summary>
-        /// A unique id representing the transaction.
+        /// A unique ID representing the transaction.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }
 
         /// <summary>
-        /// This denotes the online processor transaction Id for transactions.
+        /// This denotes the online processor transaction ID for transactions.
         /// </summary>
         [JsonProperty("processorTransactionId")]
         public string? ProcessorTransactionId { get; set; }
@@ -81,7 +81,7 @@ namespace Cvent.SDK.Models.Components
         public string? JournalNumber { get; set; }
 
         /// <summary>
-        /// Denotes the type of payment made by an attendee. Authorization: Online payment that has been approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved in Cvent. Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a payment made to the attendee's order electronically in another system of record, or paid in physical currency. Offline Refund: The transaction is a refund issued to the attendee electronically in another system of record, or paid in physical currency.
+        /// Denotes the type of payment made by an attendee. Authorization: Online payment that has been approved by the cardholder's bank but has not been executed. Online Charge: Online payment received in Cvent. Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a payment made to the attendee's order electronically in another system of record, or paid in physical currency. Offline Refund: The transaction is a refund issued to the attendee electronically in another system of record, or paid in physical currency.
         /// </summary>
         [JsonProperty("paymentType")]
         public PaymentType12? PaymentType { get; set; }
@@ -141,13 +141,13 @@ namespace Cvent.SDK.Models.Components
         public string? NameOnCreditCard { get; set; }
 
         /// <summary>
-        /// The expiration date of the attendee's credit card.
+        /// The expiration date of the attendee's credit card in ISO 8601 date-time format.
         /// </summary>
         [JsonProperty("expirationDateOfCreditCard")]
         public DateTime? ExpirationDateOfCreditCard { get; set; }
 
         /// <summary>
-        /// Billing Address Details.
+        /// The billing address associated with a transaction.
         /// </summary>
         [JsonProperty("billingAddress")]
         public BillingAddress? BillingAddress { get; set; }

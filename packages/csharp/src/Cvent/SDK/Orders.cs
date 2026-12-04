@@ -93,7 +93,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
+        /// Gets an order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
         /// </remarks>
         /// <param name="request">A <see cref="GetAccountOrderItemRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -693,7 +693,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
+        /// Gets an order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
         /// </remarks>
         /// <param name="request">A <see cref="GetAccountOrderItemRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>

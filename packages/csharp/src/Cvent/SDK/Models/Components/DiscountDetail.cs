@@ -14,12 +14,12 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// This is used to denote the discount details.
+    /// A discount applied to an order or order item, including its method, value, and savings.
     /// </summary>
     public class DiscountDetail
     {
         /// <summary>
-        /// A unique identifier for the discount.
+        /// A unique ID for the discount.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }
@@ -37,7 +37,7 @@ namespace Cvent.SDK.Models.Components
         public string? Code { get; set; }
 
         /// <summary>
-        /// This is used to denote the type of discount.
+        /// The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the percentage to discount, and `FlatPrice` is the final price after discount.
         /// </summary>
         [JsonProperty("type")]
         public DiscountType? Type { get; set; }

@@ -1,6 +1,6 @@
 # TransactionItemsPaginatedResponse
 
-The response from a request to list of transactions. This includes the paging object as well.
+The response to a request to list transaction items, including the paging object.
 
 ## Example Usage
 
@@ -35,4 +35,4 @@ let value: TransactionItemsPaginatedResponse = {
 | Field                                                                                      | Type                                                                                       | Required                                                                                   | Description                                                                                |
 | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
 | `paging`                                                                                   | [components.Paging](../../models/components/paging.md)                                     | :heavy_check_mark:                                                                         | Represents pagination information for a collection of resources.                           |
-| `data`                                                                                     | [components.TransactionItemResponse](../../models/components/transactionitemresponse.md)[] | :heavy_check_mark:                                                                         | Collection of transaction details.                                                         |
+| `data`                                                                                     | [components.TransactionItemResponse](../../models/components/transactionitemresponse.md)[] | :heavy_check_mark:                                                                         | Collection of transaction items.                                                           |

@@ -28,7 +28,7 @@ public class RegistrationPackResponse {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -45,7 +45,7 @@ public class RegistrationPackResponse {
     @JsonCreator
     public RegistrationPackResponse(
             @JsonProperty("id") @Nonnull String id,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("capacities") @Nonnull List<ExistingCapacity> capacities) {
         this.id = Optional.ofNullable(id).orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
@@ -66,7 +66,7 @@ public class RegistrationPackResponse {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -99,7 +99,7 @@ public class RegistrationPackResponse {
     /**
      * Associated event.
      */
-    public RegistrationPackResponse withEvent(@Nonnull Event4 event) {
+    public RegistrationPackResponse withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -159,7 +159,7 @@ public class RegistrationPackResponse {
 
         private String id;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -180,7 +180,7 @@ public class RegistrationPackResponse {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

@@ -10,7 +10,7 @@ import { Uuid, Uuid$inboundSchema } from "./uuid.js";
 import { WebcastLink, WebcastLink$inboundSchema } from "./webcastlink.js";
 
 /**
- * An existing attendee link.
+ * An existing attendee link with an ID.
  */
 export type ExistingAttendeeLink = {
   /**
@@ -46,7 +46,7 @@ export type ExistingAttendeeLink = {
    */
   attendee: Uuid;
   /**
-   * Source Id of the webcast provider
+   * Source ID of the webcast provider.
    */
   sourceId?: string | undefined;
   /**

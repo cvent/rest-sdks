@@ -4,11 +4,11 @@
 
 import * as z from "zod/v3";
 import {
-  Attendee12,
-  Attendee12$Outbound,
-  Attendee12$outboundSchema,
-} from "./attendee12.js";
-import { Event4, Event4$Outbound, Event4$outboundSchema } from "./event4.js";
+  Attendee2,
+  Attendee2$Outbound,
+  Attendee2$outboundSchema,
+} from "./attendee2.js";
+import { Event5, Event5$Outbound, Event5$outboundSchema } from "./event5.js";
 import {
   Exhibitor,
   Exhibitor$Outbound,
@@ -22,11 +22,11 @@ export type BoothStaffRequest = {
   /**
    * Associated attendee.
    */
-  attendee: Attendee12;
+  attendee: Attendee2;
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Associated exhibitor.
    */
@@ -35,8 +35,8 @@ export type BoothStaffRequest = {
 
 /** @internal */
 export type BoothStaffRequest$Outbound = {
-  attendee: Attendee12$Outbound;
-  event: Event4$Outbound;
+  attendee: Attendee2$Outbound;
+  event: Event5$Outbound;
   exhibitor: Exhibitor$Outbound;
 };
 
@@ -46,8 +46,8 @@ export const BoothStaffRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   BoothStaffRequest
 > = z.object({
-  attendee: Attendee12$outboundSchema,
-  event: Event4$outboundSchema,
+  attendee: Attendee2$outboundSchema,
+  event: Event5$outboundSchema,
   exhibitor: Exhibitor$outboundSchema,
 });
 

@@ -25,7 +25,7 @@ public class HousingReservationResponse {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("attendee")
-    private Attendee3 attendee;
+    private Attendee4 attendee;
 
     /**
      * A housing reservation request with its bridge ID and booking-site link.
@@ -43,7 +43,7 @@ public class HousingReservationResponse {
 
     @JsonCreator
     public HousingReservationResponse(
-            @JsonProperty("attendee") @Nullable Attendee3 attendee,
+            @JsonProperty("attendee") @Nullable Attendee4 attendee,
             @JsonProperty("reservationRequest") @Nullable HousingReservation reservationRequest,
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified) {
         this.attendee = attendee;
@@ -58,7 +58,7 @@ public class HousingReservationResponse {
     /**
      * An attendee identified by an ID.
      */
-    public Optional<Attendee3> attendee() {
+    public Optional<Attendee4> attendee() {
         return Optional.ofNullable(this.attendee);
     }
 
@@ -83,7 +83,7 @@ public class HousingReservationResponse {
     /**
      * An attendee identified by an ID.
      */
-    public HousingReservationResponse withAttendee(@Nullable Attendee3 attendee) {
+    public HousingReservationResponse withAttendee(@Nullable Attendee4 attendee) {
         this.attendee = attendee;
         return this;
     }
@@ -138,7 +138,7 @@ public class HousingReservationResponse {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Attendee3 attendee;
+        private Attendee4 attendee;
 
         private HousingReservation reservationRequest;
 
@@ -151,7 +151,7 @@ public class HousingReservationResponse {
         /**
          * An attendee identified by an ID.
          */
-        public Builder attendee(@Nullable Attendee3 attendee) {
+        public Builder attendee(@Nullable Attendee4 attendee) {
             this.attendee = attendee;
             return this;
         }

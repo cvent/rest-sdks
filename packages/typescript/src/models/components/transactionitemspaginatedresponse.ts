@@ -13,7 +13,7 @@ import {
 } from "./transactionitemresponse.js";
 
 /**
- * The response from a request to list of transactions. This includes the paging object as well.
+ * The response to a request to list transaction items, including the paging object.
  */
 export type TransactionItemsPaginatedResponse = {
   /**
@@ -21,7 +21,7 @@ export type TransactionItemsPaginatedResponse = {
    */
   paging: Paging;
   /**
-   * Collection of transaction details.
+   * Collection of transaction items.
    */
   data: Array<TransactionItemResponse>;
 };

@@ -20,7 +20,7 @@ import {
 } from "./livestreamstatus.js";
 
 /**
- * A webcast Live Stream.
+ * Live stream details, including its status, session, and recording.
  */
 export type LiveStream = {
   /**

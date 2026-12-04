@@ -93,7 +93,7 @@ export type CreateTransactionResponse = {
    */
   paymentNote?: string | undefined;
   /**
-   * The list of order items you'll apply the transaction amount towards. Values in the array must sum to the `amount` in the request body. Can only be included in the request body if `partialPayment` query parameter is true.
+   * The list of order items to which the transaction amount is applied. Values in the array must sum to the `amount` in the request body. Can only be included in the request body if `partialPayment` query parameter is true.
    */
   transactionItems?: Array<TransactionItemCreate> | undefined;
 };

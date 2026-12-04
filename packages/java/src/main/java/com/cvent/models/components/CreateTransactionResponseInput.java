@@ -91,7 +91,7 @@ public class CreateTransactionResponseInput {
     private String paymentNote;
 
     /**
-     * The list of order items you'll apply the transaction amount towards. Values in the array must sum to
+     * The list of order items to which the transaction amount is applied. Values in the array must sum to
      * the `amount` in the request body. Can only be included in the request body if `partialPayment` query
      * parameter is true.
      */
@@ -201,7 +201,7 @@ public class CreateTransactionResponseInput {
     }
 
     /**
-     * The list of order items you'll apply the transaction amount towards. Values in the array must sum to
+     * The list of order items to which the transaction amount is applied. Values in the array must sum to
      * the `amount` in the request body. Can only be included in the request body if `partialPayment` query
      * parameter is true.
      */
@@ -293,7 +293,7 @@ public class CreateTransactionResponseInput {
     }
 
     /**
-     * The list of order items you'll apply the transaction amount towards. Values in the array must sum to
+     * The list of order items to which the transaction amount is applied. Values in the array must sum to
      * the `amount` in the request body. Can only be included in the request body if `partialPayment` query
      * parameter is true.
      */
@@ -472,7 +472,7 @@ public class CreateTransactionResponseInput {
         }
 
         /**
-         * The list of order items you'll apply the transaction amount towards. Values in the array must sum to
+         * The list of order items to which the transaction amount is applied. Values in the array must sum to
          * the `amount` in the request body. Can only be included in the request body if `partialPayment` query
          * parameter is true.
          */

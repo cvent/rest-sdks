@@ -15,7 +15,7 @@ namespace Cvent.SDK.Models.Components
     using System;
 
     /// <summary>
-    /// This is used to denote an item in the transaction.
+    /// A transaction allocation for an order item, with its amount and currency.
     /// </summary>
     public class TransactionItemAccountResponse
     {
@@ -44,13 +44,13 @@ namespace Cvent.SDK.Models.Components
         public string? LastModifiedBy { get; set; }
 
         /// <summary>
-        /// A unique identifier for the transaction item. This is a composite ID made up of the transaction ID and the orderItem ID.
+        /// A unique ID for the transaction item. This is a composite ID made up of the transaction ID and the order item ID.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }
 
         /// <summary>
-        /// This is used to denote the id and merchant/processor transaction id for transaction items.
+        /// The transaction ID and processor transaction ID associated with a transaction item.
         /// </summary>
         [JsonProperty("transaction")]
         public TransactionId? Transaction { get; set; }

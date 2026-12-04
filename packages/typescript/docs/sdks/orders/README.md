@@ -41,7 +41,7 @@ async function run() {
     after: new Date("2017-01-02T02:00:00Z"),
     before: new Date("2017-01-02T02:00:00Z"),
     token: "0e28af57-511f-47ab-ae46-46cd1ca51a1a",
-    filter: "filter=event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'",
+    filter: "event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'",
   });
 
   for await (const page of result) {
@@ -78,7 +78,7 @@ async function run() {
     after: new Date("2017-01-02T02:00:00Z"),
     before: new Date("2017-01-02T02:00:00Z"),
     token: "0e28af57-511f-47ab-ae46-46cd1ca51a1a",
-    filter: "filter=event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'",
+    filter: "event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'",
   });
   if (res.ok) {
     const { value: result } = res;
@@ -310,7 +310,7 @@ run();
 
 ## getAccountOrderItem
 
-Gets a order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
+Gets an order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

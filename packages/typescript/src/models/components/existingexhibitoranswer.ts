@@ -7,7 +7,7 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Answer2, Answer2$inboundSchema } from "./answer2.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import { Exhibitor, Exhibitor$inboundSchema } from "./exhibitor.js";
 import { Uuid, Uuid$inboundSchema } from "./uuid.js";
 
@@ -38,7 +38,7 @@ export type ExistingExhibitorAnswer = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Associated exhibitor.
    */
@@ -67,7 +67,7 @@ export const ExistingExhibitorAnswer$inboundSchema: z.ZodType<
   ).optional(),
   lastModifiedBy: z.string().optional(),
   question: Uuid$inboundSchema,
-  event: Event4$inboundSchema,
+  event: Event5$inboundSchema,
   exhibitor: Exhibitor$inboundSchema,
   answers: z.array(Answer2$inboundSchema),
   id: z.string(),

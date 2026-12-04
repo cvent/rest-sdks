@@ -9,8 +9,10 @@
 #nullable enable
 namespace Cvent.SDK.Models.Components
 {
+    using Cvent.SDK.Models.Components;
     using Cvent.SDK.Utils;
     using Newtonsoft.Json;
+    using System;
 
     /// <summary>
     /// This is used to denote the general ledger detail in an order item.
@@ -18,7 +20,7 @@ namespace Cvent.SDK.Models.Components
     public class GeneralLedger
     {
         /// <summary>
-        /// A unique identifier for the general ledger.
+        /// A unique ID for the general ledger.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }
@@ -42,9 +44,16 @@ namespace Cvent.SDK.Models.Components
         public string? Description { get; set; }
 
         /// <summary>
-        /// This denotes the percentage allocation of the general ledger code for an order item.
+        /// DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this general ledger code. Where allocation is present, this is the same percentage as allocation.value on a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.
         /// </summary>
+        [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible")]
         [JsonProperty("allocationPercentage")]
         public double? AllocationPercentage { get; set; }
+
+        /// <summary>
+        /// This denotes how a general ledger code's share of an order item was allocated, as booked on the order.
+        /// </summary>
+        [JsonProperty("allocation")]
+        public GeneralLedgerAllocation? Allocation { get; set; }
     }
 }

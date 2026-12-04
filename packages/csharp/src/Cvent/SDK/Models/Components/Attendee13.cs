@@ -13,14 +13,14 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// Attendee of the lead.
+    /// The attendee who performed the action.
     /// </summary>
     public class Attendee13
     {
         /// <summary>
-        /// Attendee ID.
+        /// The ID of the attendee.
         /// </summary>
         [JsonProperty("id")]
-        public string? Id { get; set; }
+        public string Id { get; set; } = default!;
     }
 }

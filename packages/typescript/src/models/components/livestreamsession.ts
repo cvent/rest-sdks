@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type LiveStreamSession = {
   /**
-   * An identifier for the current streaming session
+   * The ID of the current streaming session.
    */
   id?: string | undefined;
 };

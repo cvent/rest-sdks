@@ -9,19 +9,19 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { FileLink, FileLink$inboundSchema } from "./filelink.js";
 
 /**
- * File object that represents a file uploaded to the platform.
+ * File that was uploaded to the platform.
  */
 export type FileWithAudit = {
   /**
-   * Unique Id of a file
+   * File ID.
    */
   id?: string | undefined;
   /**
-   * Full Name of the file
+   * Full name of the file.
    */
   friendlyName?: string | undefined;
   /**
-   * Represents a link to the associated file resource.
+   * Link to the associated file.
    */
   path?: FileLink | undefined;
   /**

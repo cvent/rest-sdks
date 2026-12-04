@@ -1,6 +1,6 @@
 # WebcastLinks
 
-webcast link references
+The join, speaker, host, and recording links associated with a webcast.
 
 
 ## Fields

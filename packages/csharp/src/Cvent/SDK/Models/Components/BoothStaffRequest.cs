@@ -22,13 +22,13 @@ namespace Cvent.SDK.Models.Components
         /// Associated attendee.
         /// </summary>
         [JsonProperty("attendee")]
-        public Attendee12 Attendee { get; set; } = default!;
+        public Attendee2 Attendee { get; set; } = default!;
 
         /// <summary>
         /// Associated event.
         /// </summary>
         [JsonProperty("event")]
-        public Event4 Event { get; set; } = default!;
+        public Event5 Event { get; set; } = default!;
 
         /// <summary>
         /// Associated exhibitor.

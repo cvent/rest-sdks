@@ -252,6 +252,13 @@ public class ProposalResponse {
     private ProposalStatus status;
 
     /**
+     * The system the proposal originated from. Set by the service and not accepted on input.
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("source")
+    private ProposalSource source;
+
+    /**
      * The version number associated with the proposal.
      */
     @JsonProperty("version")
@@ -311,6 +318,7 @@ public class ProposalResponse {
             @JsonProperty("id") @Nonnull String id,
             @JsonProperty("proposalCode") @Nonnull String proposalCode,
             @JsonProperty("status") @Nullable ProposalStatus status,
+            @JsonProperty("source") @Nullable ProposalSource source,
             @JsonProperty("version") long version,
             @JsonProperty("lastSubmittedTime") @Nullable OffsetDateTime lastSubmittedTime,
             @JsonProperty("responseReason") @Nullable ResponseReason responseReason,
@@ -347,6 +355,7 @@ public class ProposalResponse {
         this.proposalCode = Optional.ofNullable(proposalCode)
                 .orElseThrow(() -> new IllegalArgumentException("proposalCode cannot be null"));
         this.status = Optional.ofNullable(status).orElse(Builder._SINGLETON_VALUE_Status.value());
+        this.source = Optional.ofNullable(source).orElse(Builder._SINGLETON_VALUE_Source.value());
         this.version = version;
         this.lastSubmittedTime = lastSubmittedTime;
         this.responseReason = responseReason;
@@ -385,6 +394,7 @@ public class ProposalResponse {
                 null,
                 id,
                 proposalCode,
+                null,
                 null,
                 version,
                 null,
@@ -616,6 +626,13 @@ public class ProposalResponse {
      */
     public Optional<ProposalStatus> status() {
         return Optional.ofNullable(this.status);
+    }
+
+    /**
+     * The system the proposal originated from. Set by the service and not accepted on input.
+     */
+    public Optional<ProposalSource> source() {
+        return Optional.ofNullable(this.source);
     }
 
     /**
@@ -908,6 +925,14 @@ public class ProposalResponse {
     }
 
     /**
+     * The system the proposal originated from. Set by the service and not accepted on input.
+     */
+    public ProposalResponse withSource(@Nullable ProposalSource source) {
+        this.source = source;
+        return this;
+    }
+
+    /**
      * The version number associated with the proposal.
      */
     public ProposalResponse withVersion(long version) {
@@ -979,6 +1004,7 @@ public class ProposalResponse {
                 && Utils.enhancedDeepEquals(this.id, other.id)
                 && Utils.enhancedDeepEquals(this.proposalCode, other.proposalCode)
                 && Utils.enhancedDeepEquals(this.status, other.status)
+                && Utils.enhancedDeepEquals(this.source, other.source)
                 && Utils.enhancedDeepEquals(this.version, other.version)
                 && Utils.enhancedDeepEquals(this.lastSubmittedTime, other.lastSubmittedTime)
                 && Utils.enhancedDeepEquals(this.responseReason, other.responseReason)
@@ -1019,6 +1045,7 @@ public class ProposalResponse {
                 id,
                 proposalCode,
                 status,
+                source,
                 version,
                 lastSubmittedTime,
                 responseReason,
@@ -1091,6 +1118,8 @@ public class ProposalResponse {
                 proposalCode,
                 "status",
                 status,
+                "source",
+                source,
                 "version",
                 version,
                 "lastSubmittedTime",
@@ -1167,6 +1196,8 @@ public class ProposalResponse {
         private String proposalCode;
 
         private ProposalStatus status;
+
+        private ProposalSource source;
 
         private long version;
 
@@ -1438,6 +1469,14 @@ public class ProposalResponse {
         }
 
         /**
+         * The system the proposal originated from. Set by the service and not accepted on input.
+         */
+        public Builder source(@Nullable ProposalSource source) {
+            this.source = source;
+            return this;
+        }
+
+        /**
          * The version number associated with the proposal.
          */
         public Builder version(long version) {
@@ -1502,6 +1541,7 @@ public class ProposalResponse {
                     id,
                     proposalCode,
                     status,
+                    source,
                     version,
                     lastSubmittedTime,
                     responseReason,
@@ -1513,5 +1553,8 @@ public class ProposalResponse {
 
         private static final LazySingletonValue<ProposalStatus> _SINGLETON_VALUE_Status =
                 new LazySingletonValue<>("status", "\"NOT_SENT\"", new TypeReference<ProposalStatus>() {});
+
+        private static final LazySingletonValue<ProposalSource> _SINGLETON_VALUE_Source =
+                new LazySingletonValue<>("source", "\"CVENT\"", new TypeReference<ProposalSource>() {});
     }
 }

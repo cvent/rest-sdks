@@ -18,7 +18,7 @@ import java.lang.SuppressWarnings;
 /**
  * Message
  *
- * <p>An object that contains the message itself or a link to the message allowing it to be downloaded
+ * <p>The message content or a link to download the message. The structure depends on the message type.
  */
 @JsonDeserialize(using = Message._Deserializer.class)
 public class Message {

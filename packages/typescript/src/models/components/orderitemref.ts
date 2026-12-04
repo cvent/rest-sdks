@@ -12,7 +12,7 @@ import { SDKValidationError } from "../errors/sdkvalidationerror.js";
  */
 export type OrderItemRef = {
   /**
-   * A unique identifier for the order item.
+   * A unique ID for the order item.
    */
   id: string;
 };

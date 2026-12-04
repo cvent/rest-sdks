@@ -8,7 +8,7 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * This is used to denote the id and merchant/processor transaction id for transaction items.
+ * The transaction ID and processor transaction ID associated with a transaction item.
  */
 export type TransactionId = {
   /**
@@ -16,7 +16,7 @@ export type TransactionId = {
    */
   id: string;
   /**
-   * This denotes the online processor transaction Id for transactions.
+   * This denotes the online processor transaction ID for transactions.
    */
   processorTransactionId?: string | undefined;
 };

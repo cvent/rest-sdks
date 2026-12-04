@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Get File Location
  *
  * @remarks
- * Returns the file upload location for the specified file ID.
+ * Retrieves the location of a file.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

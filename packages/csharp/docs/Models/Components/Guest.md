@@ -7,4 +7,4 @@ The reference to the guest. Contains only the ID of the guest.
 
 | Field                                | Type                                 | Required                             | Description                          | Example                              |
 | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ |
-| `Id`                                 | *string*                             | :heavy_check_mark:                   | Unique identifier of a guest.        | 07c1cf32-a603-4736-8b77-749c3cee3107 |
+| `Id`                                 | *string*                             | :heavy_check_mark:                   | Unique ID of a guest.                | 07c1cf32-a603-4736-8b77-749c3cee3107 |

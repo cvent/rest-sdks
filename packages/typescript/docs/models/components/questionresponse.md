@@ -26,5 +26,5 @@ let value: QuestionResponse = {
 
 | Field                                                        | Type                                                         | Required                                                     | Description                                                  |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `question`                                                   | [components.Question3](../../models/components/question3.md) | :heavy_minus_sign:                                           | The question that was answered.                              |
+| `question`                                                   | [components.Question4](../../models/components/question4.md) | :heavy_minus_sign:                                           | The question that was answered.                              |
 | `answers`                                                    | [components.Answer3](../../models/components/answer3.md)[]   | :heavy_minus_sign:                                           | List of answers.                                             |

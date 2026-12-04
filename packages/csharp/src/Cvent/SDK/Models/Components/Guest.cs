@@ -18,7 +18,7 @@ namespace Cvent.SDK.Models.Components
     public class Guest
     {
         /// <summary>
-        /// Unique identifier of a guest.
+        /// Unique ID of a guest.
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; } = default!;

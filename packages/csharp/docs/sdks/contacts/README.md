@@ -587,6 +587,7 @@ while(res != null)
 
 Updates a list of contacts based on the values provided in the request body. If you're changing  [de-duplication fields](https://support.cvent.com/s/communityarticle/Allowing-Multiple-People-to-Use-the-Same-Email-Address),  the new values must be unique in your account.
 For information on updating secure contact fields, see the description of [PUT Contact](#operation/updateContactById).
+A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
 
 
 More about OAuth2 authorization code support for administrators
@@ -642,6 +643,8 @@ For information on PATCH behavior, see the description of
 
 For information on updating secure contact fields, see the description of
 [PUT Contact](#operation/updateContactById).
+
+A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
 
 
 More about OAuth2 authorization code support for administrators
@@ -1091,6 +1094,8 @@ When writing a contact, the following secure contact fields are only written whe
   * nationalIdentificationNumber
   * dateOfBirth
 
+A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
+
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -1203,7 +1208,7 @@ var res = await sdk.Contacts.UpdateContactByIdAsync(req);
 
 | Error Type                              | Status Code                             | Content Type                            |
 | --------------------------------------- | --------------------------------------- | --------------------------------------- |
-| Cvent.SDK.Models.Errors.ErrorResponse12 | 400, 401, 403, 404, 429                 | application/json                        |
+| Cvent.SDK.Models.Errors.ErrorResponse12 | 400, 401, 403, 404, 409, 429            | application/json                        |
 | Cvent.SDK.Models.Errors.APIException    | 4XX, 5XX                                | \*/\*                                   |
 
 ## PatchContactById
@@ -1214,6 +1219,8 @@ To update a field, pass the value to be updated. To delete a field, set the fiel
 
 For information on updating secure contact fields, see the description of
 [PUT Contact](#operation/updateContactById).
+
+A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
 
 
 More about OAuth2 authorization code support for administrators
@@ -1300,7 +1307,7 @@ var res = await sdk.Contacts.PatchContactByIdAsync(req);
 
 | Error Type                              | Status Code                             | Content Type                            |
 | --------------------------------------- | --------------------------------------- | --------------------------------------- |
-| Cvent.SDK.Models.Errors.ErrorResponse12 | 400, 401, 403, 404, 429                 | application/json                        |
+| Cvent.SDK.Models.Errors.ErrorResponse12 | 400, 401, 403, 404, 409, 429            | application/json                        |
 | Cvent.SDK.Models.Errors.APIException    | 4XX, 5XX                                | \*/\*                                   |
 
 ## DeleteContactById

@@ -45,7 +45,7 @@ let value: ListAttendeeLinksResponse = {
         },
         sourceId: "kBBBAAcccdddd8U==",
         join: {
-          href: "https://cvent.zoom.us/j/7566652259",
+          href: "https://example.com/webcast/123",
           code: "1456ZS78",
         },
         id: "7a4822b9-cbda-483e-ad98-72b89f164032",

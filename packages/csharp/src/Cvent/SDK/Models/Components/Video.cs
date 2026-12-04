@@ -18,7 +18,7 @@ namespace Cvent.SDK.Models.Components
     public class Video
     {
         /// <summary>
-        /// The unique identifier of the video.
+        /// The unique video ID.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }

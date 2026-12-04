@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 
 export type GetFileRequest = {
   /**
-   * The unique identifier of a file.
+   * File ID.
    */
   id: string;
 };

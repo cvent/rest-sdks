@@ -34,9 +34,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// When attendee initiates a chat with other attendee(s), a channel is created for attendees to communicate over.<br/>
-        /// This endpoint is used to retrieve the members of these channels using channel ids to filter the results.<br/>
-        /// The results will include all the channel members; even the ones that left the channel at some point.
+        /// When an attendee initiates a chat with other attendees, a channel is created for them to communicate over. This endpoint retrieves the members of these channels, using channel IDs to filter the results. The results include all channel members, even those who left the channel at some point.
         /// </remarks>
         /// <param name="request">A <see cref="GetAttendeeMessagesMembersRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -73,9 +71,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// When attendee initiates a chat with other attendee(s), a channel is created for attendees to communicate over.<br/>
-        /// This endpoint is used to retrieve the members of these channels using channel ids to filter the results.<br/>
-        /// The results will include all the channel members; even the ones that left the channel at some point.
+        /// When an attendee initiates a chat with other attendees, a channel is created for them to communicate over. This endpoint retrieves the members of these channels, using channel IDs to filter the results. The results include all channel members, even those who left the channel at some point.
         /// </remarks>
         /// <param name="request">A <see cref="GetAttendeeMessagesMembersRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>

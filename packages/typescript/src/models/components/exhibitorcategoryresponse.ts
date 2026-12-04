@@ -7,7 +7,7 @@ import { safeParse } from "../../lib/schemas.js";
 import { ClosedEnum } from "../../types/enums.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 
 /**
  * Type of the exhibitor category.
@@ -46,7 +46,7 @@ export type ExhibitorCategoryResponse = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Name of the exhibitor category.
    */
@@ -95,7 +95,7 @@ export const ExhibitorCategoryResponse$inboundSchema: z.ZodType<
     new Date(v)
   ).optional(),
   lastModifiedBy: z.string().optional(),
-  event: Event4$inboundSchema,
+  event: Event5$inboundSchema,
   name: z.string(),
   description: z.string().optional(),
   order: z.number().int(),

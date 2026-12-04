@@ -41,7 +41,7 @@ Events are used to collect registrations and allow attendees to select their sch
 * [UpdateRegistrationType](#updateregistrationtype) - Update Event Registration Type
 * [ListTaxes](#listtaxes) - List Taxes
 * [GetTransactions](#gettransactions) - List Transactions
-* [PostTransactions](#posttransactions) - Create Transactions
+* [PostTransactions](#posttransactions) - Create Transaction
 * [GetTransactionItems](#gettransactionitems) - List Transaction Items
 * [ListEventUserGroups](#listeventusergroups) - List Event User Groups
 * [AssociateEventUserGroup](#associateeventusergroup) - Associate User Group to Event
@@ -575,7 +575,7 @@ var sdk = new CventSDK(security: new Security() {
 });
 
 SendEmailEventRequest req = new SendEmailEventRequest() {
-    Event = new EventJson2() {
+    Event = new EventJson1() {
         Id = "a150f1ee-6c54-4b01-90e6-d701748f0851",
     },
     Email = new EmailJson() {
@@ -1495,7 +1495,7 @@ while(res != null)
 
 ## GetOrders
 
-Gets a paginated list of Orders in event
+Gets a paginated list of Orders in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -1555,7 +1555,7 @@ while(res != null)
 
 ## GetOrderItems
 
-Gets a paginated list of Order items in event
+Gets a paginated list of Order items in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -2079,7 +2079,7 @@ while(res != null)
 
 ## GetTransactions
 
-Gets a paginated list of Transactions in event
+Gets a paginated list of Transactions in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -2139,7 +2139,7 @@ while(res != null)
 
 ## PostTransactions
 
-Create offline transactions for an order in your event. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
+Creates an offline transaction for an order in your event using the details provided in the request body. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -2214,7 +2214,7 @@ var res = await sdk.Events.PostTransactionsAsync(req);
 
 ## GetTransactionItems
 
-Gets a paginated list of Transaction items in event
+Gets a paginated list of Transaction items in the event
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

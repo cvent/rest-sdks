@@ -20,7 +20,7 @@ import java.util.Optional;
  */
 public class LiveStreamSession {
     /**
-     * An identifier for the current streaming session
+     * The ID of the current streaming session.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
@@ -36,7 +36,7 @@ public class LiveStreamSession {
     }
 
     /**
-     * An identifier for the current streaming session
+     * The ID of the current streaming session.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
@@ -47,7 +47,7 @@ public class LiveStreamSession {
     }
 
     /**
-     * An identifier for the current streaming session
+     * The ID of the current streaming session.
      */
     public LiveStreamSession withId(@Nullable String id) {
         this.id = id;
@@ -86,7 +86,7 @@ public class LiveStreamSession {
         }
 
         /**
-         * An identifier for the current streaming session
+         * The ID of the current streaming session.
          */
         public Builder id(@Nullable String id) {
             this.id = id;

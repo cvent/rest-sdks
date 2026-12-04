@@ -1361,7 +1361,7 @@ public class AsyncEvents {
     /**
      * List Orders
      *
-     * <p>Gets a paginated list of Orders in event
+     * <p>Gets a paginated list of Orders in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1374,7 +1374,7 @@ public class AsyncEvents {
     /**
      * List Orders
      *
-     * <p>Gets a paginated list of Orders in event
+     * <p>Gets a paginated list of Orders in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1388,7 +1388,7 @@ public class AsyncEvents {
     /**
      * List Orders
      *
-     * <p>Gets a paginated list of Orders in event
+     * <p>Gets a paginated list of Orders in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1406,7 +1406,7 @@ public class AsyncEvents {
     /**
      * List Order Items
      *
-     * <p>Gets a paginated list of Order items in event
+     * <p>Gets a paginated list of Order items in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1419,7 +1419,7 @@ public class AsyncEvents {
     /**
      * List Order Items
      *
-     * <p>Gets a paginated list of Order items in event
+     * <p>Gets a paginated list of Order items in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1433,7 +1433,7 @@ public class AsyncEvents {
     /**
      * List Order Items
      *
-     * <p>Gets a paginated list of Order items in event
+     * <p>Gets a paginated list of Order items in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1806,7 +1806,7 @@ public class AsyncEvents {
     /**
      * List Transactions
      *
-     * <p>Gets a paginated list of Transactions in event
+     * <p>Gets a paginated list of Transactions in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1819,7 +1819,7 @@ public class AsyncEvents {
     /**
      * List Transactions
      *
-     * <p>Gets a paginated list of Transactions in event
+     * <p>Gets a paginated list of Transactions in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1833,7 +1833,7 @@ public class AsyncEvents {
     /**
      * List Transactions
      *
-     * <p>Gets a paginated list of Transactions in event
+     * <p>Gets a paginated list of Transactions in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1849,11 +1849,11 @@ public class AsyncEvents {
     }
 
     /**
-     * Create Transactions
+     * Create Transaction
      *
-     * <p>Create offline transactions for an order in your event. Offline transactions can be any digital or
-     * physical transactions performed outside Cvent. Valid transaction types for this method include
-     * Offline Charge and Offline Refund.
+     * <p>Creates an offline transaction for an order in your event using the details provided in the request
+     * body. Offline transactions can be any digital or physical transactions performed outside Cvent.
+     * Valid transaction types for this method include Offline Charge and Offline Refund.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1864,11 +1864,11 @@ public class AsyncEvents {
     }
 
     /**
-     * Create Transactions
+     * Create Transaction
      *
-     * <p>Create offline transactions for an order in your event. Offline transactions can be any digital or
-     * physical transactions performed outside Cvent. Valid transaction types for this method include
-     * Offline Charge and Offline Refund.
+     * <p>Creates an offline transaction for an order in your event using the details provided in the request
+     * body. Offline transactions can be any digital or physical transactions performed outside Cvent.
+     * Valid transaction types for this method include Offline Charge and Offline Refund.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1880,11 +1880,11 @@ public class AsyncEvents {
     }
 
     /**
-     * Create Transactions
+     * Create Transaction
      *
-     * <p>Create offline transactions for an order in your event. Offline transactions can be any digital or
-     * physical transactions performed outside Cvent. Valid transaction types for this method include
-     * Offline Charge and Offline Refund.
+     * <p>Creates an offline transaction for an order in your event using the details provided in the request
+     * body. Offline transactions can be any digital or physical transactions performed outside Cvent.
+     * Valid transaction types for this method include Offline Charge and Offline Refund.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1902,7 +1902,7 @@ public class AsyncEvents {
     /**
      * List Transaction Items
      *
-     * <p>Gets a paginated list of Transaction items in event
+     * <p>Gets a paginated list of Transaction items in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1915,7 +1915,7 @@ public class AsyncEvents {
     /**
      * List Transaction Items
      *
-     * <p>Gets a paginated list of Transaction items in event
+     * <p>Gets a paginated list of Transaction items in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -1930,7 +1930,7 @@ public class AsyncEvents {
     /**
      * List Transaction Items
      *
-     * <p>Gets a paginated list of Transaction items in event
+     * <p>Gets a paginated list of Transaction items in the event
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *

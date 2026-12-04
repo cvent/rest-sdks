@@ -19,7 +19,7 @@ namespace Cvent.SDK.Models.Requests
         public HTTPMetadata HttpMeta { get; set; } = default!;
 
         /// <summary>
-        /// Successfully retrieved file link.
+        /// Successfully retrieved the file location.
         /// </summary>
         public FileWithAudit? FileWithAudit { get; set; }
     }

@@ -47,7 +47,7 @@ namespace Cvent.SDK.Models.Components
         /// Associated event.
         /// </summary>
         [JsonProperty("event")]
-        public Event4? Event { get; set; }
+        public Event5? Event { get; set; }
 
         /// <summary>
         /// Associated exhibitor.
@@ -59,7 +59,7 @@ namespace Cvent.SDK.Models.Components
         /// Attendee of the lead.
         /// </summary>
         [JsonProperty("attendee")]
-        public Attendee13? Attendee { get; set; }
+        public Attendee12? Attendee { get; set; }
 
         /// <summary>
         /// Booth staff member of the lead.

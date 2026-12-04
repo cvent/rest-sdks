@@ -13,7 +13,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// This is used to denote the id and merchant/processor transaction id for transaction items.
+    /// The transaction ID and processor transaction ID associated with a transaction item.
     /// </summary>
     public class TransactionId
     {
@@ -24,7 +24,7 @@ namespace Cvent.SDK.Models.Components
         public string Id { get; set; } = default!;
 
         /// <summary>
-        /// This denotes the online processor transaction Id for transactions.
+        /// This denotes the online processor transaction ID for transactions.
         /// </summary>
         [JsonProperty("processorTransactionId")]
         public string? ProcessorTransactionId { get; set; }

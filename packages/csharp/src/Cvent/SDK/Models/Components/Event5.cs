@@ -13,14 +13,14 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// Detail object of an event which is associated to a survey.
+    /// Associated event.
     /// </summary>
     public class Event5
     {
         /// <summary>
-        /// Id of the associated event.
+        /// Event ID.
         /// </summary>
         [JsonProperty("id")]
-        public string? Id { get; set; }
+        public string Id { get; set; } = default!;
     }
 }

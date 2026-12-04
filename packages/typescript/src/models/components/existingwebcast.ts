@@ -24,7 +24,7 @@ import { WebcastType, WebcastType$inboundSchema } from "./webcasttype.js";
  */
 export type Video = {
   /**
-   * The unique identifier of the video.
+   * The unique video ID.
    */
   id?: string | undefined;
 };
@@ -106,7 +106,7 @@ export type ExistingWebcast = {
    */
   onDemandVideo?: boolean | undefined;
   /**
-   * Source Id of the webcast provider
+   * Source ID of the webcast provider.
    */
   sourceId?: string | undefined;
   /**
@@ -114,11 +114,11 @@ export type ExistingWebcast = {
    */
   title?: string | undefined;
   /**
-   * Id of meeting within a webcast.
+   * ID of the meeting within a webcast.
    */
   meetingId?: string | undefined;
   /**
-   * webcast link references
+   * The join, speaker, host, and recording links associated with a webcast.
    */
   links?: WebcastLinks | undefined;
   /**

@@ -22,7 +22,7 @@ import {
 } from "./productorderitem.js";
 
 /**
- * This is used to denote an item in the order
+ * An order item with its product, quantity, amount, and discount details.
  */
 export type OrderItemResponse = {
   /**

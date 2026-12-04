@@ -28,11 +28,11 @@ public class AttendeesPaginatedResponse {
      * Collection of attendees who have redeemed the voucher.
      */
     @JsonProperty("data")
-    private List<Attendee2> data;
+    private List<Attendee3> data;
 
     @JsonCreator
     public AttendeesPaginatedResponse(
-            @JsonProperty("paging") @Nonnull Paging paging, @JsonProperty("data") @Nonnull List<Attendee2> data) {
+            @JsonProperty("paging") @Nonnull Paging paging, @JsonProperty("data") @Nonnull List<Attendee3> data) {
         this.paging =
                 Optional.ofNullable(paging).orElseThrow(() -> new IllegalArgumentException("paging cannot be null"));
         this.data = Optional.ofNullable(data).orElseThrow(() -> new IllegalArgumentException("data cannot be null"));
@@ -48,7 +48,7 @@ public class AttendeesPaginatedResponse {
     /**
      * Collection of attendees who have redeemed the voucher.
      */
-    public List<Attendee2> data() {
+    public List<Attendee3> data() {
         return this.data;
     }
 
@@ -67,7 +67,7 @@ public class AttendeesPaginatedResponse {
     /**
      * Collection of attendees who have redeemed the voucher.
      */
-    public AttendeesPaginatedResponse withData(@Nonnull List<Attendee2> data) {
+    public AttendeesPaginatedResponse withData(@Nonnull List<Attendee3> data) {
         this.data = Utils.checkNotNull(data, "data");
         return this;
     }
@@ -99,7 +99,7 @@ public class AttendeesPaginatedResponse {
 
         private Paging paging;
 
-        private List<Attendee2> data;
+        private List<Attendee3> data;
 
         private Builder() {
             // force use of static builder() method
@@ -116,7 +116,7 @@ public class AttendeesPaginatedResponse {
         /**
          * Collection of attendees who have redeemed the voucher.
          */
-        public Builder data(@Nonnull List<Attendee2> data) {
+        public Builder data(@Nonnull List<Attendee3> data) {
             this.data = Utils.checkNotNull(data, "data");
             return this;
         }

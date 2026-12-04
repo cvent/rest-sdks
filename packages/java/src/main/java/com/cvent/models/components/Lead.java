@@ -56,7 +56,7 @@ public class Lead {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -70,7 +70,7 @@ public class Lead {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("attendee")
-    private Attendee13 attendee;
+    private Attendee12 attendee;
 
     /**
      * Booth staff member of the lead.
@@ -246,9 +246,9 @@ public class Lead {
             @JsonProperty("createdBy") @Nullable String createdBy,
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
-            @JsonProperty("event") @Nullable Event4 event,
+            @JsonProperty("event") @Nullable Event5 event,
             @JsonProperty("exhibitor") @Nullable Exhibitor exhibitor,
-            @JsonProperty("attendee") @Nullable Attendee13 attendee,
+            @JsonProperty("attendee") @Nullable Attendee12 attendee,
             @JsonProperty("boothStaff") @Nullable BoothStaff boothStaff,
             @JsonProperty("device") @Nullable Device device,
             @JsonProperty("appointment") @Nullable Appointment1 appointment,
@@ -372,7 +372,7 @@ public class Lead {
     /**
      * Associated event.
      */
-    public Optional<Event4> event() {
+    public Optional<Event5> event() {
         return Optional.ofNullable(this.event);
     }
 
@@ -386,7 +386,7 @@ public class Lead {
     /**
      * Attendee of the lead.
      */
-    public Optional<Attendee13> attendee() {
+    public Optional<Attendee12> attendee() {
         return Optional.ofNullable(this.attendee);
     }
 
@@ -597,7 +597,7 @@ public class Lead {
     /**
      * Associated event.
      */
-    public Lead withEvent(@Nullable Event4 event) {
+    public Lead withEvent(@Nullable Event5 event) {
         this.event = event;
         return this;
     }
@@ -613,7 +613,7 @@ public class Lead {
     /**
      * Attendee of the lead.
      */
-    public Lead withAttendee(@Nullable Attendee13 attendee) {
+    public Lead withAttendee(@Nullable Attendee12 attendee) {
         this.attendee = attendee;
         return this;
     }
@@ -967,11 +967,11 @@ public class Lead {
 
         private String lastModifiedBy;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
-        private Attendee13 attendee;
+        private Attendee12 attendee;
 
         private BoothStaff boothStaff;
 
@@ -1060,7 +1060,7 @@ public class Lead {
         /**
          * Associated event.
          */
-        public Builder event(@Nullable Event4 event) {
+        public Builder event(@Nullable Event5 event) {
             this.event = event;
             return this;
         }
@@ -1076,7 +1076,7 @@ public class Lead {
         /**
          * Attendee of the lead.
          */
-        public Builder attendee(@Nullable Attendee13 attendee) {
+        public Builder attendee(@Nullable Attendee12 attendee) {
             this.attendee = attendee;
             return this;
         }

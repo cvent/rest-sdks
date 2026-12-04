@@ -18,7 +18,7 @@ namespace Cvent.SDK.Models.Components
     public class Attendee
     {
         /// <summary>
-        /// Unique identifier of the primary invitee for the current attendee's registration.
+        /// Unique ID of the primary invitee for the current attendee's registration.
         /// </summary>
         [JsonProperty("id")]
         public string Id { get; set; } = default!;

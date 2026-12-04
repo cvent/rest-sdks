@@ -37,11 +37,11 @@ export type TransactionDetailResponse = {
    */
   lastModifiedBy?: string | undefined;
   /**
-   * A unique id representing the transaction.
+   * A unique ID representing the transaction.
    */
   id?: string | undefined;
   /**
-   * This denotes the online processor transaction Id for transactions.
+   * This denotes the online processor transaction ID for transactions.
    */
   processorTransactionId?: string | undefined;
   /**
@@ -61,7 +61,7 @@ export type TransactionDetailResponse = {
    */
   journalNumber?: string | undefined;
   /**
-   * Denotes the type of payment made by an attendee. Authorization: Online payment that has been approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved in Cvent. Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a payment made to the attendee's order electronically in another system of record, or paid in physical currency. Offline Refund: The transaction is a refund issued to the attendee electronically in another system of record, or paid in physical currency.
+   * Denotes the type of payment made by an attendee. Authorization: Online payment that has been approved by the cardholder's bank but has not been executed. Online Charge: Online payment received in Cvent. Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a payment made to the attendee's order electronically in another system of record, or paid in physical currency. Offline Refund: The transaction is a refund issued to the attendee electronically in another system of record, or paid in physical currency.
    */
   paymentType?: PaymentType12 | undefined;
   /**
@@ -101,11 +101,11 @@ export type TransactionDetailResponse = {
    */
   nameOnCreditCard?: string | undefined;
   /**
-   * The expiration date of the attendee's credit card.
+   * The expiration date of the attendee's credit card in ISO 8601 date-time format.
    */
   expirationDateOfCreditCard?: Date | undefined;
   /**
-   * Billing Address Details
+   * The billing address associated with a transaction.
    */
   billingAddress?: BillingAddress | undefined;
 };

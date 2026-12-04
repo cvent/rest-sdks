@@ -18,7 +18,7 @@ namespace Cvent.SDK.Models.Components
     public class LiveStreamSession
     {
         /// <summary>
-        /// An identifier for the current streaming session.
+        /// The ID of the current streaming session.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }

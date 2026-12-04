@@ -14,7 +14,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// The item in the created transaction.
+    /// A product and amount to include in a transaction.
     /// </summary>
     public class TransactionItemCreateInput
     {
@@ -25,7 +25,7 @@ namespace Cvent.SDK.Models.Components
         public ProductOrderItemInput? Product { get; set; }
 
         /// <summary>
-        /// Amount of the overall transaction you're allotting to the specified product. This amount is in the same currency used by the event.
+        /// Amount of the transaction allocated to the specified product, in the event's currency.
         /// </summary>
         [JsonProperty("amount")]
         public double? Amount { get; set; }

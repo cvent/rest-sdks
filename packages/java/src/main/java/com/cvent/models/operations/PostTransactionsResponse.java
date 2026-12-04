@@ -32,7 +32,7 @@ public class PostTransactionsResponse implements Response {
     private HttpResponse<InputStream> rawResponse;
 
     /**
-     * Response of the create transaction request.
+     * Successfully created an offline transaction.
      */
     private CreateTransactionResponse createTransactionResponse;
 
@@ -77,7 +77,7 @@ public class PostTransactionsResponse implements Response {
     }
 
     /**
-     * Response of the create transaction request.
+     * Successfully created an offline transaction.
      */
     public Optional<CreateTransactionResponse> createTransactionResponse() {
         return Optional.ofNullable(this.createTransactionResponse);
@@ -112,7 +112,7 @@ public class PostTransactionsResponse implements Response {
     }
 
     /**
-     * Response of the create transaction request.
+     * Successfully created an offline transaction.
      */
     public PostTransactionsResponse withCreateTransactionResponse(
             @Nullable CreateTransactionResponse createTransactionResponse) {
@@ -194,7 +194,7 @@ public class PostTransactionsResponse implements Response {
         }
 
         /**
-         * Response of the create transaction request.
+         * Successfully created an offline transaction.
          */
         public Builder createTransactionResponse(@Nullable CreateTransactionResponse createTransactionResponse) {
             this.createTransactionResponse = createTransactionResponse;

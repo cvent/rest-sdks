@@ -89,7 +89,7 @@ namespace Cvent.SDK
         );
 
         /// <summary>
-        /// List Transaction Item<br/>
+        /// Get Transaction Item<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
@@ -687,7 +687,7 @@ namespace Cvent.SDK
         }
 
         /// <summary>
-        /// List Transaction Item<br/>
+        /// Get Transaction Item<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>

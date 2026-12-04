@@ -24,7 +24,7 @@ export class Webcasts extends ClientSDK {
    * Create Webcast
    *
    * @remarks
-   * Used to create a new webcast for a specific event.
+   * Create a webcast for a specific event using the details you provide in the request body.
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -104,7 +104,7 @@ export class Webcasts extends ClientSDK {
    * Get Webcast
    *
    * @remarks
-   * Retrieve a single webcast details by ID.
+   * Retrieves details for the webcast you specify by ID.
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -158,10 +158,10 @@ export class Webcasts extends ClientSDK {
   }
 
   /**
-   * Create Attendee Link
+   * Create Attendee Links
    *
    * @remarks
-   * Create attendee links in bulk for a given webcast.
+   * Create attendee links for the webcast you specify, using the details you provide in the request body.
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -177,7 +177,7 @@ export class Webcasts extends ClientSDK {
   }
 
   /**
-   * Update Attendee Link
+   * Update Attendee Links
    *
    * @remarks
    * Update data for existing attendee links in bulk for a given webcast.
@@ -225,7 +225,7 @@ export class Webcasts extends ClientSDK {
    * Delete Attendee Link
    *
    * @remarks
-   * Delete attendee links for webcast.
+   * Deletes the attendee link you specify for the webcast.
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */

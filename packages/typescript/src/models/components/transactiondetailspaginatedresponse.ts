@@ -13,7 +13,7 @@ import {
 } from "./transactiondetailresponse.js";
 
 /**
- * The response from a request to list of transactions. This includes the paging object as well.
+ * The response to a request to list transactions, including the paging object.
  */
 export type TransactionDetailsPaginatedResponse = {
   /**

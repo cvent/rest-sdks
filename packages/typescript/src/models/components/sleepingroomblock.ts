@@ -13,10 +13,10 @@ import {
   DateType1$outboundSchema,
 } from "./datetype1.js";
 import {
-  SleepingRoomType1,
-  SleepingRoomType1$inboundSchema,
-  SleepingRoomType1$outboundSchema,
-} from "./sleepingroomtype1.js";
+  SleepingRoomType,
+  SleepingRoomType$inboundSchema,
+  SleepingRoomType$outboundSchema,
+} from "./sleepingroomtype.js";
 
 /**
  * The sleeping room block.
@@ -29,7 +29,7 @@ export type SleepingRoomBlock = {
   /**
    * Sleeping room type
    */
-  sleepingRoomType?: SleepingRoomType1 | undefined;
+  sleepingRoomType?: SleepingRoomType | undefined;
   /**
    * Date the rooms in the room block are available.
    */
@@ -51,7 +51,7 @@ export const SleepingRoomBlock$inboundSchema: z.ZodType<
   unknown
 > = z.object({
   proposalDateType: DateType1$inboundSchema.default("PREFERRED"),
-  sleepingRoomType: SleepingRoomType1$inboundSchema.optional(),
+  sleepingRoomType: SleepingRoomType$inboundSchema.optional(),
   date: z.string().transform(v => new RFCDate(v)).optional(),
   quantity: z.number().int().optional(),
   rate: z.number().optional(),
@@ -72,7 +72,7 @@ export const SleepingRoomBlock$outboundSchema: z.ZodType<
   SleepingRoomBlock
 > = z.object({
   proposalDateType: DateType1$outboundSchema.default("PREFERRED"),
-  sleepingRoomType: SleepingRoomType1$outboundSchema.optional(),
+  sleepingRoomType: SleepingRoomType$outboundSchema.optional(),
   date: z.instanceof(RFCDate).transform(v => v.toString()).optional(),
   quantity: z.number().int().optional(),
   rate: z.number().optional(),

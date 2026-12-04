@@ -14,7 +14,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// A webcast.
+    /// Webcast details for an event, including the provider, status, and player type.
     /// </summary>
     public class Webcast
     {
@@ -97,7 +97,7 @@ namespace Cvent.SDK.Models.Components
         public bool? OnDemandVideo { get; set; }
 
         /// <summary>
-        /// Source Id of the webcast provider.
+        /// Source ID of the webcast provider.
         /// </summary>
         [JsonProperty("sourceId")]
         public string? SourceId { get; set; }
@@ -109,13 +109,13 @@ namespace Cvent.SDK.Models.Components
         public string? Title { get; set; }
 
         /// <summary>
-        /// Id of meeting within a webcast.
+        /// ID of the meeting within a webcast.
         /// </summary>
         [JsonProperty("meetingId")]
         public string? MeetingId { get; set; }
 
         /// <summary>
-        /// webcast link references.
+        /// The join, speaker, host, and recording links associated with a webcast.
         /// </summary>
         [JsonProperty("_links")]
         public WebcastLinks? Links { get; set; }

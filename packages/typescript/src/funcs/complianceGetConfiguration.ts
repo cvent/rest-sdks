@@ -27,7 +27,7 @@ import { Result } from "../types/fp.js";
  * Get Communication Config
  *
  * @remarks
- * Gets communication compliance configuration for an account. For example, gets the communication types enabled for an account.
+ * Gets the communication compliance configuration of your account, such as the communication types that the communication log records.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

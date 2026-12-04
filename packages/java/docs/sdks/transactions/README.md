@@ -9,7 +9,7 @@ Transactions represent the financial exchanges that occur within your account. U
 * [getAccountTransactions](#getaccounttransactions) - List Account Transactions
 * [getTransaction](#gettransaction) - Get Transaction
 * [getAccountTransactionItems](#getaccounttransactionitems) - List Account Transaction Items
-* [getAccountTransactionItem](#getaccounttransactionitem) - List Transaction Item
+* [getAccountTransactionItem](#getaccounttransactionitem) - Get Transaction Item
 
 ## getAccountTransactions
 

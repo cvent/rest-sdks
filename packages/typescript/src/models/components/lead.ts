@@ -9,10 +9,10 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { Address11, Address11$inboundSchema } from "./address11.js";
 import { Appointment1, Appointment1$inboundSchema } from "./appointment1.js";
-import { Attendee13, Attendee13$inboundSchema } from "./attendee13.js";
+import { Attendee12, Attendee12$inboundSchema } from "./attendee12.js";
 import { BoothStaff, BoothStaff$inboundSchema } from "./boothstaff.js";
 import { Device, Device$inboundSchema } from "./device.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import { Exhibitor, Exhibitor$inboundSchema } from "./exhibitor.js";
 
 /**
@@ -100,7 +100,7 @@ export type Lead = {
   /**
    * Associated event.
    */
-  event?: Event4 | undefined;
+  event?: Event5 | undefined;
   /**
    * Associated exhibitor.
    */
@@ -108,7 +108,7 @@ export type Lead = {
   /**
    * Attendee of the lead.
    */
-  attendee?: Attendee13 | undefined;
+  attendee?: Attendee12 | undefined;
   /**
    * Booth staff member of the lead.
    */
@@ -251,9 +251,9 @@ export const Lead$inboundSchema: z.ZodType<Lead, z.ZodTypeDef, unknown> = z
       new Date(v)
     ).optional(),
     lastModifiedBy: z.string().optional(),
-    event: Event4$inboundSchema.optional(),
+    event: Event5$inboundSchema.optional(),
     exhibitor: Exhibitor$inboundSchema.optional(),
-    attendee: Attendee13$inboundSchema.optional(),
+    attendee: Attendee12$inboundSchema.optional(),
     boothStaff: BoothStaff$inboundSchema.optional(),
     device: Device$inboundSchema.optional(),
     appointment: Appointment1$inboundSchema.optional(),

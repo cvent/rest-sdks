@@ -28,7 +28,7 @@ public class ExistingExhibitorAnswerInput {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -45,7 +45,7 @@ public class ExistingExhibitorAnswerInput {
     @JsonCreator
     public ExistingExhibitorAnswerInput(
             @JsonProperty("question") @Nonnull Uuid question,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("answers") @Nonnull List<Answer2> answers) {
         this.question = Optional.ofNullable(question)
@@ -67,7 +67,7 @@ public class ExistingExhibitorAnswerInput {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -100,7 +100,7 @@ public class ExistingExhibitorAnswerInput {
     /**
      * Associated event.
      */
-    public ExistingExhibitorAnswerInput withEvent(@Nonnull Event4 event) {
+    public ExistingExhibitorAnswerInput withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -160,7 +160,7 @@ public class ExistingExhibitorAnswerInput {
 
         private Uuid question;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -181,7 +181,7 @@ public class ExistingExhibitorAnswerInput {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

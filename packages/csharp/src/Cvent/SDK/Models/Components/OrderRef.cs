@@ -19,7 +19,7 @@ namespace Cvent.SDK.Models.Components
     public class OrderRef
     {
         /// <summary>
-        /// The unique identifier of the order.
+        /// The unique ID of the order.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }

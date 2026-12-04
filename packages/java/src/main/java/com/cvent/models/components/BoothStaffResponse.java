@@ -53,13 +53,13 @@ public class BoothStaffResponse {
      * Associated attendee.
      */
     @JsonProperty("attendee")
-    private Attendee12 attendee;
+    private Attendee2 attendee;
 
     /**
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -80,8 +80,8 @@ public class BoothStaffResponse {
             @JsonProperty("createdBy") @Nullable String createdBy,
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
-            @JsonProperty("attendee") @Nonnull Attendee12 attendee,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("attendee") @Nonnull Attendee2 attendee,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("id") @Nullable String id) {
         this.created = created;
@@ -96,7 +96,7 @@ public class BoothStaffResponse {
         this.id = id;
     }
 
-    public BoothStaffResponse(@Nonnull Attendee12 attendee, @Nonnull Event4 event, @Nonnull Exhibitor exhibitor) {
+    public BoothStaffResponse(@Nonnull Attendee2 attendee, @Nonnull Event5 event, @Nonnull Exhibitor exhibitor) {
         this(null, null, null, null, attendee, event, exhibitor, null);
     }
 
@@ -131,14 +131,14 @@ public class BoothStaffResponse {
     /**
      * Associated attendee.
      */
-    public Attendee12 attendee() {
+    public Attendee2 attendee() {
         return this.attendee;
     }
 
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -195,7 +195,7 @@ public class BoothStaffResponse {
     /**
      * Associated attendee.
      */
-    public BoothStaffResponse withAttendee(@Nonnull Attendee12 attendee) {
+    public BoothStaffResponse withAttendee(@Nonnull Attendee2 attendee) {
         this.attendee = Utils.checkNotNull(attendee, "attendee");
         return this;
     }
@@ -203,7 +203,7 @@ public class BoothStaffResponse {
     /**
      * Associated event.
      */
-    public BoothStaffResponse withEvent(@Nonnull Event4 event) {
+    public BoothStaffResponse withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -281,9 +281,9 @@ public class BoothStaffResponse {
 
         private String lastModifiedBy;
 
-        private Attendee12 attendee;
+        private Attendee2 attendee;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -328,7 +328,7 @@ public class BoothStaffResponse {
         /**
          * Associated attendee.
          */
-        public Builder attendee(@Nonnull Attendee12 attendee) {
+        public Builder attendee(@Nonnull Attendee2 attendee) {
             this.attendee = Utils.checkNotNull(attendee, "attendee");
             return this;
         }
@@ -336,7 +336,7 @@ public class BoothStaffResponse {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

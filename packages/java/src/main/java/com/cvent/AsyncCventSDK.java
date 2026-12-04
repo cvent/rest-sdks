@@ -367,14 +367,14 @@ public class AsyncCventSDK {
      */
     private final AsyncEventsPlusHub eventsPlusHub;
     /**
-     * These API's provide compliance support for regulated industries.
-     *
-     * <p>**Communication Compliance** lets you view communication activities across your account for archival
-     * or analysis.
-     *
-     * <p>Various written forms of communication are captured. This includes: emails, SMS, session chats,
-     * exhibitor chats,
-     * text discussions, 1:1 attendee messaging, group messaging, or push notifications.
+     * Compliance features support regulated industries. Communication compliance records the written
+     * communication
+     * across your account in the communication log for archival or analysis. The communication log holds
+     * emails, SMS messages,
+     * session chats, exhibitor chats, text discussions, 1:1 attendee messages, group messages, and push
+     * notifications.
+     * Use these APIs to list the communication log messages and to manage the communication compliance
+     * configuration.
      */
     private final AsyncCompliance compliance;
     /**
@@ -925,14 +925,14 @@ public class AsyncCventSDK {
         return eventsPlusHub;
     }
     /**
-     * These API's provide compliance support for regulated industries.
-     *
-     * <p>**Communication Compliance** lets you view communication activities across your account for archival
-     * or analysis.
-     *
-     * <p>Various written forms of communication are captured. This includes: emails, SMS, session chats,
-     * exhibitor chats,
-     * text discussions, 1:1 attendee messaging, group messaging, or push notifications.
+     * Compliance features support regulated industries. Communication compliance records the written
+     * communication
+     * across your account in the communication log for archival or analysis. The communication log holds
+     * emails, SMS messages,
+     * session chats, exhibitor chats, text discussions, 1:1 attendee messages, group messages, and push
+     * notifications.
+     * Use these APIs to list the communication log messages and to manage the communication compliance
+     * configuration.
      */
     public AsyncCompliance compliance() {
         return compliance;

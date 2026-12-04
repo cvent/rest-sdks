@@ -42,11 +42,9 @@ public class AsyncAttendeeMessages {
     /**
      * Get Messaging Members
      *
-     * <p>When attendee initiates a chat with other attendee(s), a channel is created for attendees to
-     * communicate over.
-     * This endpoint is used to retrieve the members of these channels using channel ids to filter the
-     * results.
-     * The results will include all the channel members; even the ones that left the channel at some point.
+     * <p>When an attendee initiates a chat with other attendees, a channel is created for them to communicate
+     * over. This endpoint retrieves the members of these channels, using channel IDs to filter the
+     * results. The results include all channel members, even those who left the channel at some point.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -59,11 +57,9 @@ public class AsyncAttendeeMessages {
     /**
      * Get Messaging Members
      *
-     * <p>When attendee initiates a chat with other attendee(s), a channel is created for attendees to
-     * communicate over.
-     * This endpoint is used to retrieve the members of these channels using channel ids to filter the
-     * results.
-     * The results will include all the channel members; even the ones that left the channel at some point.
+     * <p>When an attendee initiates a chat with other attendees, a channel is created for them to communicate
+     * over. This endpoint retrieves the members of these channels, using channel IDs to filter the
+     * results. The results include all channel members, even those who left the channel at some point.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -78,11 +74,9 @@ public class AsyncAttendeeMessages {
     /**
      * Get Messaging Members
      *
-     * <p>When attendee initiates a chat with other attendee(s), a channel is created for attendees to
-     * communicate over.
-     * This endpoint is used to retrieve the members of these channels using channel ids to filter the
-     * results.
-     * The results will include all the channel members; even the ones that left the channel at some point.
+     * <p>When an attendee initiates a chat with other attendees, a channel is created for them to communicate
+     * over. This endpoint retrieves the members of these channels, using channel IDs to filter the
+     * results. The results include all channel members, even those who left the channel at some point.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *

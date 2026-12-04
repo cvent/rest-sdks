@@ -14,7 +14,7 @@ import java.util.Optional;
 /**
  * Attendee2
  *
- * <p>The reference to the attendee. Contains only the ID of the attendee.
+ * <p>Associated attendee.
  */
 public class Attendee2 {
     /**

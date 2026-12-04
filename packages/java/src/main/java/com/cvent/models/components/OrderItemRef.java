@@ -18,7 +18,7 @@ import java.util.Optional;
  */
 public class OrderItemRef {
     /**
-     * A unique identifier for the order item.
+     * A unique ID for the order item.
      */
     @JsonProperty("id")
     private String id;
@@ -29,7 +29,7 @@ public class OrderItemRef {
     }
 
     /**
-     * A unique identifier for the order item.
+     * A unique ID for the order item.
      */
     public String id() {
         return this.id;
@@ -40,7 +40,7 @@ public class OrderItemRef {
     }
 
     /**
-     * A unique identifier for the order item.
+     * A unique ID for the order item.
      */
     public OrderItemRef withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -79,7 +79,7 @@ public class OrderItemRef {
         }
 
         /**
-         * A unique identifier for the order item.
+         * A unique ID for the order item.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

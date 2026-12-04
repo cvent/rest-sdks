@@ -15,7 +15,7 @@ import java.util.Optional;
 /**
  * TransactionItemsPaginatedResponse
  *
- * <p>The response from a request to list of transactions. This includes the paging object as well.
+ * <p>The response to a request to list transaction items, including the paging object.
  */
 public class TransactionItemsPaginatedResponse {
     /**
@@ -25,7 +25,7 @@ public class TransactionItemsPaginatedResponse {
     private Paging paging;
 
     /**
-     * Collection of transaction details.
+     * Collection of transaction items.
      */
     @JsonProperty("data")
     private List<TransactionItemResponse> data;
@@ -47,7 +47,7 @@ public class TransactionItemsPaginatedResponse {
     }
 
     /**
-     * Collection of transaction details.
+     * Collection of transaction items.
      */
     public List<TransactionItemResponse> data() {
         return this.data;
@@ -66,7 +66,7 @@ public class TransactionItemsPaginatedResponse {
     }
 
     /**
-     * Collection of transaction details.
+     * Collection of transaction items.
      */
     public TransactionItemsPaginatedResponse withData(@Nonnull List<TransactionItemResponse> data) {
         this.data = Utils.checkNotNull(data, "data");
@@ -115,7 +115,7 @@ public class TransactionItemsPaginatedResponse {
         }
 
         /**
-         * Collection of transaction details.
+         * Collection of transaction items.
          */
         public Builder data(@Nonnull List<TransactionItemResponse> data) {
             this.data = Utils.checkNotNull(data, "data");

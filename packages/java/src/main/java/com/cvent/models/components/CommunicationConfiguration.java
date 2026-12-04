@@ -15,27 +15,27 @@ import java.util.Optional;
 /**
  * CommunicationConfiguration
  *
- * <p>Communication compliance settings e.g. Configure which communication types will be tracked and
- * logged for this account.
+ * <p>The communication compliance configuration of an account. It sets the communication types that the
+ * communication log records.
  */
 public class CommunicationConfiguration {
     /**
-     * The list of message types that communication compliance is enabled for.
+     * The message types that the communication log records.
      */
     @JsonProperty("enabledMessageTypes")
-    private List<CommunicationLogMessageTypeJson> enabledMessageTypes;
+    private List<CommunicationLogMessageType> enabledMessageTypes;
 
     @JsonCreator
     public CommunicationConfiguration(
-            @JsonProperty("enabledMessageTypes") @Nonnull List<CommunicationLogMessageTypeJson> enabledMessageTypes) {
+            @JsonProperty("enabledMessageTypes") @Nonnull List<CommunicationLogMessageType> enabledMessageTypes) {
         this.enabledMessageTypes = Optional.ofNullable(enabledMessageTypes)
                 .orElseThrow(() -> new IllegalArgumentException("enabledMessageTypes cannot be null"));
     }
 
     /**
-     * The list of message types that communication compliance is enabled for.
+     * The message types that the communication log records.
      */
-    public List<CommunicationLogMessageTypeJson> enabledMessageTypes() {
+    public List<CommunicationLogMessageType> enabledMessageTypes() {
         return this.enabledMessageTypes;
     }
 
@@ -44,10 +44,10 @@ public class CommunicationConfiguration {
     }
 
     /**
-     * The list of message types that communication compliance is enabled for.
+     * The message types that the communication log records.
      */
     public CommunicationConfiguration withEnabledMessageTypes(
-            @Nonnull List<CommunicationLogMessageTypeJson> enabledMessageTypes) {
+            @Nonnull List<CommunicationLogMessageType> enabledMessageTypes) {
         this.enabledMessageTypes = Utils.checkNotNull(enabledMessageTypes, "enabledMessageTypes");
         return this;
     }
@@ -77,16 +77,16 @@ public class CommunicationConfiguration {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private List<CommunicationLogMessageTypeJson> enabledMessageTypes;
+        private List<CommunicationLogMessageType> enabledMessageTypes;
 
         private Builder() {
             // force use of static builder() method
         }
 
         /**
-         * The list of message types that communication compliance is enabled for.
+         * The message types that the communication log records.
          */
-        public Builder enabledMessageTypes(@Nonnull List<CommunicationLogMessageTypeJson> enabledMessageTypes) {
+        public Builder enabledMessageTypes(@Nonnull List<CommunicationLogMessageType> enabledMessageTypes) {
             this.enabledMessageTypes = Utils.checkNotNull(enabledMessageTypes, "enabledMessageTypes");
             return this;
         }

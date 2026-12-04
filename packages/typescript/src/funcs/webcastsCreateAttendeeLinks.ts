@@ -28,10 +28,10 @@ import { APICall, APIPromise } from "../types/async.js";
 import { Result } from "../types/fp.js";
 
 /**
- * Create Attendee Link
+ * Create Attendee Links
  *
  * @remarks
- * Create attendee links in bulk for a given webcast.
+ * Create attendee links for the webcast you specify, using the details you provide in the request body.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

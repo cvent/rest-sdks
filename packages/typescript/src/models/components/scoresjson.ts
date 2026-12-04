@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { EventJson1, EventJson1$inboundSchema } from "./eventjson1.js";
+import { EventJson, EventJson$inboundSchema } from "./eventjson.js";
 
 /**
  * The attendee with points in this engagement score.
@@ -45,7 +45,7 @@ export type ScoresJson = {
   /**
    * An event reference used in attendee insights to identify the event context for engagement data
    */
-  event: EventJson1;
+  event: EventJson;
   /**
    * The number of points earned by an attendee in this engagement score.
    */
@@ -89,7 +89,7 @@ export const ScoresJson$inboundSchema: z.ZodType<
   ).optional(),
   lastModifiedBy: z.string().optional(),
   attendee: z.lazy(() => ScoresJsonAttendee$inboundSchema),
-  event: EventJson1$inboundSchema,
+  event: EventJson$inboundSchema,
   points: z.number().int().default(0),
   rank: z.number().int().default(0),
 });
