@@ -36,7 +36,7 @@ import {
  * List Order Items
  *
  * @remarks
- * Gets a paginated list of Order items in event
+ * Gets a paginated list of Order items in the event
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

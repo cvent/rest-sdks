@@ -235,7 +235,8 @@ namespace Cvent.SDK
         /// </summary>
         /// <remarks>
         /// Updates a list of contacts based on the values provided in the request body. If you're changing  <a href="https://support.cvent.com/s/communityarticle/Allowing-Multiple-People-to-Use-the-Same-Email-Address">de-duplication fields</a>,  the new values must be unique in your account.<br/>
-        /// For information on updating secure contact fields, see the description of <a href="#operation/updateContactById">PUT Contact</a>.
+        /// For information on updating secure contact fields, see the description of <a href="#operation/updateContactById">PUT Contact</a>.<br/>
+        /// A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
         /// </remarks>
         /// <param name="request">List of contacts to be updated. Up to **10 contacts** can be updated per call.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -261,7 +262,9 @@ namespace Cvent.SDK
         /// <a href="#operation/patchContactById">PATCH Contact</a>.<br/>
         /// <br/>
         /// For information on updating secure contact fields, see the description of<br/>
-        /// <a href="#operation/updateContactById">PUT Contact</a>.
+        /// <a href="#operation/updateContactById">PUT Contact</a>.<br/>
+        /// <br/>
+        /// A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
         /// </remarks>
         /// <param name="request">List of contacts to be updated. Up to **10 contacts** can be updated per call.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -394,7 +397,9 @@ namespace Cvent.SDK
         ///   * socialSecurityNumber<br/>
         ///   * passportNumber<br/>
         ///   * nationalIdentificationNumber<br/>
-        ///   * dateOfBirth.
+        ///   * dateOfBirth<br/>
+        /// <br/>
+        /// A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
         /// </remarks>
         /// <param name="request">A <see cref="UpdateContactByIdRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -402,7 +407,7 @@ namespace Cvent.SDK
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="request"/> is null.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404 or 429 response.</exception>
+        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404, 409 or 429 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public Task<UpdateContactByIdResponse> UpdateContactByIdAsync(
             UpdateContactByIdRequest request,
@@ -419,7 +424,9 @@ namespace Cvent.SDK
         /// To update a field, pass the value to be updated. To delete a field, set the field to null. Fields not passed in the request body will remain unchanged.<br/>
         /// <br/>
         /// For information on updating secure contact fields, see the description of<br/>
-        /// <a href="#operation/updateContactById">PUT Contact</a>.
+        /// <a href="#operation/updateContactById">PUT Contact</a>.<br/>
+        /// <br/>
+        /// A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
         /// </remarks>
         /// <param name="request">A <see cref="PatchContactByIdRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -427,7 +434,7 @@ namespace Cvent.SDK
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="request"/> is null.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404 or 429 response.</exception>
+        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404, 409 or 429 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public Task<PatchContactByIdResponse> PatchContactByIdAsync(
             PatchContactByIdRequest request,
@@ -2383,7 +2390,8 @@ namespace Cvent.SDK
         /// </summary>
         /// <remarks>
         /// Updates a list of contacts based on the values provided in the request body. If you're changing  <a href="https://support.cvent.com/s/communityarticle/Allowing-Multiple-People-to-Use-the-Same-Email-Address">de-duplication fields</a>,  the new values must be unique in your account.<br/>
-        /// For information on updating secure contact fields, see the description of <a href="#operation/updateContactById">PUT Contact</a>.
+        /// For information on updating secure contact fields, see the description of <a href="#operation/updateContactById">PUT Contact</a>.<br/>
+        /// A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
         /// </remarks>
         /// <param name="request">List of contacts to be updated. Up to **10 contacts** can be updated per call.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -2562,7 +2570,9 @@ namespace Cvent.SDK
         /// <a href="#operation/patchContactById">PATCH Contact</a>.<br/>
         /// <br/>
         /// For information on updating secure contact fields, see the description of<br/>
-        /// <a href="#operation/updateContactById">PUT Contact</a>.
+        /// <a href="#operation/updateContactById">PUT Contact</a>.<br/>
+        /// <br/>
+        /// A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
         /// </remarks>
         /// <param name="request">List of contacts to be updated. Up to **10 contacts** can be updated per call.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -3657,7 +3667,9 @@ namespace Cvent.SDK
         ///   * socialSecurityNumber<br/>
         ///   * passportNumber<br/>
         ///   * nationalIdentificationNumber<br/>
-        ///   * dateOfBirth.
+        ///   * dateOfBirth<br/>
+        /// <br/>
+        /// A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
         /// </remarks>
         /// <param name="request">A <see cref="UpdateContactByIdRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -3665,7 +3677,7 @@ namespace Cvent.SDK
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="request"/> is null.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404 or 429 response.</exception>
+        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404, 409 or 429 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public async Task<UpdateContactByIdResponse> UpdateContactByIdAsync(
             UpdateContactByIdRequest request,
@@ -3793,7 +3805,7 @@ namespace Cvent.SDK
 
                 throw new Models.Errors.APIException("Unknown content type received", httpRequest, httpResponse, await httpResponse.Content.ReadAsStringAsync());
             }
-            else if (new List<int> { 400, 401, 403, 404, 429 }.Contains(responseStatusCode))
+            else if (new List<int> { 400, 401, 403, 404, 409, 429 }.Contains(responseStatusCode))
             {
                 if (Utilities.IsContentTypeMatch("application/json", contentType))
                 {
@@ -3835,7 +3847,9 @@ namespace Cvent.SDK
         /// To update a field, pass the value to be updated. To delete a field, set the field to null. Fields not passed in the request body will remain unchanged.<br/>
         /// <br/>
         /// For information on updating secure contact fields, see the description of<br/>
-        /// <a href="#operation/updateContactById">PUT Contact</a>.
+        /// <a href="#operation/updateContactById">PUT Contact</a>.<br/>
+        /// <br/>
+        /// A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
         /// </remarks>
         /// <param name="request">A <see cref="PatchContactByIdRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -3843,7 +3857,7 @@ namespace Cvent.SDK
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="request"/> is null.</exception>
         /// <exception cref="HttpRequestException">The HTTP request failed due to network issues.</exception>
         /// <exception cref="ResponseValidationException">The response body could not be deserialized.</exception>
-        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404 or 429 response.</exception>
+        /// <exception cref="Models.Errors.ErrorResponse12">Bad request. Thrown when the API returns a 400, 401, 403, 404, 409 or 429 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public async Task<PatchContactByIdResponse> PatchContactByIdAsync(
             PatchContactByIdRequest request,
@@ -3971,7 +3985,7 @@ namespace Cvent.SDK
 
                 throw new Models.Errors.APIException("Unknown content type received", httpRequest, httpResponse, await httpResponse.Content.ReadAsStringAsync());
             }
-            else if (new List<int> { 400, 401, 403, 404, 429 }.Contains(responseStatusCode))
+            else if (new List<int> { 400, 401, 403, 404, 409, 429 }.Contains(responseStatusCode))
             {
                 if (Utilities.IsContentTypeMatch("application/json", contentType))
                 {

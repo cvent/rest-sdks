@@ -23,7 +23,7 @@ import org.openapitools.jackson.nullable.JsonNullable;
  */
 public class MessageRecipientResponseAttendee {
     /**
-     * Unique identifier for the attendee.
+     * Attendee ID.
      */
     @JsonProperty("id")
     private String id;
@@ -56,7 +56,7 @@ public class MessageRecipientResponseAttendee {
     }
 
     /**
-     * Unique identifier for the attendee.
+     * Attendee ID.
      */
     public String id() {
         return this.id;
@@ -81,7 +81,7 @@ public class MessageRecipientResponseAttendee {
     }
 
     /**
-     * Unique identifier for the attendee.
+     * Attendee ID.
      */
     public MessageRecipientResponseAttendee withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -143,7 +143,7 @@ public class MessageRecipientResponseAttendee {
         }
 
         /**
-         * Unique identifier for the attendee.
+         * Attendee ID.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

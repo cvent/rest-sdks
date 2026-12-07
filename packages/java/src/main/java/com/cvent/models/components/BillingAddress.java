@@ -16,7 +16,7 @@ import java.util.Optional;
 /**
  * BillingAddress
  *
- * <p>Billing Address Details
+ * <p>The billing address associated with a transaction.
  */
 public class BillingAddress {
     /**

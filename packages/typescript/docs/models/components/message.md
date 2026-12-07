@@ -1,6 +1,6 @@
 # Message
 
-An object that contains the message itself or a link to the message allowing it to be downloaded
+The message content or a link to download the message. The structure depends on the message type.
 
 
 ## Supported Types
@@ -9,7 +9,7 @@ An object that contains the message itself or a link to the message allowing it 
 
 ```typescript
 const value: components.EmailMessage = {
-  link: "https://compliance.cvent.com/link/to/an/email",
+  link: "https://example.com/emails/welcome-email.eml",
 };
 ```
 
@@ -20,14 +20,14 @@ const value: components.ChatMessage = {
   actionType: "message.created",
   chatType: "session",
   attendee: {
-    id: "6dc0fe3d-4d1c-4bc6-af22-7d9126388388",
+    id: "d19fc2b6-caa9-447b-92d9-153dd5e95c03",
   },
   message: {
-    id: "6dc0fe3d-4d1c-4bc6-af22-7d9126388388",
+    id: "5aa3b5fe-08da-4847-bf9f-bf593daff08b",
     textHtml: "Great presentation today!",
   },
   parentMessage: {
-    id: "6dc0fe3d-4d1c-4bc6-af22-7d9126388388",
+    id: "5aa3b5fe-08da-4847-bf9f-bf593daff08b",
     textHtml: "Great presentation today!",
   },
   reaction: {
@@ -45,14 +45,14 @@ const value: components.ChatMessage = {
 const value: components.SessionQaMessage = {
   actionType: "question.asked",
   attendee: {
-    id: "6dc0fe3d-4d1c-4bc6-af22-7d9126388388",
+    id: "d19fc2b6-caa9-447b-92d9-153dd5e95c03",
   },
   question: {
     id: "2385098a-ab4e-4e06-b3b7-487cad288587",
-    text: "Sample question?",
+    text: "Will the slides be available after the session?",
     status: "approved",
     anonymous: true,
-    answer: "Sample answer.",
+    answer: "Yes. We will email the slides to all attendees.",
   },
 };
 ```

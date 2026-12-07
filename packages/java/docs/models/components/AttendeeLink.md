@@ -1,6 +1,6 @@
 # AttendeeLink
 
-An attendee link.
+A link that associates an attendee with a webcast.
 
 
 ## Fields
@@ -11,5 +11,5 @@ An attendee link.
 | `event`                                                                          | [Optional\<Uuid>](../../models/components/Uuid.md)                               | :heavy_minus_sign:                                                               | The reference to the related entity. Contains only the ID of the related entity. |                                                                                  |
 | `session`                                                                        | [Optional\<Uuid>](../../models/components/Uuid.md)                               | :heavy_minus_sign:                                                               | The reference to the related entity. Contains only the ID of the related entity. |                                                                                  |
 | `attendee`                                                                       | [Uuid](../../models/components/Uuid.md)                                          | :heavy_check_mark:                                                               | The reference to the related entity. Contains only the ID of the related entity. |                                                                                  |
-| `sourceId`                                                                       | *Optional\<String>*                                                              | :heavy_minus_sign:                                                               | Source Id of the webcast provider                                                | kBBBAAcccdddd8U==                                                                |
+| `sourceId`                                                                       | *Optional\<String>*                                                              | :heavy_minus_sign:                                                               | Source ID of the webcast provider.                                               | kBBBAAcccdddd8U==                                                                |
 | `join`                                                                           | [Optional\<WebcastLink>](../../models/components/WebcastLink.md)                 | :heavy_minus_sign:                                                               | Link details for a webcast.                                                      |                                                                                  |

@@ -54,7 +54,7 @@ public class ExistingSponsorshipLevel {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Name of the sponsorship level.
@@ -82,7 +82,7 @@ public class ExistingSponsorshipLevel {
             @JsonProperty("createdBy") @Nullable String createdBy,
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("id") @Nullable String id,
             @JsonProperty("rank") @Nullable Long rank) {
@@ -96,7 +96,7 @@ public class ExistingSponsorshipLevel {
         this.rank = rank;
     }
 
-    public ExistingSponsorshipLevel(@Nonnull Event4 event, @Nonnull String name) {
+    public ExistingSponsorshipLevel(@Nonnull Event5 event, @Nonnull String name) {
         this(null, null, null, null, event, name, null, null);
     }
 
@@ -131,7 +131,7 @@ public class ExistingSponsorshipLevel {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -195,7 +195,7 @@ public class ExistingSponsorshipLevel {
     /**
      * Associated event.
      */
-    public ExistingSponsorshipLevel withEvent(@Nonnull Event4 event) {
+    public ExistingSponsorshipLevel withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -281,7 +281,7 @@ public class ExistingSponsorshipLevel {
 
         private String lastModifiedBy;
 
-        private Event4 event;
+        private Event5 event;
 
         private String name;
 
@@ -328,7 +328,7 @@ public class ExistingSponsorshipLevel {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

@@ -15,7 +15,7 @@ namespace Cvent.SDK.Models.Components
     using System.Collections.Generic;
 
     /// <summary>
-    /// This entity is used to represent a single item that is returned as part of a bulk request call.
+    /// A response item for one attendee link in a bulk request.
     /// </summary>
     public class AttendeeLinkBulkResponseItem
     {

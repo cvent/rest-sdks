@@ -1,10 +1,10 @@
 # CommunicationConfiguration
 
-Communication compliance settings e.g. Configure which communication types will be tracked and logged for this account.
+The communication compliance configuration of an account. It sets the communication types that the communication log records.
 
 
 ## Fields
 
-| Field                                                                                                | Type                                                                                                 | Required                                                                                             | Description                                                                                          |
-| ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| `enabledMessageTypes`                                                                                | List\<[CommunicationLogMessageTypeJson](../../models/components/CommunicationLogMessageTypeJson.md)> | :heavy_check_mark:                                                                                   | The list of message types that communication compliance is enabled for.                              |
+| Field                                                                                        | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `enabledMessageTypes`                                                                        | List\<[CommunicationLogMessageType](../../models/components/CommunicationLogMessageType.md)> | :heavy_check_mark:                                                                           | The message types that the communication log records.                                        |

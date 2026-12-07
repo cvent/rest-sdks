@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Attendee3, Attendee3$inboundSchema } from "./attendee3.js";
+import { Attendee4, Attendee4$inboundSchema } from "./attendee4.js";
 import { HotelRequest, HotelRequest$inboundSchema } from "./hotelrequest.js";
 
 /**
@@ -16,7 +16,7 @@ export type HotelReservationDetail1 = {
   /**
    * An attendee identified by an ID.
    */
-  attendee?: Attendee3 | undefined;
+  attendee?: Attendee4 | undefined;
   /**
    * List of all the hotel requests by attendee and its guest.
    */
@@ -29,7 +29,7 @@ export const HotelReservationDetail1$inboundSchema: z.ZodType<
   z.ZodTypeDef,
   unknown
 > = z.object({
-  attendee: Attendee3$inboundSchema.optional(),
+  attendee: Attendee4$inboundSchema.optional(),
   hotelRequestDetails: z.array(HotelRequest$inboundSchema).optional(),
 });
 

@@ -16,7 +16,7 @@ import java.util.Optional;
 /**
  * LiveStream
  *
- * <p>A webcast Live Stream.
+ * <p>Live stream details, including its status, session, and recording.
  */
 public class LiveStream {
     /**

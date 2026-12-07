@@ -25,22 +25,19 @@ namespace Cvent.SDK
     using System.Threading.Tasks;
 
     /// <summary>
-    /// These API's provide compliance support for regulated industries.<br/>
-    /// <br/>
-    /// **Communication Compliance** lets you view communication activities across your account for archival or analysis.<br/>
-    /// <br/>
-    /// Various written forms of communication are captured. This includes: emails, SMS, session chats, exhibitor chats,<br/>
-    /// text discussions, 1:1 attendee messaging, group messaging, or push notifications.
+    /// Compliance features support regulated industries. Communication compliance records the written communication<br/>
+    /// across your account in the communication log for archival or analysis. The communication log holds emails, SMS messages,<br/>
+    /// session chats, exhibitor chats, text discussions, 1:1 attendee messages, group messages, and push notifications.<br/>
+    /// Use these APIs to list the communication log messages and to manage the communication compliance configuration.
     /// </summary>
     public interface ICompliance
     {
         /// <summary>
         /// Get Communication Config<br/>
-        /// <br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets communication compliance configuration for an account. For example, gets the communication types enabled for an account.
+        /// Gets the communication compliance configuration of your account, such as the communication types that the communication log records.
         /// </remarks>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
         /// <returns>An awaitable task that returns a <see cref="GetConfigurationResponse"/> response envelope when completed.</returns>
@@ -52,13 +49,14 @@ namespace Cvent.SDK
 
         /// <summary>
         /// Update Communication Config<br/>
-        /// <br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Update the communication compliance configuration for an account.  For example, configure which communication types will be recorded in the communication log.
+        /// Updates the communication compliance configuration of your account using the details provided in the body of the request.<br/>
+        /// The configuration sets the communication types that the communication log records. When your account has no configuration,<br/>
+        /// this operation creates the configuration.
         /// </remarks>
-        /// <param name="request">Communication compliance configuration.  For example, the list of communication types to be recorded in the communication log.</param>
+        /// <param name="request">The communication compliance configuration, such as the communication types that the communication log records.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
         /// <returns>An awaitable task that returns a <see cref="UpdateConfigurationResponse"/> response envelope when completed.</returns>
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="request"/> is null.</exception>
@@ -72,17 +70,16 @@ namespace Cvent.SDK
         );
 
         /// <summary>
-        /// List Communication<br/>
-        /// <br/>
+        /// List Communication Messages<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of communication log messages from your account. The filter is not required. If no filter<br/>
-        /// is provided then the API will return communication log messages of all types between the specified dates.<br/>
+        /// Lists the communication log messages in your account between the dates that you specify. The `filter` query<br/>
+        /// parameter is optional. Without a filter, the response includes the communication log messages of all types.<br/>
         /// <br/>
-        /// Supported types are:<br/>
+        /// The communication log holds these message types:<br/>
         ///   * `email`<br/>
-        ///   * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))<br/>
+        ///   * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages<br/>
         ///   * `session_qa`
         /// </remarks>
         /// <param name="request">A <see cref="GetCommunicationLogMessagesRequest"/> parameter.</param>
@@ -98,17 +95,16 @@ namespace Cvent.SDK
         );
 
         /// <summary>
-        /// List Communication<br/>
-        /// <br/>
+        /// List Communication Messages<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of communication log messages from your account. The filter in the request body is not required. If no filter<br/>
-        /// is provided then the API will return communication log messages of all types between the specified dates.<br/>
+        /// Lists the communication log messages in your account between the dates that you specify. The filter in the<br/>
+        /// body of the request is optional. Without a filter, the response includes the communication log messages of all types.<br/>
         /// <br/>
-        /// Supported types are:<br/>
+        /// The communication log holds these message types:<br/>
         ///   * `email`<br/>
-        ///   * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))<br/>
+        ///   * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages<br/>
         ///   * `session_qa`
         /// </remarks>
         /// <param name="request">A <see cref="FilterCommunicationLogMessagesRequest"/> parameter.</param>
@@ -125,12 +121,10 @@ namespace Cvent.SDK
     }
 
     /// <summary>
-    /// These API's provide compliance support for regulated industries.<br/>
-    /// <br/>
-    /// **Communication Compliance** lets you view communication activities across your account for archival or analysis.<br/>
-    /// <br/>
-    /// Various written forms of communication are captured. This includes: emails, SMS, session chats, exhibitor chats,<br/>
-    /// text discussions, 1:1 attendee messaging, group messaging, or push notifications.
+    /// Compliance features support regulated industries. Communication compliance records the written communication<br/>
+    /// across your account in the communication log for archival or analysis. The communication log holds emails, SMS messages,<br/>
+    /// session chats, exhibitor chats, text discussions, 1:1 attendee messages, group messages, and push notifications.<br/>
+    /// Use these APIs to list the communication log messages and to manage the communication compliance configuration.
     /// </summary>
     public class Compliance : ICompliance
     {
@@ -147,11 +141,10 @@ namespace Cvent.SDK
 
         /// <summary>
         /// Get Communication Config<br/>
-        /// <br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets communication compliance configuration for an account. For example, gets the communication types enabled for an account.
+        /// Gets the communication compliance configuration of your account, such as the communication types that the communication log records.
         /// </remarks>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
         /// <returns>An awaitable task that returns a <see cref="GetConfigurationResponse"/> response envelope when completed.</returns>
@@ -308,13 +301,14 @@ namespace Cvent.SDK
 
         /// <summary>
         /// Update Communication Config<br/>
-        /// <br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Update the communication compliance configuration for an account.  For example, configure which communication types will be recorded in the communication log.
+        /// Updates the communication compliance configuration of your account using the details provided in the body of the request.<br/>
+        /// The configuration sets the communication types that the communication log records. When your account has no configuration,<br/>
+        /// this operation creates the configuration.
         /// </remarks>
-        /// <param name="request">Communication compliance configuration.  For example, the list of communication types to be recorded in the communication log.</param>
+        /// <param name="request">The communication compliance configuration, such as the communication types that the communication log records.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
         /// <returns>An awaitable task that returns a <see cref="UpdateConfigurationResponse"/> response envelope when completed.</returns>
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="request"/> is null.</exception>
@@ -481,17 +475,16 @@ namespace Cvent.SDK
         }
 
         /// <summary>
-        /// List Communication<br/>
-        /// <br/>
+        /// List Communication Messages<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of communication log messages from your account. The filter is not required. If no filter<br/>
-        /// is provided then the API will return communication log messages of all types between the specified dates.<br/>
+        /// Lists the communication log messages in your account between the dates that you specify. The `filter` query<br/>
+        /// parameter is optional. Without a filter, the response includes the communication log messages of all types.<br/>
         /// <br/>
-        /// Supported types are:<br/>
+        /// The communication log holds these message types:<br/>
         ///   * `email`<br/>
-        ///   * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))<br/>
+        ///   * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages<br/>
         ///   * `session_qa`
         /// </remarks>
         /// <param name="request">A <see cref="GetCommunicationLogMessagesRequest"/> parameter.</param>
@@ -683,17 +676,16 @@ namespace Cvent.SDK
         }
 
         /// <summary>
-        /// List Communication<br/>
-        /// <br/>
+        /// List Communication Messages<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of communication log messages from your account. The filter in the request body is not required. If no filter<br/>
-        /// is provided then the API will return communication log messages of all types between the specified dates.<br/>
+        /// Lists the communication log messages in your account between the dates that you specify. The filter in the<br/>
+        /// body of the request is optional. Without a filter, the response includes the communication log messages of all types.<br/>
         /// <br/>
-        /// Supported types are:<br/>
+        /// The communication log holds these message types:<br/>
         ///   * `email`<br/>
-        ///   * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))<br/>
+        ///   * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages<br/>
         ///   * `session_qa`
         /// </remarks>
         /// <param name="request">A <see cref="FilterCommunicationLogMessagesRequest"/> parameter.</param>

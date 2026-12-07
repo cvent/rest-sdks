@@ -18,7 +18,7 @@ import java.util.Optional;
  */
 public class Attendee {
     /**
-     * Unique identifier of the primary invitee for the current attendee's registration.
+     * Unique ID of the primary invitee for the current attendee's registration.
      */
     @JsonProperty("id")
     private String id;
@@ -29,7 +29,7 @@ public class Attendee {
     }
 
     /**
-     * Unique identifier of the primary invitee for the current attendee's registration.
+     * Unique ID of the primary invitee for the current attendee's registration.
      */
     public String id() {
         return this.id;
@@ -40,7 +40,7 @@ public class Attendee {
     }
 
     /**
-     * Unique identifier of the primary invitee for the current attendee's registration.
+     * Unique ID of the primary invitee for the current attendee's registration.
      */
     public Attendee withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -79,7 +79,7 @@ public class Attendee {
         }
 
         /**
-         * Unique identifier of the primary invitee for the current attendee's registration.
+         * Unique ID of the primary invitee for the current attendee's registration.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

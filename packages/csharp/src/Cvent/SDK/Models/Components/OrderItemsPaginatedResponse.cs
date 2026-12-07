@@ -15,7 +15,7 @@ namespace Cvent.SDK.Models.Components
     using System.Collections.Generic;
 
     /// <summary>
-    /// The response from a request to list of order items. This includes the paging object as well.
+    /// The response to a request to list order items, including the paging object.
     /// </summary>
     public class OrderItemsPaginatedResponse
     {

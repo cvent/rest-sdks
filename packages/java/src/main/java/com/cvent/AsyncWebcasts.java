@@ -83,7 +83,7 @@ public class AsyncWebcasts {
     /**
      * Create Webcast
      *
-     * <p>Used to create a new webcast for a specific event.
+     * <p>Create a webcast for a specific event using the details you provide in the request body.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -96,7 +96,7 @@ public class AsyncWebcasts {
     /**
      * Create Webcast
      *
-     * <p>Used to create a new webcast for a specific event.
+     * <p>Create a webcast for a specific event using the details you provide in the request body.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -110,7 +110,7 @@ public class AsyncWebcasts {
     /**
      * Create Webcast
      *
-     * <p>Used to create a new webcast for a specific event.
+     * <p>Create a webcast for a specific event using the details you provide in the request body.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -262,7 +262,7 @@ public class AsyncWebcasts {
     /**
      * Get Webcast
      *
-     * <p>Retrieve a single webcast details by ID.
+     * <p>Retrieves details for the webcast you specify by ID.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -275,7 +275,7 @@ public class AsyncWebcasts {
     /**
      * Get Webcast
      *
-     * <p>Retrieve a single webcast details by ID.
+     * <p>Retrieves details for the webcast you specify by ID.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -289,7 +289,7 @@ public class AsyncWebcasts {
     /**
      * Get Webcast
      *
-     * <p>Retrieve a single webcast details by ID.
+     * <p>Retrieves details for the webcast you specify by ID.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -395,9 +395,10 @@ public class AsyncWebcasts {
     }
 
     /**
-     * Create Attendee Link
+     * Create Attendee Links
      *
-     * <p>Create attendee links in bulk for a given webcast.
+     * <p>Create attendee links for the webcast you specify, using the details you provide in the request
+     * body.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -408,9 +409,10 @@ public class AsyncWebcasts {
     }
 
     /**
-     * Create Attendee Link
+     * Create Attendee Links
      *
-     * <p>Create attendee links in bulk for a given webcast.
+     * <p>Create attendee links for the webcast you specify, using the details you provide in the request
+     * body.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -423,9 +425,10 @@ public class AsyncWebcasts {
     }
 
     /**
-     * Create Attendee Link
+     * Create Attendee Links
      *
-     * <p>Create attendee links in bulk for a given webcast.
+     * <p>Create attendee links for the webcast you specify, using the details you provide in the request
+     * body.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -441,7 +444,7 @@ public class AsyncWebcasts {
     }
 
     /**
-     * Update Attendee Link
+     * Update Attendee Links
      *
      * <p>Update data for existing attendee links in bulk for a given webcast.
      *
@@ -454,7 +457,7 @@ public class AsyncWebcasts {
     }
 
     /**
-     * Update Attendee Link
+     * Update Attendee Links
      *
      * <p>Update data for existing attendee links in bulk for a given webcast.
      *
@@ -469,7 +472,7 @@ public class AsyncWebcasts {
     }
 
     /**
-     * Update Attendee Link
+     * Update Attendee Links
      *
      * <p>Update data for existing attendee links in bulk for a given webcast.
      *
@@ -541,7 +544,7 @@ public class AsyncWebcasts {
     /**
      * Delete Attendee Link
      *
-     * <p>Delete attendee links for webcast.
+     * <p>Deletes the attendee link you specify for the webcast.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -554,7 +557,7 @@ public class AsyncWebcasts {
     /**
      * Delete Attendee Link
      *
-     * <p>Delete attendee links for webcast.
+     * <p>Deletes the attendee link you specify for the webcast.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -569,7 +572,7 @@ public class AsyncWebcasts {
     /**
      * Delete Attendee Link
      *
-     * <p>Delete attendee links for webcast.
+     * <p>Deletes the attendee link you specify for the webcast.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *

@@ -18,7 +18,7 @@ import java.util.Optional;
 /**
  * TransactionItemAccountResponse
  *
- * <p>This is used to denote an item in the transaction.
+ * <p>A transaction allocation for an order item, with its amount and currency.
  */
 public class TransactionItemAccountResponse {
     /**
@@ -50,15 +50,15 @@ public class TransactionItemAccountResponse {
     private String lastModifiedBy;
 
     /**
-     * A unique identifier for the transaction item. This is a composite ID made up of the transaction ID
-     * and the orderItem ID.
+     * A unique ID for the transaction item. This is a composite ID made up of the transaction ID and the
+     * order item ID.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
     /**
-     * This is used to denote the id and merchant/processor transaction id for transaction items.
+     * The transaction ID and processor transaction ID associated with a transaction item.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("transaction")
@@ -176,15 +176,15 @@ public class TransactionItemAccountResponse {
     }
 
     /**
-     * A unique identifier for the transaction item. This is a composite ID made up of the transaction ID
-     * and the orderItem ID.
+     * A unique ID for the transaction item. This is a composite ID made up of the transaction ID and the
+     * order item ID.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
 
     /**
-     * This is used to denote the id and merchant/processor transaction id for transaction items.
+     * The transaction ID and processor transaction ID associated with a transaction item.
      */
     public Optional<TransactionId> transaction() {
         return Optional.ofNullable(this.transaction);
@@ -276,8 +276,8 @@ public class TransactionItemAccountResponse {
     }
 
     /**
-     * A unique identifier for the transaction item. This is a composite ID made up of the transaction ID
-     * and the orderItem ID.
+     * A unique ID for the transaction item. This is a composite ID made up of the transaction ID and the
+     * order item ID.
      */
     public TransactionItemAccountResponse withId(@Nullable String id) {
         this.id = id;
@@ -285,7 +285,7 @@ public class TransactionItemAccountResponse {
     }
 
     /**
-     * This is used to denote the id and merchant/processor transaction id for transaction items.
+     * The transaction ID and processor transaction ID associated with a transaction item.
      */
     public TransactionItemAccountResponse withTransaction(@Nullable TransactionId transaction) {
         this.transaction = transaction;
@@ -488,8 +488,8 @@ public class TransactionItemAccountResponse {
         }
 
         /**
-         * A unique identifier for the transaction item. This is a composite ID made up of the transaction ID
-         * and the orderItem ID.
+         * A unique ID for the transaction item. This is a composite ID made up of the transaction ID and the
+         * order item ID.
          */
         public Builder id(@Nullable String id) {
             this.id = id;
@@ -497,7 +497,7 @@ public class TransactionItemAccountResponse {
         }
 
         /**
-         * This is used to denote the id and merchant/processor transaction id for transaction items.
+         * The transaction ID and processor transaction ID associated with a transaction item.
          */
         public Builder transaction(@Nullable TransactionId transaction) {
             this.transaction = transaction;

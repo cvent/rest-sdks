@@ -327,7 +327,7 @@ catch (System.Net.Http.HttpRequestException ex)
 
 * Inheriting from [`CventSDKException`](./src/Cvent/SDK/Models/Errors/CventSDKException.cs):
   * [`ErrorResponse`](./src/Cvent/SDK/Models/Errors/ErrorResponse.cs): Represents an error response with additional details of cascading error messages. Applicable to 18 of 538 methods.*
-  * [`ErrorResponse17`](./src/Cvent/SDK/Models/Errors/ErrorResponse17.cs): The error response. Applicable to 11 of 538 methods.*
+  * [`ErrorResponse18`](./src/Cvent/SDK/Models/Errors/ErrorResponse18.cs): The error response. Applicable to 11 of 538 methods.*
   * [`SegmentsErrorResponse`](./src/Cvent/SDK/Models/Errors/SegmentsErrorResponse.cs): Segments error response details. Status code `400`. Applicable to 2 of 538 methods.*
   * [`Oauth2TokenPostResponse0Exception`](./src/Cvent/SDK/Models/Errors/Oauth2TokenPostResponse0Exception.cs): A bad token response. Status code `400`. Applicable to 1 of 538 methods.*
   * [`EventRoleAssignmentNotificationFailureResponseException`](./src/Cvent/SDK/Models/Errors/EventRoleAssignmentNotificationFailureResponseException.cs): Standard error response for a notification failure while creating an event-role assignment. The top-level code and details[].code are the integer HTTP status code (503). Status code `503`. Applicable to 1 of 538 methods.*

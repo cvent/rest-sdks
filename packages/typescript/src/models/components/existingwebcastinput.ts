@@ -79,7 +79,7 @@ export type ExistingWebcastInput = {
    */
   onDemandVideo?: boolean | undefined;
   /**
-   * Source Id of the webcast provider
+   * Source ID of the webcast provider.
    */
   sourceId?: string | undefined;
   /**
@@ -87,11 +87,11 @@ export type ExistingWebcastInput = {
    */
   title?: string | undefined;
   /**
-   * Id of meeting within a webcast.
+   * ID of the meeting within a webcast.
    */
   meetingId?: string | undefined;
   /**
-   * webcast link references
+   * The join, speaker, host, and recording links associated with a webcast.
    */
   links?: WebcastLinks | undefined;
   /**

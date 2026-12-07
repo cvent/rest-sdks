@@ -36,7 +36,7 @@ import {
  * List Transaction Items
  *
  * @remarks
- * Gets a paginated list of Transaction items in event
+ * Gets a paginated list of Transaction items in the event
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

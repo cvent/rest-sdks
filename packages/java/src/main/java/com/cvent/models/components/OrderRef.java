@@ -20,7 +20,7 @@ import java.util.Optional;
  */
 public class OrderRef {
     /**
-     * The unique identifier of the order.
+     * The unique ID of the order.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
@@ -44,7 +44,7 @@ public class OrderRef {
     }
 
     /**
-     * The unique identifier of the order.
+     * The unique ID of the order.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
@@ -62,7 +62,7 @@ public class OrderRef {
     }
 
     /**
-     * The unique identifier of the order.
+     * The unique ID of the order.
      */
     public OrderRef withId(@Nullable String id) {
         this.id = id;
@@ -111,7 +111,7 @@ public class OrderRef {
         }
 
         /**
-         * The unique identifier of the order.
+         * The unique ID of the order.
          */
         public Builder id(@Nullable String id) {
             this.id = id;

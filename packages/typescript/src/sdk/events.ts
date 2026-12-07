@@ -548,7 +548,7 @@ export class Events extends ClientSDK {
    * List Orders
    *
    * @remarks
-   * Gets a paginated list of Orders in event
+   * Gets a paginated list of Orders in the event
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -567,7 +567,7 @@ export class Events extends ClientSDK {
    * List Order Items
    *
    * @remarks
-   * Gets a paginated list of Order items in event
+   * Gets a paginated list of Order items in the event
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -748,7 +748,7 @@ export class Events extends ClientSDK {
    * List Transactions
    *
    * @remarks
-   * Gets a paginated list of Transactions in event
+   * Gets a paginated list of Transactions in the event
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -766,10 +766,10 @@ export class Events extends ClientSDK {
   }
 
   /**
-   * Create Transactions
+   * Create Transaction
    *
    * @remarks
-   * Create offline transactions for an order in your event. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
+   * Creates an offline transaction for an order in your event using the details provided in the request body. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */
@@ -788,7 +788,7 @@ export class Events extends ClientSDK {
    * List Transaction Items
    *
    * @remarks
-   * Gets a paginated list of Transaction items in event
+   * Gets a paginated list of Transaction items in the event
    *
    * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
    */

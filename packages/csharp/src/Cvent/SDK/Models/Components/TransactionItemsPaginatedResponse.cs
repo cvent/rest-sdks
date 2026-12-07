@@ -15,7 +15,7 @@ namespace Cvent.SDK.Models.Components
     using System.Collections.Generic;
 
     /// <summary>
-    /// The response from a request to list of transactions. This includes the paging object as well.
+    /// The response to a request to list transaction items, including the paging object.
     /// </summary>
     public class TransactionItemsPaginatedResponse
     {
@@ -26,7 +26,7 @@ namespace Cvent.SDK.Models.Components
         public Paging Paging { get; set; } = default!;
 
         /// <summary>
-        /// Collection of transaction details.
+        /// Collection of transaction items.
         /// </summary>
         [JsonProperty("data")]
         public List<TransactionItemResponse> Data { get; set; } = default!;

@@ -90,7 +90,7 @@ public class EventSurveyResponse {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("event")
-    private Event5 event;
+    private Event6 event;
 
     /**
      * The reference to the related entity. Contains only the ID of the related entity.
@@ -124,7 +124,7 @@ public class EventSurveyResponse {
             @JsonProperty("question") @Nonnull Uuid question,
             @JsonProperty("answers") @Nonnull List<Answer11> answers,
             @JsonProperty("score") @Nullable Double score,
-            @JsonProperty("event") @Nullable Event5 event,
+            @JsonProperty("event") @Nullable Event6 event,
             @JsonProperty("survey") @Nullable Uuid survey,
             @JsonProperty("session") @Nullable Uuid session,
             @JsonProperty("speaker") @Nullable Uuid speaker) {
@@ -215,7 +215,7 @@ public class EventSurveyResponse {
     /**
      * Detail object of an event which is associated to a survey.
      */
-    public Optional<Event5> event() {
+    public Optional<Event6> event() {
         return Optional.ofNullable(this.event);
     }
 
@@ -319,7 +319,7 @@ public class EventSurveyResponse {
     /**
      * Detail object of an event which is associated to a survey.
      */
-    public EventSurveyResponse withEvent(@Nullable Event5 event) {
+    public EventSurveyResponse withEvent(@Nullable Event6 event) {
         this.event = event;
         return this;
     }
@@ -444,7 +444,7 @@ public class EventSurveyResponse {
         @Deprecated
         private Double score;
 
-        private Event5 event;
+        private Event6 event;
 
         private Uuid survey;
 
@@ -531,7 +531,7 @@ public class EventSurveyResponse {
         /**
          * Detail object of an event which is associated to a survey.
          */
-        public Builder event(@Nullable Event5 event) {
+        public Builder event(@Nullable Event6 event) {
             this.event = event;
             return this;
         }

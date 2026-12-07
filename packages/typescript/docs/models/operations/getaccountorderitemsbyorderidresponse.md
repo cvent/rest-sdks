@@ -68,7 +68,10 @@ let value: GetAccountOrderItemsByOrderIdResponse = {
             name: "Other Accounts Receivable",
             code: "123445",
             description: "Other Accounts Receivable; Leg. Accounts Receivable",
-            allocationPercentage: 50,
+            allocation: {
+              type: "FixedAmount",
+              value: 25,
+            },
           },
         ],
         discounts: [

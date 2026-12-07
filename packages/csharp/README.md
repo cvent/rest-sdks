@@ -304,13 +304,9 @@ var res = await sdk.Authentication.Oauth2TokenAsync(
 ### [Compliance](docs/sdks/compliance/README.md)
 
 * [GetConfiguration](docs/sdks/compliance/README.md#getconfiguration) - Get Communication Config
-
 * [UpdateConfiguration](docs/sdks/compliance/README.md#updateconfiguration) - Update Communication Config
-
-* [GetCommunicationLogMessages](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication
-
-* [FilterCommunicationLogMessages](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication
-
+* [GetCommunicationLogMessages](docs/sdks/compliance/README.md#getcommunicationlogmessages) - List Communication Messages
+* [FilterCommunicationLogMessages](docs/sdks/compliance/README.md#filtercommunicationlogmessages) - List Communication Messages
 
 ### [Contacts](docs/sdks/contacts/README.md)
 
@@ -430,7 +426,7 @@ var res = await sdk.Authentication.Oauth2TokenAsync(
 * [UpdateRegistrationType](docs/sdks/events/README.md#updateregistrationtype) - Update Event Registration Type
 * [ListTaxes](docs/sdks/events/README.md#listtaxes) - List Taxes
 * [GetTransactions](docs/sdks/events/README.md#gettransactions) - List Transactions
-* [PostTransactions](docs/sdks/events/README.md#posttransactions) - Create Transactions
+* [PostTransactions](docs/sdks/events/README.md#posttransactions) - Create Transaction
 * [GetTransactionItems](docs/sdks/events/README.md#gettransactionitems) - List Transaction Items
 * [ListEventUserGroups](docs/sdks/events/README.md#listeventusergroups) - List Event User Groups
 * [AssociateEventUserGroup](docs/sdks/events/README.md#associateeventusergroup) - Associate User Group to Event
@@ -511,7 +507,7 @@ var res = await sdk.Authentication.Oauth2TokenAsync(
 
 ### [File](docs/sdks/file/README.md)
 
-* [UploadFile](docs/sdks/file/README.md#uploadfile) - Upload a File
+* [UploadFile](docs/sdks/file/README.md#uploadfile) - Upload File
 * [GetFile](docs/sdks/file/README.md#getfile) - Get File Location
 
 ### [Hooks](docs/sdks/hooks/README.md)
@@ -734,7 +730,7 @@ var res = await sdk.Authentication.Oauth2TokenAsync(
 * [GetAccountTransactions](docs/sdks/transactions/README.md#getaccounttransactions) - List Account Transactions
 * [GetTransaction](docs/sdks/transactions/README.md#gettransaction) - Get Transaction
 * [GetAccountTransactionItems](docs/sdks/transactions/README.md#getaccounttransactionitems) - List Account Transaction Items
-* [GetAccountTransactionItem](docs/sdks/transactions/README.md#getaccounttransactionitem) - List Transaction Item
+* [GetAccountTransactionItem](docs/sdks/transactions/README.md#getaccounttransactionitem) - Get Transaction Item
 
 ### [TravelAccounts](docs/sdks/travelaccounts/README.md)
 
@@ -881,8 +877,8 @@ var res = await sdk.Authentication.Oauth2TokenAsync(
 * [GetWebcastById](docs/sdks/webcasts/README.md#getwebcastbyid) - Get Webcast
 * [DeleteWebcast](docs/sdks/webcasts/README.md#deletewebcast) - Delete Webcast
 * [UpdateWebcast](docs/sdks/webcasts/README.md#updatewebcast) - Update Webcast
-* [CreateAttendeeLinks](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Link
-* [UpdateAttendeeLinks](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Link
+* [CreateAttendeeLinks](docs/sdks/webcasts/README.md#createattendeelinks) - Create Attendee Links
+* [UpdateAttendeeLinks](docs/sdks/webcasts/README.md#updateattendeelinks) - Update Attendee Links
 * [~~ListWebcastAttendeeLinks~~](docs/sdks/webcasts/README.md#listwebcastattendeelinks) - List Attendee Links :warning: **Deprecated**
 * [DeleteAttendeeLink](docs/sdks/webcasts/README.md#deleteattendeelink) - Delete Attendee Link
 
@@ -1107,7 +1103,7 @@ catch (System.Net.Http.HttpRequestException ex)
 
 * Inheriting from [`CventSDKException`](./src/Cvent/SDK/Models/Errors/CventSDKException.cs):
   * [`ErrorResponse`](./src/Cvent/SDK/Models/Errors/ErrorResponse.cs): Represents an error response with additional details of cascading error messages. Applicable to 18 of 538 methods.*
-  * [`ErrorResponse17`](./src/Cvent/SDK/Models/Errors/ErrorResponse17.cs): The error response. Applicable to 11 of 538 methods.*
+  * [`ErrorResponse18`](./src/Cvent/SDK/Models/Errors/ErrorResponse18.cs): The error response. Applicable to 11 of 538 methods.*
   * [`SegmentsErrorResponse`](./src/Cvent/SDK/Models/Errors/SegmentsErrorResponse.cs): Segments error response details. Status code `400`. Applicable to 2 of 538 methods.*
   * [`Oauth2TokenPostResponse0Exception`](./src/Cvent/SDK/Models/Errors/Oauth2TokenPostResponse0Exception.cs): A bad token response. Status code `400`. Applicable to 1 of 538 methods.*
   * [`EventRoleAssignmentNotificationFailureResponseException`](./src/Cvent/SDK/Models/Errors/EventRoleAssignmentNotificationFailureResponseException.cs): Standard error response for a notification failure while creating an event-role assignment. The top-level code and details[].code are the integer HTTP status code (503). Status code `503`. Applicable to 1 of 538 methods.*

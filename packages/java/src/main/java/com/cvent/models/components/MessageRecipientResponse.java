@@ -24,15 +24,15 @@ public class MessageRecipientResponse {
     private MessageRecipientResponseAttendee attendee;
 
     /**
-     * The channel object
+     * The channel that contains this member.
      */
     @JsonProperty("channel")
-    private Channel channel;
+    private MessageRecipientResponseChannel channel;
 
     @JsonCreator
     public MessageRecipientResponse(
             @JsonProperty("attendee") @Nonnull MessageRecipientResponseAttendee attendee,
-            @JsonProperty("channel") @Nonnull Channel channel) {
+            @JsonProperty("channel") @Nonnull MessageRecipientResponseChannel channel) {
         this.attendee = Optional.ofNullable(attendee)
                 .orElseThrow(() -> new IllegalArgumentException("attendee cannot be null"));
         this.channel =
@@ -47,9 +47,9 @@ public class MessageRecipientResponse {
     }
 
     /**
-     * The channel object
+     * The channel that contains this member.
      */
-    public Channel channel() {
+    public MessageRecipientResponseChannel channel() {
         return this.channel;
     }
 
@@ -66,9 +66,9 @@ public class MessageRecipientResponse {
     }
 
     /**
-     * The channel object
+     * The channel that contains this member.
      */
-    public MessageRecipientResponse withChannel(@Nonnull Channel channel) {
+    public MessageRecipientResponse withChannel(@Nonnull MessageRecipientResponseChannel channel) {
         this.channel = Utils.checkNotNull(channel, "channel");
         return this;
     }
@@ -101,7 +101,7 @@ public class MessageRecipientResponse {
 
         private MessageRecipientResponseAttendee attendee;
 
-        private Channel channel;
+        private MessageRecipientResponseChannel channel;
 
         private Builder() {
             // force use of static builder() method
@@ -116,9 +116,9 @@ public class MessageRecipientResponse {
         }
 
         /**
-         * The channel object
+         * The channel that contains this member.
          */
-        public Builder channel(@Nonnull Channel channel) {
+        public Builder channel(@Nonnull MessageRecipientResponseChannel channel) {
             this.channel = Utils.checkNotNull(channel, "channel");
             return this;
         }

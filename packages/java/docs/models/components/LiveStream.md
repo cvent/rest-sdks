@@ -1,6 +1,6 @@
 # LiveStream
 
-A webcast Live Stream.
+Live stream details, including its status, session, and recording.
 
 
 ## Fields
@@ -12,5 +12,5 @@ A webcast Live Stream.
 | `key`                                                                            | *Optional\<String>*                                                              | :heavy_minus_sign:                                                               | Access key of the stream.                                                        | 145asa16ZS78                                                                     |
 | `status`                                                                         | [Optional\<LiveStreamStatus>](../../models/components/LiveStreamStatus.md)       | :heavy_minus_sign:                                                               | This is used to denote the status of the stream                                  | Standby                                                                          |
 | `session`                                                                        | [Optional\<LiveStreamSession>](../../models/components/LiveStreamSession.md)     | :heavy_minus_sign:                                                               | Provides information about the livestream's current streaming session            |                                                                                  |
-| `page`                                                                           | *Optional\<String>*                                                              | :heavy_minus_sign:                                                               | A url of the page where live stream to be streamed.                              | https://cvent.zoom.aspx/j/7566652259                                             |
+| `page`                                                                           | *Optional\<String>*                                                              | :heavy_minus_sign:                                                               | A url of the page where live stream to be streamed.                              | https://example.com/live                                                         |
 | `recording`                                                                      | [Optional\<LiveStreamRecording>](../../models/components/LiveStreamRecording.md) | :heavy_minus_sign:                                                               | Provides information about the livestream's recording                            |                                                                                  |

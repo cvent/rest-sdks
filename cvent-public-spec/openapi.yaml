@@ -2750,15 +2750,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/bulk-job-with-data'
         '400':
-          $ref: '#/components/responses/BadRequest32'
+          $ref: '#/components/responses/BadRequest33'
         '401':
-          $ref: '#/components/responses/Unauthorized32'
+          $ref: '#/components/responses/Unauthorized33'
         '403':
-          $ref: '#/components/responses/Forbidden32'
+          $ref: '#/components/responses/Forbidden33'
         '409':
           $ref: '#/components/responses/JobLimitExceeded'
         '429':
-          $ref: '#/components/responses/TooManyRequests31'
+          $ref: '#/components/responses/TooManyRequests32'
       deprecated: false
   /bulk-jobs/{id}:
     parameters:
@@ -2781,15 +2781,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/bulk-job'
         '400':
-          $ref: '#/components/responses/BadRequest32'
+          $ref: '#/components/responses/BadRequest33'
         '401':
-          $ref: '#/components/responses/Unauthorized32'
+          $ref: '#/components/responses/Unauthorized33'
         '403':
-          $ref: '#/components/responses/Forbidden32'
+          $ref: '#/components/responses/Forbidden33'
         '404':
-          $ref: '#/components/responses/NotFound32'
+          $ref: '#/components/responses/NotFound33'
         '429':
-          $ref: '#/components/responses/TooManyRequests31'
+          $ref: '#/components/responses/TooManyRequests32'
   /bulk-jobs/{id}/cancel:
     parameters:
       - $ref: '#/components/parameters/uuid1'
@@ -2811,15 +2811,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/bulk-job'
         '400':
-          $ref: '#/components/responses/BadRequest32'
+          $ref: '#/components/responses/BadRequest33'
         '401':
-          $ref: '#/components/responses/Unauthorized32'
+          $ref: '#/components/responses/Unauthorized33'
         '403':
-          $ref: '#/components/responses/Forbidden32'
+          $ref: '#/components/responses/Forbidden33'
         '404':
-          $ref: '#/components/responses/NotFound32'
+          $ref: '#/components/responses/NotFound33'
         '429':
-          $ref: '#/components/responses/TooManyRequests31'
+          $ref: '#/components/responses/TooManyRequests32'
   /bulk-jobs/{id}/data:
     parameters:
       - $ref: '#/components/parameters/uuid1'
@@ -2852,17 +2852,17 @@ paths:
               schema:
                 $ref: '#/components/schemas/bulk-data-upload-response'
         '400':
-          $ref: '#/components/responses/BadRequest32'
+          $ref: '#/components/responses/BadRequest33'
         '401':
-          $ref: '#/components/responses/Unauthorized32'
+          $ref: '#/components/responses/Unauthorized33'
         '403':
-          $ref: '#/components/responses/Forbidden32'
+          $ref: '#/components/responses/Forbidden33'
         '404':
-          $ref: '#/components/responses/NotFound32'
+          $ref: '#/components/responses/NotFound33'
         '409':
           $ref: '#/components/responses/DataLimitExceeded'
         '429':
-          $ref: '#/components/responses/TooManyRequests31'
+          $ref: '#/components/responses/TooManyRequests32'
   /bulk-jobs/{id}/results:
     parameters:
       - $ref: '#/components/parameters/uuid1'
@@ -2916,15 +2916,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/bulk-results-paginated-response'
         '400':
-          $ref: '#/components/responses/BadRequest32'
+          $ref: '#/components/responses/BadRequest33'
         '401':
-          $ref: '#/components/responses/Unauthorized32'
+          $ref: '#/components/responses/Unauthorized33'
         '403':
-          $ref: '#/components/responses/Forbidden32'
+          $ref: '#/components/responses/Forbidden33'
         '404':
-          $ref: '#/components/responses/NotFound32'
+          $ref: '#/components/responses/NotFound33'
         '429':
-          $ref: '#/components/responses/TooManyRequests31'
+          $ref: '#/components/responses/TooManyRequests32'
   /bulk-jobs/{id}/run:
     parameters:
       - $ref: '#/components/parameters/uuid1'
@@ -2949,17 +2949,17 @@ paths:
               schema:
                 $ref: '#/components/schemas/bulk-job'
         '400':
-          $ref: '#/components/responses/BadRequest32'
+          $ref: '#/components/responses/BadRequest33'
         '401':
-          $ref: '#/components/responses/Unauthorized32'
+          $ref: '#/components/responses/Unauthorized33'
         '403':
-          $ref: '#/components/responses/Forbidden32'
+          $ref: '#/components/responses/Forbidden33'
         '404':
-          $ref: '#/components/responses/NotFound32'
+          $ref: '#/components/responses/NotFound33'
         '409':
           $ref: '#/components/responses/JobLimitExceeded'
         '429':
-          $ref: '#/components/responses/TooManyRequests31'
+          $ref: '#/components/responses/TooManyRequests32'
   /campaigns:
     get:
       summary: List eMarketing Campaigns
@@ -3720,6 +3720,7 @@ paths:
       description: |
         Updates a list of contacts based on the values provided in the request body. If you're changing  [de-duplication fields](https://support.cvent.com/s/communityarticle/Allowing-Multiple-People-to-Use-the-Same-Email-Address),  the new values must be unique in your account.
         For information on updating secure contact fields, see the description of [PUT Contact](#operation/updateContactById).
+        A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
       operationId: updateContacts
       tags:
         - Contacts
@@ -3764,6 +3765,8 @@ paths:
 
         For information on updating secure contact fields, see the description of
         [PUT Contact](#operation/updateContactById).
+
+        A contact that has been obfuscated can't be updated. Its item in the `207` response has status `409` and error code `Conflict`.
       operationId: patchContacts
       tags:
         - Contacts
@@ -4175,6 +4178,8 @@ paths:
           * passportNumber
           * nationalIdentificationNumber
           * dateOfBirth
+
+        A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
       operationId: updateContactById
       tags:
         - Contacts
@@ -4201,6 +4206,8 @@ paths:
           $ref: '#/components/responses/Forbidden1'
         '404':
           $ref: '#/components/responses/NotFound1'
+        '409':
+          $ref: '#/components/responses/Conflict1'
         '429':
           $ref: '#/components/responses/TooManyRequests1'
       externalDocs:
@@ -4220,6 +4227,8 @@ paths:
 
         For information on updating secure contact fields, see the description of
         [PUT Contact](#operation/updateContactById).
+
+        A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
       operationId: patchContactById
       tags:
         - Contacts
@@ -4246,6 +4255,8 @@ paths:
           $ref: '#/components/responses/Forbidden1'
         '404':
           $ref: '#/components/responses/NotFound1'
+        '409':
+          $ref: '#/components/responses/Conflict1'
         '429':
           $ref: '#/components/responses/TooManyRequests1'
       externalDocs:
@@ -6108,9 +6119,7 @@ paths:
       operationId: getAttendeeMessagesMembers
       summary: Get Messaging Members
       description: |
-        When attendee initiates a chat with other attendee(s), a channel is created for attendees to communicate over.
-        This endpoint is used to retrieve the members of these channels using channel ids to filter the results.
-        The results will include all the channel members; even the ones that left the channel at some point.
+        When an attendee initiates a chat with other attendees, a channel is created for them to communicate over. This endpoint retrieves the members of these channels, using channel IDs to filter the results. The results include all channel members, even those who left the channel at some point.
       tags:
         - Attendee Messages
       security:
@@ -10172,12 +10181,12 @@ paths:
         - OAuth2.authorizationCode:
             - event/orders:read
       summary: List Orders
-      description: Gets a paginated list of Orders in event
+      description: Gets a paginated list of Orders in the event
       operationId: getOrders
       parameters:
         - $ref: '#/components/parameters/id1'
-        - $ref: '#/components/parameters/after'
-        - $ref: '#/components/parameters/before'
+        - $ref: '#/components/parameters/after-exclusive'
+        - $ref: '#/components/parameters/before-exclusive'
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/token'
         - name: filter
@@ -10237,12 +10246,12 @@ paths:
         - OAuth2.authorizationCode:
             - event/orders:read
       summary: List Order Items
-      description: Gets a paginated list of Order items in event
+      description: Gets a paginated list of Order items in the event
       operationId: getOrderItems
       parameters:
         - $ref: '#/components/parameters/id1'
-        - $ref: '#/components/parameters/after'
-        - $ref: '#/components/parameters/before'
+        - $ref: '#/components/parameters/after-exclusive'
+        - $ref: '#/components/parameters/before-exclusive'
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/token'
         - name: filter
@@ -11573,12 +11582,12 @@ paths:
         - OAuth2.authorizationCode:
             - event/transactions:read
       summary: List Transactions
-      description: Gets a paginated list of Transactions in event
+      description: Gets a paginated list of Transactions in the event
       operationId: getTransactions
       parameters:
         - $ref: '#/components/parameters/id1'
-        - $ref: '#/components/parameters/after'
-        - $ref: '#/components/parameters/before'
+        - $ref: '#/components/parameters/after-exclusive'
+        - $ref: '#/components/parameters/before-exclusive'
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/token'
         - name: filter
@@ -11637,8 +11646,8 @@ paths:
             - event/transactions:write
         - OAuth2.authorizationCode:
             - event/transactions:write
-      summary: Create Transactions
-      description: Create offline transactions for an order in your event. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
+      summary: Create Transaction
+      description: Creates an offline transaction for an order in your event using the details provided in the request body. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
       operationId: postTransactions
       parameters:
         - $ref: '#/components/parameters/id1'
@@ -11671,7 +11680,7 @@ paths:
         - OAuth2.authorizationCode:
             - event/transactions:read
       summary: List Transaction Items
-      description: Gets a paginated list of Transaction items in event
+      description: Gets a paginated list of Transaction items in the event
       operationId: getTransactionItems
       parameters:
         - $ref: '#/components/parameters/id1'
@@ -12014,8 +12023,8 @@ paths:
       tags:
         - File
       operationId: uploadFile
-      summary: Upload a File
-      description: Uploads a file and returns a unique ID to identify the file. The file must be less than 10MB. The file ID can be used with other APIs to associate the file with an entity. Unassociated files expire within 30 days.
+      summary: Upload File
+      description: Uploads a file and returns the file ID. The size of the file must be less than 10 MB. Use the file ID in other operations to associate the file with an entity. A file without an association expires within 30 days.
       security:
         - OAuth2.clientCredentials:
             - file/file:write
@@ -12028,7 +12037,7 @@ paths:
               $ref: '#/components/schemas/fileUpload'
       responses:
         '201':
-          description: Successfully uploaded a file.
+          description: Successfully uploaded the file.
           headers: {}
           content:
             application/json:
@@ -12053,7 +12062,7 @@ paths:
         - File
       operationId: getFile
       summary: Get File Location
-      description: Returns the file upload location for the specified file ID.
+      description: Retrieves the location of a file.
       security:
         - OAuth2.clientCredentials:
             - file/file:read
@@ -12061,7 +12070,7 @@ paths:
             - file/file:read
       responses:
         '200':
-          description: Successfully retrieved file link.
+          description: Successfully retrieved the file location.
           headers: {}
           content:
             application/json:
@@ -12700,10 +12709,9 @@ paths:
         url: '#oauth2-auth-code-planner-admin'
   /logs/communications/configuration:
     get:
-      summary: |
-        Get Communication Config
+      summary: Get Communication Config
       description: |
-        Gets communication compliance configuration for an account. For example, gets the communication types enabled for an account.
+        Gets the communication compliance configuration of your account, such as the communication types that the communication log records.
       operationId: getConfiguration
       tags:
         - Compliance
@@ -12714,7 +12722,7 @@ paths:
             - compliance/communications:read
       responses:
         '200':
-          description: Successfully retrieved the compliance configuration for the account
+          description: Successfully retrieved the communication compliance configuration of your account.
           content:
             application/json:
               schema:
@@ -12731,10 +12739,11 @@ paths:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
     put:
-      summary: |
-        Update Communication Config
+      summary: Update Communication Config
       description: |
-        Update the communication compliance configuration for an account.  For example, configure which communication types will be recorded in the communication log.
+        Updates the communication compliance configuration of your account using the details provided in the body of the request.
+        The configuration sets the communication types that the communication log records. When your account has no configuration,
+        this operation creates the configuration.
       operationId: updateConfiguration
       tags:
         - Compliance
@@ -12745,7 +12754,7 @@ paths:
             - compliance/communications:write
       requestBody:
         description: |
-          Communication compliance configuration.  For example, the list of communication types to be recorded in the communication log.
+          The communication compliance configuration, such as the communication types that the communication log records.
         required: true
         content:
           application/json:
@@ -12753,13 +12762,13 @@ paths:
               $ref: '#/components/schemas/CommunicationConfiguration'
       responses:
         '200':
-          description: Successfully updated the compliance configuration for the account.
+          description: Successfully updated the communication compliance configuration of your account.
           content:
             application/json:
               schema:
                 $ref: '#/components/schemas/CommunicationConfiguration'
         '201':
-          description: Successfully inserted the compliance configuration for the account
+          description: Successfully created the communication compliance configuration of your account.
           content:
             application/json:
               schema:
@@ -12777,15 +12786,14 @@ paths:
         url: '#oauth2-auth-code-planner-admin'
   /logs/communications/messages:
     get:
-      summary: |
-        List Communication
+      summary: List Communication Messages
       description: |
-        Gets a paginated list of communication log messages from your account. The filter is not required. If no filter
-        is provided then the API will return communication log messages of all types between the specified dates.
+        Lists the communication log messages in your account between the dates that you specify. The `filter` query
+        parameter is optional. Without a filter, the response includes the communication log messages of all types.
 
-        Supported types are:
+        The communication log holds these message types:
           * `email`
-          * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))
+          * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages
           * `session_qa`
       operationId: getCommunicationLogMessages
       parameters:
@@ -12800,13 +12808,15 @@ paths:
             type: string
             example: type eq 'email'
           description: |
-            A filter query string narrows search results results and supports the combination of logical and comparison operators.
-            The filter adheres to the pattern filter='field' comparisonType 'value'.
+            Use filter query parameters to limit results to data that matches your criteria. See
+            [Filters](https://developers.cvent.com/docs/rest-api/reference/filters) for details.
 
-            There is one comparison type that can be used in filter expressions:
+            The filter uses the pattern filter='field' comparisonType 'value'. No logical operators are supported.
+
+            The filter supports one comparison type:
             * equal: eq
 
-            The following fields are filterable:
+            The filter supports these fields:
             * type (eq)
       tags:
         - Compliance
@@ -12835,15 +12845,14 @@ paths:
         url: '#oauth2-auth-code-planner-admin'
   /logs/communications/messages/filter:
     post:
-      summary: |
-        List Communication
+      summary: List Communication Messages
       description: |
-        Gets a paginated list of communication log messages from your account. The filter in the request body is not required. If no filter
-        is provided then the API will return communication log messages of all types between the specified dates.
+        Lists the communication log messages in your account between the dates that you specify. The filter in the
+        body of the request is optional. Without a filter, the response includes the communication log messages of all types.
 
-        Supported types are:
+        The communication log holds these message types:
           * `email`
-          * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))
+          * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages
           * `session_qa`
       operationId: filterCommunicationLogMessages
       parameters:
@@ -12860,13 +12869,15 @@ paths:
             - compliance/communications:read
       requestBody:
         description: |
-          A filter string passed in the body of the request, narrows search results and supports the combination of logical and comparison operators.
-          The filter adheres to the pattern filter='field' comparisonType 'value'.
+          Use filter query parameters to limit results to data that matches your criteria. See
+          [Filters](https://developers.cvent.com/docs/rest-api/reference/filters) for details.
 
-          There is one comparison type that can be used in filter expressions:
+          The filter uses the pattern filter='field' comparisonType 'value'. No logical operators are supported.
+
+          The filter supports one comparison type:
             * equal: eq
 
-          The following fields are filterable:
+          The filter supports these fields:
             * type (eq)
         required: false
         content:
@@ -13461,7 +13472,7 @@ paths:
             * or
           schema:
             type: string
-          example: filter=event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'
+          example: event.id eq '7e8a9c45-2f1b-4d3e-9a67-8b5c4f2e1a90'
         - $ref: '#/components/parameters/deleted'
       tags:
         - Orders
@@ -13592,7 +13603,7 @@ paths:
         - OAuth2.authorizationCode:
             - event/orders:read
       summary: Get Order Item
-      description: Gets a order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
+      description: Gets an order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
       operationId: getAccountOrderItem
       parameters:
         - $ref: '#/components/parameters/orderId'
@@ -16188,13 +16199,13 @@ paths:
         '200':
           $ref: '#/components/responses/UsersGroupsResponse'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       parameters:
         - $ref: '#/components/parameters/startIndex'
         - $ref: '#/components/parameters/count1'
@@ -16217,11 +16228,11 @@ paths:
         '200':
           $ref: '#/components/responses/ResourceTypes'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16247,15 +16258,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/ResourceType'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '404':
-          $ref: '#/components/responses/NotFound25'
+          $ref: '#/components/responses/NotFound26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16275,11 +16286,11 @@ paths:
         '200':
           $ref: '#/components/responses/UsersSchemaResponse'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16305,15 +16316,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/UsersSchema'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '404':
-          $ref: '#/components/responses/NotFound25'
+          $ref: '#/components/responses/NotFound26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16333,11 +16344,11 @@ paths:
         '200':
           $ref: '#/components/responses/ServiceProviderConfig'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16366,15 +16377,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/User'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '409':
           $ref: '#/components/responses/Conflict16'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16426,13 +16437,13 @@ paths:
               schema:
                 $ref: '#/components/schemas/Users'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16458,15 +16469,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/User'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '404':
-          $ref: '#/components/responses/NotFound25'
+          $ref: '#/components/responses/NotFound26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16496,15 +16507,15 @@ paths:
               schema:
                 $ref: '#/components/schemas/User'
         '400':
-          $ref: '#/components/responses/BadRequest25'
+          $ref: '#/components/responses/BadRequest26'
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '404':
-          $ref: '#/components/responses/NotFound25'
+          $ref: '#/components/responses/NotFound26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -16526,13 +16537,13 @@ paths:
           description: Successfully deleted a User.
           headers: {}
         '401':
-          $ref: '#/components/responses/Unauthorized25'
+          $ref: '#/components/responses/Unauthorized26'
         '403':
-          $ref: '#/components/responses/Forbidden25'
+          $ref: '#/components/responses/Forbidden26'
         '404':
-          $ref: '#/components/responses/NotFound25'
+          $ref: '#/components/responses/NotFound26'
         '429':
-          $ref: '#/components/responses/TooManyRequests24'
+          $ref: '#/components/responses/TooManyRequests25'
       externalDocs:
         description: More about OAuth2 authorization code support for administrators
         url: '#oauth2-auth-code-planner-admin'
@@ -19003,7 +19014,7 @@ paths:
             - event/transactions:read
         - OAuth2.authorizationCode:
             - event/transactions:read
-      summary: List Transaction Item
+      summary: Get Transaction Item
       description: Gets a transaction item for a given transactionItemId for a given transactionId in the account. Newly created or updated transaction item records might not appear immediately in query results.
       operationId: getAccountTransactionItem
       parameters:
@@ -22032,7 +22043,7 @@ paths:
         - OAuth2.authorizationCode:
             - event/webcasts:write
       summary: Create Webcast
-      description: Used to create a new webcast for a specific event.
+      description: Create a webcast for a specific event using the details you provide in the request body.
       requestBody:
         content:
           application/json:
@@ -22071,8 +22082,8 @@ paths:
       description: Gets a paginated list of webcasts associated with your event.
       operationId: listWebcasts
       parameters:
-        - $ref: '#/components/parameters/after'
-        - $ref: '#/components/parameters/before'
+        - $ref: '#/components/parameters/after-exclusive'
+        - $ref: '#/components/parameters/before-exclusive'
         - $ref: '#/components/parameters/limit'
         - $ref: '#/components/parameters/token'
         - name: filter
@@ -22245,7 +22256,7 @@ paths:
       - $ref: '#/components/parameters/id14'
     get:
       summary: Get Webcast
-      description: Retrieve a single webcast details by ID.
+      description: Retrieves details for the webcast you specify by ID.
       operationId: getWebcastById
       security:
         - OAuth2.clientCredentials:
@@ -22356,8 +22367,8 @@ paths:
             - event/attendee-links:write
         - OAuth2.authorizationCode:
             - event/attendee-links:write
-      summary: Create Attendee Link
-      description: Create attendee links in bulk for a given webcast.
+      summary: Create Attendee Links
+      description: Create attendee links for the webcast you specify, using the details you provide in the request body.
       requestBody:
         description: Up to **100 attendee links** can be created per call.
         content:
@@ -22396,7 +22407,7 @@ paths:
             - event/attendee-links:write
         - OAuth2.authorizationCode:
             - event/attendee-links:write
-      summary: Update Attendee Link
+      summary: Update Attendee Links
       description: Update data for existing attendee links in bulk for a given webcast.
       requestBody:
         description: Up to **100 attendee links** can be updated per call.
@@ -22491,7 +22502,7 @@ paths:
       - $ref: '#/components/parameters/attendeeLinkId'
     delete:
       summary: Delete Attendee Link
-      description: Delete attendee links for webcast.
+      description: Deletes the attendee link you specify for the webcast.
       operationId: deleteAttendeeLink
       security:
         - OAuth2.clientCredentials:
@@ -23696,7 +23707,7 @@ components:
     id13:
       in: path
       name: id
-      description: The unique identifier of a file.
+      description: File ID.
       required: true
       schema:
         $ref: '#/components/schemas/uuid-property'
@@ -25373,19 +25384,19 @@ components:
           example:
             code: 400
             message: Bad Request
-    BadRequest25:
+    BadRequest26:
       description: Bad request
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorResponse17'
+            $ref: '#/components/schemas/ErrorResponse18'
           example:
             schemas:
               - urn:ietf:params:scim:api:messages:2.0:Error
             status: 400
             detail: Request is unparsable, syntactically incorrect, or violates schema.
             scimType: invalidSyntax
-    BadRequest32:
+    BadRequest33:
       description: Bad request
       content:
         application/json:
@@ -25411,7 +25422,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorResponse17'
+            $ref: '#/components/schemas/ErrorResponse18'
           example:
             schemas:
               - urn:ietf:params:scim:api:messages:2.0:Error
@@ -25425,7 +25436,7 @@ components:
           schema:
             $ref: '#/components/schemas/contact-fields1'
     CreateTransactionResponse:
-      description: Response of the create transaction request.
+      description: Successfully created an offline transaction.
       content:
         application/json:
           schema:
@@ -25448,18 +25459,18 @@ components:
           example:
             code: 403
             message: Access Forbidden
-    Forbidden25:
+    Forbidden26:
       description: You do not have access to the resource
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorResponse17'
+            $ref: '#/components/schemas/ErrorResponse18'
           example:
             schemas:
               - urn:ietf:params:scim:api:messages:2.0:Error
             status: 403
             detail: User is Forbidden to make this request
-    Forbidden32:
+    Forbidden33:
       description: You do not have access to the resource
       content:
         application/json:
@@ -25510,18 +25521,18 @@ components:
           example:
             code: 404
             message: Not found
-    NotFound25:
+    NotFound26:
       description: Resource not found
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorResponse17'
+            $ref: '#/components/schemas/ErrorResponse18'
           example:
             schemas:
               - urn:ietf:params:scim:api:messages:2.0:Error
             status: 404
             detail: HTTP 404 Not Found
-    NotFound32:
+    NotFound33:
       description: Resource not found
       content:
         application/json:
@@ -25575,18 +25586,18 @@ components:
           example:
             code: 429
             message: Limit Exceeded
-    TooManyRequests24:
+    TooManyRequests25:
       description: Too Many Requests
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorResponse17'
+            $ref: '#/components/schemas/ErrorResponse18'
           example:
             schemas:
               - urn:ietf:params:scim:api:messages:2.0:Error
             status: 429
             detail: Too Many Requests
-    TooManyRequests31:
+    TooManyRequests32:
       description: Too many requests
       content:
         application/json:
@@ -25601,19 +25612,19 @@ components:
           example:
             code: 401
             message: Unauthorized
-    Unauthorized25:
+    Unauthorized26:
       description: Bad or expired token
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorResponse17'
+            $ref: '#/components/schemas/ErrorResponse18'
           example:
             schemas:
               - urn:ietf:params:scim:api:messages:2.0:Error
             status: 401
             detail: Request failed authentication/authorization process
             scimType: invalidValue
-    Unauthorized32:
+    Unauthorized33:
       description: Bad or expired token
       content:
         application/json:
@@ -27482,7 +27493,7 @@ components:
       type: object
       properties:
         attendee:
-          $ref: '#/components/schemas/Attendee3'
+          $ref: '#/components/schemas/Attendee4'
         airActualDetails:
           description: List of air actual details for the attendee and its guest.
           type: array
@@ -27610,7 +27621,7 @@ components:
       type: object
       properties:
         attendee:
-          $ref: '#/components/schemas/Attendee3'
+          $ref: '#/components/schemas/Attendee4'
         airRequestDetails:
           description: List of all air request by attendee and its guest.
           type: array
@@ -27720,7 +27731,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         attendee:
-          $ref: '#/components/schemas/Attendee3'
+          $ref: '#/components/schemas/Attendee4'
         requesterId:
           type: string
           format: uuid
@@ -28559,18 +28570,18 @@ components:
           type: string
           description: A unique identifier of the registration path.
           example: 04ca6ae2-0dc3-487b-953e-86d6abbdf7d3
-    attachment.json:
+    Attachment2:
       title: Attachment
-      description: A message attachment.
+      description: A file attached to a communication log message.
       type: object
       required:
         - link
       properties:
         link:
-          description: A link to the attachment allowing it to be downloaded
+          description: The link to download the attachment.
           type: string
           format: uri
-          example: https://foo.com/a/picture/of/a/cat.jpg
+          example: https://example.com/attachments/agenda.pdf
     AttachmentSource:
       type: string
       title: AttachmentSource
@@ -28591,7 +28602,7 @@ components:
         id:
           type: string
           format: uuid
-          description: Unique identifier of the primary invitee for the current attendee's registration.
+          description: Unique ID of the primary invitee for the current attendee's registration.
           example: 5b0e8d1f-8fd6-4ebe-977a-602b4a1f9c43
     attendee:
       title: Attendee
@@ -28955,7 +28966,7 @@ components:
           description: Description of the engagement score.
           example: A score to capture engagement for general attendees.
         event:
-          $ref: '#/components/schemas/event.json1'
+          $ref: '#/components/schemas/event.json'
         default:
           type: boolean
           description: True indicates this is the default engagement score in the event.
@@ -29028,7 +29039,7 @@ components:
           description: The set of answers to a question.
     attendee-link:
       title: AttendeeLink
-      description: An attendee link.
+      description: A link that associates an attendee with a webcast.
       type: object
       required:
         - webcast
@@ -29046,7 +29057,7 @@ components:
           $ref: '#/components/schemas/UUID'
         sourceId:
           type: string
-          description: Source Id of the webcast provider
+          description: Source ID of the webcast provider.
           maxLength: 50
           example: kBBBAAcccdddd8U==
         join:
@@ -29164,18 +29175,18 @@ components:
           $ref: '#/components/schemas/AttendeeInvitedBy'
         responseMethod:
           $ref: '#/components/schemas/AttendeeResponseMethod'
-    attendee.json:
+    Attendee1:
       title: Attendee
-      description: Attendee details
+      description: The attendee who performed the action.
       required:
         - id
       properties:
         id:
           type: string
-          description: A Cvent attendee.
+          description: The ID of the attendee.
           format: uuid
-          example: 6dc0fe3d-4d1c-4bc6-af22-7d9126388388
-    Attendee1:
+          example: d19fc2b6-caa9-447b-92d9-153dd5e95c03
+    Attendee2:
       description: Associated attendee.
       title: Attendee
       type: object
@@ -29187,7 +29198,7 @@ components:
           format: uuid
           example: 04ca6ae2-0dc3-487b-953e-86d6abbdf7d3
           description: Attendee ID.
-    Attendee2:
+    Attendee3:
       type: object
       description: The reference to the attendee. Contains only the ID of the attendee.
       title: Attendee
@@ -29199,7 +29210,7 @@ components:
           format: uuid
           description: Attendee ID.
           example: 5b0e8d1f-8fd6-4ebe-977a-602b4a1f9c43
-    Attendee3:
+    Attendee4:
       title: Attendee
       description: An attendee identified by an ID.
       type: object
@@ -29839,7 +29850,7 @@ components:
             - $ref: '#/components/schemas/ErrorResponse-2'
     AttendeeLinkBulkResponseItem:
       title: AttendeeLinkBulkResponseItem
-      description: This entity is used to represent a single item that is returned as part of a bulk request call.
+      description: A response item for one attendee link in a bulk request.
       allOf:
         - $ref: '#/components/schemas/BulkResponseItem'
       properties:
@@ -29942,7 +29953,7 @@ components:
           maxItems: 200
           type: array
           items:
-            $ref: '#/components/schemas/Attendee2'
+            $ref: '#/components/schemas/Attendee3'
           description: Collection of attendees who have redeemed the voucher.
     AttendeeSignatureResponse:
       title: AttendeeSignatureResponse
@@ -30685,7 +30696,7 @@ components:
         roomOccupancy:
           $ref: '#/components/schemas/RoomOccupancy'
         roomType:
-          $ref: '#/components/schemas/SleepingRoomType1'
+          $ref: '#/components/schemas/SleepingRoomType'
         rate:
           type: number
           description: Package cost.
@@ -30727,9 +30738,9 @@ components:
         type:
           $ref: '#/components/schemas/BadgeType'
         attendee:
-          $ref: '#/components/schemas/Attendee1'
+          $ref: '#/components/schemas/Attendee2'
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
     badge-paginated-response:
       title: BadgeListResponse
       type: object
@@ -31130,7 +31141,7 @@ components:
       default: daily
     BillingAddress:
       title: Billing Address
-      description: Billing Address Details
+      description: The billing address associated with a transaction.
       type: object
       allOf:
         - $ref: '#/components/schemas/BaseAddress'
@@ -31208,9 +31219,9 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         attendee:
-          $ref: '#/components/schemas/Attendee1'
+          $ref: '#/components/schemas/Attendee2'
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
     booth-staff-response:
@@ -32898,19 +32909,19 @@ components:
         - UPPER_UPSCALE_CHAINS
         - UPSCALE_CHAINS
       example: UPSCALE_CHAINS
-    channel.json:
+    Channel:
       title: Channel
-      description: The channel details associated with the chat.
+      description: The channel of the chat.
       required:
         - id
       properties:
         id:
           type: string
-          description: The channel ID associated with the chat.
+          description: The ID of the chat channel.
           example: '!members-l_YMstmzbS4lmlS0rQ3XexWJSdQwyEfsCHP1zrSd4uM'
-    chat-action-type.json:
+    chat-action-type:
       type: string
-      description: The user action that just occurred
+      description: The action that the attendee performed in the chat.
       enum:
         - message.created
         - message.updated
@@ -32918,33 +32929,9 @@ components:
         - reaction.created
         - reaction.deleted
       example: message.created
-    chat-message-details.json:
-      title: ChatMessageDetails
-      description: Chat message details such as the ID of this message
-      required:
-        - id
-      properties:
-        id:
-          type: string
-          description: The message ID within the messaging system.
-          example: 6dc0fe3d-4d1c-4bc6-af22-7d9126388388
-        textHtml:
-          type: string
-          description: The HTML content of the chat message.
-          example: Great presentation today!
-    chat-reaction.json:
-      title: ChatReaction
-      description: A reaction to a message
-      required:
-        - type
-      properties:
-        type:
-          type: string
-          description: The reaction type if the action type was one of the reaction.created or reaction.deleted.
-          example: lol
-    chat-type.json:
+    chat-type:
       type: string
-      description: The chat type
+      description: 'The type of the chat. `session`: A session chat. `exhibitor`: An exhibitor chat. `discussion`: A text discussion. `attendee`: A 1:1 attendee message. `group`: A group message.'
       enum:
         - session
         - exhibitor
@@ -32952,6 +32939,56 @@ components:
         - attendee
         - group
       example: session
+    ChatMessage:
+      title: ChatMessage
+      description: A chat message in the communication log.
+      allOf:
+        - $ref: '#/components/schemas/Message'
+      type: object
+      required:
+        - actionType
+        - attendee
+        - chatType
+        - message
+      properties:
+        actionType:
+          $ref: '#/components/schemas/chat-action-type'
+        chatType:
+          $ref: '#/components/schemas/chat-type'
+        attendee:
+          $ref: '#/components/schemas/Attendee1'
+        message:
+          $ref: '#/components/schemas/ChatMessageDetails'
+        parentMessage:
+          $ref: '#/components/schemas/ChatMessageDetails'
+        reaction:
+          $ref: '#/components/schemas/ChatReaction'
+        channel:
+          $ref: '#/components/schemas/Channel'
+    ChatMessageDetails:
+      title: ChatMessageDetails
+      description: The details of a chat message, such as its ID and its content.
+      required:
+        - id
+      properties:
+        id:
+          type: string
+          description: The ID of the chat message in the messaging system.
+          example: 5aa3b5fe-08da-4847-bf9f-bf593daff08b
+        textHtml:
+          type: string
+          description: The HTML content of the chat message.
+          example: Great presentation today!
+    ChatReaction:
+      title: ChatReaction
+      description: A reaction to a chat message.
+      required:
+        - type
+      properties:
+        type:
+          type: string
+          description: The type of the reaction. The message has a reaction when the action type is `reaction.created` or `reaction.deleted`.
+          example: lol
     Checkin:
       title: Checkin
       description: Represents event check-in details.
@@ -33150,17 +33187,22 @@ components:
         - FOOD_AND_BEVERAGE
         - MEETING_SPACES_MEETING_ROOM_RENTAL
         - OTHER
-    communication-log-message-type.json:
-      title: Communication log messsage type
-      description: The type of communication log message.
-      type: string
-      enum:
-        - email
-        - chat
-        - session_qa
-    communication-log-message.json:
+    CommunicationConfiguration:
+      title: CommunicationConfiguration
+      required:
+        - enabledMessageTypes
+      description: The communication compliance configuration of an account. It sets the communication types that the communication log records.
+      type: object
+      properties:
+        enabledMessageTypes:
+          type: array
+          items:
+            $ref: '#/components/schemas/CommunicationLogMessageType'
+          uniqueItems: true
+          description: The message types that the communication log records.
+    CommunicationLogMessage:
       title: CommunicationLogMessage
-      description: A communication log message.
+      description: A message in the communication log, such as an email, a chat message, or a session question.
       type: object
       required:
         - id
@@ -33171,115 +33213,59 @@ components:
         id:
           type: string
           format: uuid
-          description: The unique ID of the communication log message.
+          description: The ID of the communication log message.
           example: ed36e3de-7b34-4c38-91f6-ecb9c24a3dcd
           readOnly: true
         type:
-          $ref: '#/components/schemas/communication-log-message-type.json'
+          $ref: '#/components/schemas/CommunicationLogMessageType'
         created:
           example: '2019-07-15T09:00:39Z'
           type: string
           format: date-time
-          description: The ISO 8601 zoned date time when this record was created.
+          description: The date and time when the communication log message was created, in ISO 8601 format with a time zone.
           readOnly: true
         tags:
           type: object
-          description: Key/value pairs used for searching/filtering messages.
+          description: The key-value pairs that label the message for searches and filters, such as the event ID.
           additionalProperties:
             type: string
           example:
             eventId: 11111111-0dc3-487b-953e-86d6abbdf7d3
         message:
-          description: An object that contains the message itself or a link to the message allowing it to be downloaded
+          description: The message content or a link to download the message. The structure depends on the message type.
           type: object
           oneOf:
-            - title: EmailMessage
-              description: An email message
-              allOf:
-                - title: Message
-                  description: The communication message.
-                  type: object
-              required:
-                - link
-              properties:
-                link:
-                  description: A link to a stored email message.
-                  type: string
-                  format: uri
-                  example: https://compliance.cvent.com/link/to/an/email
-            - title: ChatMessage
-              description: A chat message
-              allOf:
-                - $ref: '#/components/schemas/communication-log-message.json/properties/message/oneOf/0/allOf/0'
-              type: object
-              required:
-                - actionType
-                - attendee
-                - chatType
-                - message
-              properties:
-                actionType:
-                  $ref: '#/components/schemas/chat-action-type.json'
-                chatType:
-                  $ref: '#/components/schemas/chat-type.json'
-                attendee:
-                  $ref: '#/components/schemas/attendee.json'
-                message:
-                  $ref: '#/components/schemas/chat-message-details.json'
-                parentMessage:
-                  $ref: '#/components/schemas/chat-message-details.json'
-                reaction:
-                  $ref: '#/components/schemas/chat-reaction.json'
-                channel:
-                  $ref: '#/components/schemas/channel.json'
-            - title: SessionQaMessage
-              description: A session question answer message
-              allOf:
-                - $ref: '#/components/schemas/communication-log-message.json/properties/message/oneOf/0/allOf/0'
-              required:
-                - actionType
-                - attendee
-                - question
-              properties:
-                actionType:
-                  $ref: '#/components/schemas/session-qa-action-type.json'
-                attendee:
-                  $ref: '#/components/schemas/attendee.json'
-                question:
-                  $ref: '#/components/schemas/question.json'
+            - $ref: '#/components/schemas/EmailMessage'
+            - $ref: '#/components/schemas/ChatMessage'
+            - $ref: '#/components/schemas/SessionQaMessage'
         attachments:
           type: array
-          description: A collection of attachments that are associated with this message.
+          description: The attachments of the message.
           items:
-            $ref: '#/components/schemas/attachment.json'
-    CommunicationConfiguration:
-      title: CommunicationConfiguration
-      required:
-        - enabledMessageTypes
-      description: Communication compliance settings e.g. Configure which communication types will be tracked and logged for this account.
-      type: object
-      properties:
-        enabledMessageTypes:
-          type: array
-          items:
-            $ref: '#/components/schemas/communication-log-message-type.json'
-          uniqueItems: true
-          description: The list of message types that communication compliance is enabled for.
+            $ref: '#/components/schemas/Attachment2'
     CommunicationLogMessagePaginatedResponse:
       title: CommunicationLogMessagePaginatedResponse
-      description: A single page of communication log messages
+      description: A paginated list of communication log messages.
       required:
         - data
         - paging
       type: object
       properties:
         paging:
-          $ref: '#/components/schemas/paging.json'
+          $ref: '#/components/schemas/Paging'
         data:
           type: array
           items:
-            $ref: '#/components/schemas/communication-log-message.json'
-          description: Collection of communication log messages.
+            $ref: '#/components/schemas/CommunicationLogMessage'
+          description: The communication log messages on the current page.
+    CommunicationLogMessageType:
+      title: Communication log message type
+      description: The type of communication log message.
+      type: string
+      enum:
+        - email
+        - chat
+        - session_qa
     Compliance:
       title: Compliance
       description: Privacy compliance fields for a contact.
@@ -34863,7 +34849,7 @@ components:
           example: Payment notes
         transactionItems:
           type: array
-          description: The list of order items you'll apply the transaction amount towards. Values in the array must sum to the `amount` in the request body. Can only be included in the request body if `partialPayment` query parameter is true.
+          description: The list of order items to which the transaction amount is applied. Values in the array must sum to the `amount` in the request body. Can only be included in the request body if `partialPayment` query parameter is true.
           items:
             $ref: '#/components/schemas/TransactionItemCreate'
     create-transaction-response:
@@ -36207,13 +36193,13 @@ components:
     DiscountDetail:
       title: DiscountDetail
       type: object
-      description: This is used to denote the discount details
+      description: A discount applied to an order or order item, including its method, value, and savings.
       properties:
         id:
           type: string
           format: uuid
           example: e7fd2027-5b26-4965-9ddf-b5db78ebcfec
-          description: A unique identifier for the discount.
+          description: A unique ID for the discount.
         name:
           type: string
           description: This denotes the name of the discount applied.
@@ -36264,7 +36250,7 @@ components:
         - Percentage
         - FlatPrice
       type: string
-      description: This is used to denote the type of discount
+      description: The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the percentage to discount, and `FlatPrice` is the final price after discount.
       example: Amount
     display-type:
       type: string
@@ -36710,7 +36696,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         lead:
@@ -37100,6 +37086,19 @@ components:
           type: string
           description: The URL text of the link.
           example: Click Here
+    EmailMessage:
+      title: EmailMessage
+      description: An email message in the communication log.
+      allOf:
+        - $ref: '#/components/schemas/Message'
+      required:
+        - link
+      properties:
+        link:
+          description: The link to download the stored email message.
+          type: string
+          format: uri
+          example: https://example.com/emails/welcome-email.eml
     EmailOpened:
       type: object
       title: email.opened
@@ -37275,7 +37274,7 @@ components:
           items:
             $ref: '#/components/schemas/ErrorResponseBase-1'
           description: Additional details of cascading error messages.
-    ErrorResponse17:
+    ErrorResponse18:
       title: ErrorResponse
       description: The error response.
       type: object
@@ -37400,7 +37399,7 @@ components:
         id:
           type: string
           format: uuid
-          description: Unique identifier of the event.
+          description: Unique ID of the event.
           example: 4a0e8d1f-8fd6-4ebe-977a-602b4a1f9c56
     event:
       type: object
@@ -37719,7 +37718,7 @@ components:
           $ref: '#/components/schemas/EventId1'
     event-id1:
       title: Event ID
-      description: The UUID identifier for an Event.
+      description: Event ID.
       type: string
       format: uuid
       example: eeeeb4b4-d132-4db4-aaa7-5ec58efd65c8
@@ -38032,7 +38031,7 @@ components:
         - $ref: '#/components/schemas/RespondentCommon'
       properties:
         event:
-          $ref: '#/components/schemas/Event5'
+          $ref: '#/components/schemas/Event6'
         attendee:
           description: Associated attendee.
           type: object
@@ -38081,7 +38080,7 @@ components:
         - $ref: '#/components/schemas/response-common'
       properties:
         event:
-          $ref: '#/components/schemas/Event5'
+          $ref: '#/components/schemas/Event6'
         survey:
           $ref: '#/components/schemas/UUID'
         session:
@@ -38216,7 +38215,7 @@ components:
           items:
             $ref: '#/components/schemas/event-weblink.json'
           description: Collection of event weblinks.
-    event.json1:
+    event.json:
       title: Event
       description: An event reference used in attendee insights to identify the event context for engagement data
       type: object
@@ -38228,7 +38227,7 @@ components:
           format: uuid
           description: A unique identifier (UUID) for the event where the engagement score applies
           example: 04cb6ae2-0dc3-487b-953e-86d6abbdf7d3
-    event.json2:
+    event.json1:
       title: Event
       description: Details of the event.
       type: object
@@ -38454,7 +38453,7 @@ components:
           format: uuid
           description: Event ID.
           example: f8a930fa-1f3e-4d75-93d3-597aa6a321ea
-    Event4:
+    Event5:
       description: Associated event.
       title: Event
       type: object
@@ -38466,7 +38465,7 @@ components:
           format: uuid
           example: 3db28cfc-db22-11eb-8d19-0242ac130003
           description: Event ID.
-    Event5:
+    Event6:
       title: Event
       type: object
       description: Detail object of an event which is associated to a survey.
@@ -39370,7 +39369,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         name:
           type: string
           description: Name of the exhibitor category.
@@ -39444,7 +39443,7 @@ components:
         - required
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         text:
           type: string
           description: Text of the exhibitor question.
@@ -39522,7 +39521,7 @@ components:
         - name
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         name:
           type: string
           description: Name of the exhibitor. The recommended maximum length is 200 characters.
@@ -39689,7 +39688,7 @@ components:
         question:
           $ref: '#/components/schemas/UUID'
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         answers:
@@ -39833,7 +39832,7 @@ components:
           $ref: '#/components/schemas/UUID'
     existing-attendee-link:
       title: ExistingAttendeeLink
-      description: An existing attendee link.
+      description: An existing attendee link with an ID.
       type: object
       required:
         - id
@@ -41266,7 +41265,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         displayName:
@@ -41291,16 +41290,16 @@ components:
     File:
       title: File
       type: object
-      description: File object that represents a file basic metadata details.
+      description: Basic metadata of a file.
       properties:
         id:
           type: string
           format: uuid
-          description: Unique Id of a file
+          description: File ID.
           example: 94a18afa-30ad-407e-87c2-526e1e871a82
         friendlyName:
           type: string
-          description: Full Name of the file
+          description: Full name of the file.
           example: sample.txt
         path:
           $ref: '#/components/schemas/FileLink'
@@ -41324,28 +41323,28 @@ components:
       required:
         - href
       type: object
-      description: Represents a link to the associated file resource.
+      description: Link to the associated file.
       properties:
         href:
           type: string
-          description: A full URL referencing the file
-          example: https://custom.t2.cvent.com/35b0fcc5a7194de690f5382a35ac8266/00000000000000000000000000000000/files/universal-file/tmp/99f8f0b0438e4341a90f959785f73f5a.xlsx
+          description: Full URL of the file.
+          example: https://custom.cvent.com/file.xlsx
     fileUpload:
       title: File
       type: object
-      description: File Upload Object
+      description: File to upload.
       allOf:
         - $ref: '#/components/schemas/Audit'
       properties:
         file:
           format: binary
           type: string
-          description: 'Allowed File Types: ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx'
+          description: File to upload. The allowed file types are ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
           example: SGVsbG8sIFdvcmxkIQ==
     fileWithAudit:
       title: FileWithAudit
       type: object
-      description: File object that represents a file uploaded to the platform.
+      description: File that was uploaded to the platform.
       allOf:
         - $ref: '#/components/schemas/File'
       properties:
@@ -41496,7 +41495,7 @@ components:
           type: string
           format: uuid
           example: a6b6c1bc-e410-48da-86c2-80478ecf60f9
-          description: A unique identifier for the general ledger.
+          description: A unique ID for the general ledger.
         name:
           type: string
           description: This denotes the name of the general ledger.
@@ -41514,10 +41513,13 @@ components:
           example: Other Accounts Receivable; Leg. Accounts Receivable
         allocationPercentage:
           type: number
-          description: This denotes the percentage allocation of the general ledger code for an order item.
+          description: 'DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this general ledger code. Where allocation is present, this is the same percentage as allocation.value on a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.'
           minimum: 1
           maximum: 100
           example: 50
+          deprecated: true
+        allocation:
+          $ref: '#/components/schemas/GeneralLedgerAllocation'
     GeneralLedger1:
       title: GeneralLedger
       type: object
@@ -41559,6 +41561,31 @@ components:
           maxLength: 100
           example: General Ledger Code
           readOnly: true
+    GeneralLedgerAllocation:
+      title: GeneralLedgerAllocation
+      type: object
+      description: This denotes how a general ledger code's share of an order item was allocated, as booked on the order.
+      required:
+        - type
+      properties:
+        type:
+          $ref: '#/components/schemas/GeneralLedgerAllocationType'
+        value:
+          type: number
+          description: For `Percentage`, the percentage of the order item amount allocated to this general ledger code, from 1 to 100; always present. For `FixedAmount` and `Remainder`, the amount booked to this general ledger code, signed like amountOrdered, which can be 0; absent only when no amount was recorded for the entry.
+          example: 25
+      example:
+        type: FixedAmount
+        value: 25
+    GeneralLedgerAllocationType:
+      title: GeneralLedgerAllocationType
+      enum:
+        - FixedAmount
+        - Percentage
+        - Remainder
+      type: string
+      description: The method used to allocate an order item amount to a general ledger code. `FixedAmount` is a fixed amount, `Percentage` is a percentage of the order item amount, and `Remainder` is what is left after the fixed amounts.
+      example: FixedAmount
     Group:
       title: Group
       description: Generic sample name. Not a real model used by any Cvent service.
@@ -41612,7 +41639,7 @@ components:
         id:
           type: string
           format: uuid
-          description: Unique identifier of a guest.
+          description: Unique ID of a guest.
           example: 07c1cf32-a603-4736-8b77-749c3cee3107
     Guest1:
       description: Guest details.
@@ -41995,7 +42022,7 @@ components:
       type: object
       properties:
         attendee:
-          $ref: '#/components/schemas/Attendee3'
+          $ref: '#/components/schemas/Attendee4'
         hotelRequestDetails:
           description: List of all the hotel requests by attendee and its guest.
           type: array
@@ -42342,7 +42369,7 @@ components:
       type: object
       properties:
         attendee:
-          $ref: '#/components/schemas/Attendee3'
+          $ref: '#/components/schemas/Attendee4'
         reservationRequest:
           $ref: '#/components/schemas/HousingReservation'
         lastModified:
@@ -43062,7 +43089,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         attendee:
@@ -43532,7 +43559,7 @@ components:
         question:
           $ref: '#/components/schemas/UUID'
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         lead:
@@ -43555,7 +43582,7 @@ components:
           example: 04ca6ae2-0dc3-487b-953e-86d6abbdf7d3
           description: Lead qualification question ID.
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         type:
@@ -43618,7 +43645,7 @@ components:
       type: object
       properties:
         question:
-          $ref: '#/components/schemas/Question3'
+          $ref: '#/components/schemas/Question4'
         answers:
           type: array
           description: List of answers.
@@ -43716,7 +43743,7 @@ components:
           example: '?token=90c5f062-76ad-4ea4-aa53-00eb698d9262'
     live-stream:
       title: LiveStream
-      description: A webcast Live Stream.
+      description: Live stream details, including its status, session, and recording.
       type: object
       properties:
         id:
@@ -43739,7 +43766,7 @@ components:
         page:
           type: string
           description: A url of the page where live stream to be streamed.
-          example: https://cvent.zoom.aspx/j/7566652259
+          example: https://example.com/live
         recording:
           $ref: '#/components/schemas/LiveStreamRecording'
     LiveStreamRecording:
@@ -43775,7 +43802,7 @@ components:
       properties:
         id:
           type: string
-          description: An identifier for the current streaming session
+          description: The ID of the current streaming session.
           example: st-1A2b3c4D5e6F78ghij9Klmn
       description: Provides information about the livestream's current streaming session
     LiveStreamStatus:
@@ -45098,6 +45125,10 @@ components:
       type: object
       allOf:
         - $ref: '#/components/schemas/OptionalItem'
+    Message:
+      title: Message
+      description: The communication message.
+      type: object
     message-recipients-paginated-response:
       title: Paginated Channel Members Response
       description: The response matching the filter criteria for the list of channel members.
@@ -45130,7 +45161,7 @@ components:
           properties:
             id:
               type: string
-              description: Unique identifier for the attendee.
+              description: Attendee ID.
               example: 0a459133-1f5e-43b2-8694-7da9541b3f58
             active:
               type: boolean
@@ -45144,13 +45175,13 @@ components:
               nullable: true
         channel:
           type: object
-          description: The channel object
+          description: The channel that contains this member.
           required:
             - id
           properties:
             id:
               type: string
-              description: Identifier for the channel.
+              description: Channel ID.
               example: production_group_0cb93bab-32d2-4f82-b430-e1911f2348ac
     Meta:
       title: Meta
@@ -45655,7 +45686,7 @@ components:
           example: false
     order-details-paginated-response:
       title: OrderDetailsPaginatedResponse
-      description: The response from a request to list of orders. This includes the paging object as well.
+      description: The response to a request to list orders, including the paging object.
       required:
         - paging
         - data
@@ -45691,7 +45722,7 @@ components:
     order-item-response:
       title: OrderItem
       type: object
-      description: This is used to denote an item in the order
+      description: An order item with its product, quantity, amount, and discount details.
       allOf:
         - $ref: '#/components/schemas/Audit'
       properties:
@@ -45766,7 +45797,7 @@ components:
           example: false
     order-items-paginated-response:
       title: OrderItemsPaginatedResponse
-      description: The response from a request to list of order items. This includes the paging object as well.
+      description: The response to a request to list order items, including the paging object.
       required:
         - paging
         - data
@@ -45800,7 +45831,7 @@ components:
           type: string
           format: uuid
           example: cfb2f6d9-0ec9-467d-8a6e-da29e2b674af
-          description: A unique identifier for the order item.
+          description: A unique ID for the order item.
       required:
         - id
     OrderRef:
@@ -45812,7 +45843,7 @@ components:
           type: string
           format: uuid
           example: 04ca6ae2-0dc3-487b-953e-86d6abbdf7d3
-          description: The unique identifier of the order.
+          description: The unique ID of the order.
         type:
           $ref: '#/components/schemas/OrderType'
     OrderType:
@@ -46641,7 +46672,7 @@ components:
         - Offline Charge
         - Offline Refund
       type: string
-      description: "Denotes the type of payment made by an attendee. Authorization: Online payment that has been approved by the cardholder's bank but has not been executed. Online Charge: Online payment recieved in Cvent. Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a payment made to the attendee's order electronically in another system of record, or paid in physical currency. Offline Refund: The transaction is a refund issued to the attendee electronically in another system of record, or paid in physical currency."
+      description: "Denotes the type of payment made by an attendee. Authorization: Online payment that has been approved by the cardholder's bank but has not been executed. Online Charge: Online payment received in Cvent. Online Refund: Online refund to attendee processed in Cvent. Offline Charge: The transaction is a payment made to the attendee's order electronically in another system of record, or paid in physical currency. Offline Refund: The transaction is a refund issued to the attendee electronically in another system of record, or paid in physical currency."
       example: Online Refund
     PaymentType1:
       title: PaymentType
@@ -47098,7 +47129,7 @@ components:
       example: 00ad83olslLwIeKcW1m8
     player:
       title: Player
-      description: A Webcast player details.
+      description: Playback data for a webcast, including its video URL, stream, region, and schedule.
       type: object
       allOf:
         - $ref: '#/components/schemas/Audit'
@@ -47114,7 +47145,7 @@ components:
           type: string
           description: URL to play video
           format: uri
-          example: https://80a8541ebf4d.us-east-1.playback.live-video.net/api/video/v1/us-east-1.572724207364.channel.L7FiQgC4MUt6.m3u8
+          example: https://example.com/video/stream.m3u8
         password:
           type: string
           description: Password to access the video.
@@ -47866,6 +47897,12 @@ components:
           example: P230810-G7T9DR
         status:
           $ref: '#/components/schemas/ProposalStatus'
+        source:
+          type: string
+          allOf:
+            - $ref: '#/components/schemas/ProposalSource'
+          readOnly: true
+          description: The system the proposal originated from. Set by the service and not accepted on input.
         version:
           type: integer
           description: The version number associated with the proposal.
@@ -47890,7 +47927,17 @@ components:
         - id
         - proposalCode
         - status
+        - source
         - version
+    ProposalSource:
+      type: string
+      title: ProposalSource
+      description: 'The system the proposal originated from. `CVENT`: Created in Cvent. `DELPHI`: Imported from an Amadeus Delphi booking.'
+      enum:
+        - CVENT
+        - DELPHI
+      default: CVENT
+      example: CVENT
     ProposalStatus:
       type: string
       title: ProposalStatus
@@ -48117,34 +48164,34 @@ components:
           items:
             $ref: '#/components/schemas/question'
           description: Collection of Questions.
-    question.json:
+    Question1:
       title: Question
-      description: Question details
+      description: A question that an attendee asked in a session.
       required:
         - id
       properties:
         id:
           type: string
-          description: The question ID.
+          description: The ID of the question.
           format: uuid
           example: 2385098a-ab4e-4e06-b3b7-487cad288587
         text:
           type: string
-          description: The question text.
-          example: Sample question?
+          description: The text of the question.
+          example: Will the slides be available after the session?
         status:
           type: string
           description: The status of the question.
           example: approved
         anonymous:
           type: boolean
-          description: Whether question is asked anonymously.
+          description: If true, the attendee asked the question anonymously.
           example: true
         answer:
           type: string
-          description: The answer text.
-          example: Sample answer.
-    Question2:
+          description: The text of the answer.
+          example: Yes. We will email the slides to all attendees.
+    Question3:
       title: Question
       description: A survey question.
       type: object
@@ -48155,7 +48202,7 @@ components:
           $ref: '#/components/schemas/UUID'
         chapter:
           $ref: '#/components/schemas/UUID'
-    Question3:
+    Question4:
       title: Question
       type: object
       description: The question that was answered.
@@ -48390,7 +48437,7 @@ components:
       type: object
       properties:
         question:
-          $ref: '#/components/schemas/Question3'
+          $ref: '#/components/schemas/Question4'
         answers:
           type: array
           description: List of answers.
@@ -48439,7 +48486,7 @@ components:
         data:
           type: array
           items:
-            $ref: '#/components/schemas/Question2'
+            $ref: '#/components/schemas/Question3'
           description: Collection of questions for surveys.
     questions-paginated-response1:
       title: Questions Paginated Response
@@ -49100,7 +49147,7 @@ components:
       description: A registration pack defining the registration type capacity allocations for an exhibitor at an event.
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         capacities:
@@ -49125,7 +49172,7 @@ components:
           example: 50f4f0df-0c2d-4e6b-8e68-e1413b6917f5
           description: Registration pack ID.
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         capacities:
@@ -49806,7 +49853,7 @@ components:
         - $ref: '#/components/schemas/RespondentCommon'
       properties:
         event:
-          $ref: '#/components/schemas/Event5'
+          $ref: '#/components/schemas/Event6'
         contact:
           $ref: '#/components/schemas/UUID'
         attendee:
@@ -51574,7 +51621,7 @@ components:
               description: Attendee ID
           description: The attendee with points in this engagement score.
         event:
-          $ref: '#/components/schemas/event.json1'
+          $ref: '#/components/schemas/event.json'
         points:
           type: integer
           default: 0
@@ -51757,7 +51804,7 @@ components:
       type: object
       properties:
         event:
-          $ref: '#/components/schemas/event.json2'
+          $ref: '#/components/schemas/event.json1'
         email:
           $ref: '#/components/schemas/email.json'
         resendToPreviousRecipients:
@@ -51830,7 +51877,7 @@ components:
         - attendeeResponse
       properties:
         event:
-          $ref: '#/components/schemas/event.json2'
+          $ref: '#/components/schemas/event.json1'
         email:
           $ref: '#/components/schemas/email.json'
         resendToPreviousRecipients:
@@ -52168,15 +52215,15 @@ components:
           items:
             $ref: '#/components/schemas/session-location'
           description: Collection of session locations.
-    session-qa-action-type.json:
+    session-qa-action-type:
       type: string
       description: |-
-        The user action that just occurred.
-         `question.asked` - A question was asked.
-         `question.upvoted` - A question was upvoted.
-         `question.statusUpdated` - The status of a question was updated.
-         `question.answered` - Either question was answered or the earlier provided answer was updated.
-         `answer.deleted` - An answer was deleted.
+        The action that the attendee performed on the question.
+         `question.asked`: The attendee asked a question.
+         `question.upvoted`: The attendee upvoted a question.
+         `question.statusUpdated`: The status of a question changed.
+         `question.answered`: A question got an answer, or its answer changed.
+         `answer.deleted`: An answer was deleted.
       enum:
         - question.asked
         - question.upvoted
@@ -52585,6 +52632,22 @@ components:
       properties:
         poll:
           $ref: '#/components/schemas/PollResponse'
+    SessionQaMessage:
+      title: SessionQaMessage
+      description: A session question and answer (Q&A) message in the communication log.
+      allOf:
+        - $ref: '#/components/schemas/Message'
+      required:
+        - actionType
+        - attendee
+        - question
+      properties:
+        actionType:
+          $ref: '#/components/schemas/session-qa-action-type'
+        attendee:
+          $ref: '#/components/schemas/Attendee1'
+        question:
+          $ref: '#/components/schemas/Question1'
     SessionQuestionActivity:
       type: object
       title: session.questionActivity
@@ -52838,7 +52901,7 @@ components:
         proposalDateType:
           $ref: '#/components/schemas/DateType1'
         sleepingRoomType:
-          $ref: '#/components/schemas/SleepingRoomType1'
+          $ref: '#/components/schemas/SleepingRoomType'
         date:
           type: string
           format: date
@@ -52884,16 +52947,17 @@ components:
           type: integer
           description: The number of sleeping rooms for staff.
           example: 10
-    SleepingRoomType1:
+    SleepingRoomType:
       type: string
       title: SleepingRoomType
       description: Sleeping room type
       enum:
         - ANY
-        - SINGLE
         - DOUBLE
-        - SUITE
+        - SINGLE
         - STAFF
+        - SUITE
+        - VARIOUS
     SocialMediaLinks:
       title: SocialMediaLinks
       type: object
@@ -53355,7 +53419,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         name:
           type: string
           description: Name of the sponsorship level.
@@ -54773,7 +54837,7 @@ components:
           type: array
           uniqueItems: true
           items:
-            $ref: '#/components/schemas/Event5'
+            $ref: '#/components/schemas/Event6'
           description: List of events with which this survey is linked.
     SurveyAttempt:
       title: Survey Attempt
@@ -55383,12 +55447,12 @@ components:
         id:
           readOnly: true
           type: string
-          description: A unique id representing the transaction.
+          description: A unique ID representing the transaction.
           example: 18549806a69f4727a315f2199a08d8b6
         processorTransactionId:
           readOnly: true
           type: string
-          description: This denotes the online processor transaction Id for transactions.
+          description: This denotes the online processor transaction ID for transactions.
           maxLength: 60
           example: ch_3Lrr4TBhiDV0mZz50nZpGx4a
         event:
@@ -55455,12 +55519,12 @@ components:
           type: string
           format: date-time
           example: '2024-01-01T12:00:00.000Z'
-          description: The expiration date of the attendee's credit card.
+          description: The expiration date of the attendee's credit card in ISO 8601 date-time format.
         billingAddress:
           $ref: '#/components/schemas/BillingAddress'
     transaction-details-paginated-response:
       title: TransactionDetailsPaginatedResponse
-      description: The response from a request to list of transactions. This includes the paging object as well.
+      description: The response to a request to list transactions, including the paging object.
       required:
         - paging
         - data
@@ -55476,13 +55540,13 @@ components:
     transaction-item-account-response:
       title: TransactionItem
       type: object
-      description: This is used to denote an item in the transaction.
+      description: A transaction allocation for an order item, with its amount and currency.
       allOf:
         - $ref: '#/components/schemas/Audit'
       properties:
         id:
           type: string
-          description: A unique identifier for the transaction item. This is a composite ID made up of the transaction ID and the orderItem ID.
+          description: A unique ID for the transaction item. This is a composite ID made up of the transaction ID and the order item ID.
           example: 9a8b7c6d-e5f4-3210-bacd-3456789012de::7f3e2a1b-c4d5-6789-efab-2345678901bc
         transaction:
           $ref: '#/components/schemas/TransactionId'
@@ -55510,7 +55574,7 @@ components:
     transaction-item-response:
       title: TransactionItem
       type: object
-      description: This is used to denote an item in the transaction.
+      description: An order item and its allocated amount in a transaction.
       allOf:
         - $ref: '#/components/schemas/Audit'
       properties:
@@ -55518,10 +55582,10 @@ components:
           type: string
           format: uuid
           example: 9455d69e-fb6e-4ce8-9414-5587c90fd557
-          description: An identifier for the transaction. This is shared across all items in the transaction and is not unique. If a unique ID is required, use `uniqueId` instead.
+          description: An ID for the transaction. This is shared across all items in the transaction and is not unique. If a unique ID is required, use `uniqueId` instead.
         uniqueId:
           type: string
-          description: A unique identifier for the transaction item.
+          description: A unique ID for the transaction item.
           example: 9a8b7c6d-e5f4-3210-bacd-3456789012de::7f3e2a1b-c4d5-6789-efab-2345678901bc
         transaction:
           $ref: '#/components/schemas/TransactionId'
@@ -55563,7 +55627,7 @@ components:
           description: Collection of transaction items.
     transaction-items-paginated-response:
       title: TransactionDetailsPaginatedResponse
-      description: The response from a request to list of transactions. This includes the paging object as well.
+      description: The response to a request to list transaction items, including the paging object.
       required:
         - paging
         - data
@@ -55575,17 +55639,17 @@ components:
           type: array
           items:
             $ref: '#/components/schemas/transaction-item-response'
-          description: Collection of transaction details.
+          description: Collection of transaction items.
     TransactionId:
       title: TransactionId
       type: object
-      description: This is used to denote the id and merchant/processor transaction id for transaction items.
+      description: The transaction ID and processor transaction ID associated with a transaction item.
       properties:
         id:
           $ref: '#/components/schemas/uuid-property'
         processorTransactionId:
           type: string
-          description: This denotes the online processor transaction Id for transactions.
+          description: This denotes the online processor transaction ID for transactions.
           maxLength: 60
           example: ch_3Lrr4TBhiDV0mZz50nZpGx4a
       required:
@@ -55598,13 +55662,13 @@ components:
     TransactionItemCreate:
       title: TransactionItemCreate
       type: object
-      description: The item in the created transaction.
+      description: A product and amount to include in a transaction.
       properties:
         product:
           $ref: '#/components/schemas/ProductOrderItem'
         amount:
           type: number
-          description: Amount of the overall transaction you're allotting to the specified product. This amount is in the same currency used by the event.
+          description: Amount of the transaction allocated to the specified product, in the event's currency.
           example: 15.25
     TransactionReconciliation:
       title: Transaction Reconciliation
@@ -59562,6 +59626,8 @@ components:
         - 606
         - 607
         - 608
+        - 609
+        - 610
       type: integer
       example: 601
     VideoErrors:
@@ -59936,7 +60002,7 @@ components:
           description: Collection of vouchers.
     webcast:
       title: Webcast
-      description: A webcast
+      description: Webcast details for an event, including the provider, status, and player type.
       type: object
       allOf:
         - $ref: '#/components/schemas/Audit'
@@ -59980,7 +60046,7 @@ components:
           example: false
         sourceId:
           type: string
-          description: Source Id of the webcast provider
+          description: Source ID of the webcast provider.
           maxLength: 50
           example: kBBBAAcccdddd8U==
         title:
@@ -59990,7 +60056,7 @@ components:
           example: Webinar Connect Event
         meetingId:
           type: string
-          description: Id of meeting within a webcast.
+          description: ID of the meeting within a webcast.
           maxLength: 300
           example: 123ERt
         _links:
@@ -60008,12 +60074,12 @@ components:
             id:
               type: string
               format: uuid
-              description: The unique identifier of the video.
+              description: The unique video ID.
               example: 35b43fce-e87f-4a52-8685-2ba09fb53f53
               readOnly: true
     webcast-links:
       title: WebcastLinks
-      description: webcast link references
+      description: The join, speaker, host, and recording links associated with a webcast.
       type: object
       properties:
         join:
@@ -60048,7 +60114,7 @@ components:
           type: string
           description: A url to the webcast.
           maxLength: 2000
-          example: https://cvent.zoom.us/j/7566652259
+          example: https://example.com/webcast/123
         code:
           type: string
           description: Access code of webcast link.
@@ -60068,7 +60134,7 @@ components:
           type: string
           description: A url to the webcast.
           maxLength: 2000
-          example: https://cvent.zoom.us/j/7566652259
+          example: https://example.com/webcast/123
         code:
           type: string
           description: Access code of webcast link.
@@ -60125,7 +60191,7 @@ components:
         - $ref: '#/components/schemas/Audit'
       properties:
         event:
-          $ref: '#/components/schemas/Event4'
+          $ref: '#/components/schemas/Event5'
         exhibitor:
           $ref: '#/components/schemas/Exhibitor'
         name:
@@ -60852,12 +60918,10 @@ tags:
       The token can be used in place of the actual credit card data when making API calls, providing an extra layer of security.
   - name: Compliance
     description: |
-      These API's provide compliance support for regulated industries.
-
-      **Communication Compliance** lets you view communication activities across your account for archival or analysis.
-
-      Various written forms of communication are captured. This includes: emails, SMS, session chats, exhibitor chats,
-      text discussions, 1:1 attendee messaging, group messaging, or push notifications.
+      Compliance features support regulated industries. Communication compliance records the written communication
+      across your account in the communication log for archival or analysis. The communication log holds emails, SMS messages,
+      session chats, exhibitor chats, text discussions, 1:1 attendee messages, group messages, and push notifications.
+      Use these APIs to list the communication log messages and to manage the communication compliance configuration.
   - name: Contacts
     description: A contact is a record in your account’s address book that represents an individual. The data stored within these records includes personal information, group memberships, and historical data on event attendance.  Contact APIs will allow you to get contact information, track updates to contact information, and create contacts.
   - name: Custom Fields

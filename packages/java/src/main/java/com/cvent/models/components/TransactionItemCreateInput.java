@@ -17,7 +17,7 @@ import java.util.Optional;
 /**
  * TransactionItemCreateInput
  *
- * <p>The item in the created transaction.
+ * <p>A product and amount to include in a transaction.
  */
 public class TransactionItemCreateInput {
     /**
@@ -28,8 +28,7 @@ public class TransactionItemCreateInput {
     private ProductOrderItemInput product;
 
     /**
-     * Amount of the overall transaction you're allotting to the specified product. This amount is in the
-     * same currency used by the event.
+     * Amount of the transaction allocated to the specified product, in the event's currency.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("amount")
@@ -55,8 +54,7 @@ public class TransactionItemCreateInput {
     }
 
     /**
-     * Amount of the overall transaction you're allotting to the specified product. This amount is in the
-     * same currency used by the event.
+     * Amount of the transaction allocated to the specified product, in the event's currency.
      */
     public Optional<Double> amount() {
         return Optional.ofNullable(this.amount);
@@ -75,8 +73,7 @@ public class TransactionItemCreateInput {
     }
 
     /**
-     * Amount of the overall transaction you're allotting to the specified product. This amount is in the
-     * same currency used by the event.
+     * Amount of the transaction allocated to the specified product, in the event's currency.
      */
     public TransactionItemCreateInput withAmount(@Nullable Double amount) {
         this.amount = amount;
@@ -125,8 +122,7 @@ public class TransactionItemCreateInput {
         }
 
         /**
-         * Amount of the overall transaction you're allotting to the specified product. This amount is in the
-         * same currency used by the event.
+         * Amount of the transaction allocated to the specified product, in the event's currency.
          */
         public Builder amount(@Nullable Double amount) {
             this.amount = amount;

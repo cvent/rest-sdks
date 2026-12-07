@@ -15,7 +15,7 @@ namespace Cvent.SDK.Models.Components
     using System.Collections.Generic;
 
     /// <summary>
-    /// A single page of communication log messages.
+    /// A paginated list of communication log messages.
     /// </summary>
     public class CommunicationLogMessagePaginatedResponse
     {
@@ -23,12 +23,12 @@ namespace Cvent.SDK.Models.Components
         /// Represents pagination information for a collection of resources.
         /// </summary>
         [JsonProperty("paging")]
-        public PagingJson Paging { get; set; } = default!;
+        public Paging Paging { get; set; } = default!;
 
         /// <summary>
-        /// Collection of communication log messages.
+        /// The communication log messages on the current page.
         /// </summary>
         [JsonProperty("data")]
-        public List<CommunicationLogMessageJson> Data { get; set; } = default!;
+        public List<CommunicationLogMessage> Data { get; set; } = default!;
     }
 }

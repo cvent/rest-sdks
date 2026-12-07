@@ -498,7 +498,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Orders in event.
+        /// Gets a paginated list of Orders in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetOrdersRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -515,7 +515,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Order items in event.
+        /// Gets a paginated list of Order items in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetOrderItemsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -688,7 +688,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Transactions in event.
+        /// Gets a paginated list of Transactions in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetTransactionsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -704,11 +704,11 @@ namespace Cvent.SDK
         );
 
         /// <summary>
-        /// Create Transactions<br/>
+        /// Create Transaction<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Create offline transactions for an order in your event. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
+        /// Creates an offline transaction for an order in your event using the details provided in the request body. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
         /// </remarks>
         /// <param name="request">A <see cref="PostTransactionsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -728,7 +728,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Transaction items in event.
+        /// Gets a paginated list of Transaction items in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetTransactionItemsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -5571,7 +5571,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Orders in event.
+        /// Gets a paginated list of Orders in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetOrdersRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -5768,7 +5768,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Order items in event.
+        /// Gets a paginated list of Order items in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetOrderItemsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -7499,7 +7499,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Transactions in event.
+        /// Gets a paginated list of Transactions in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetTransactionsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -7694,11 +7694,11 @@ namespace Cvent.SDK
         }
 
         /// <summary>
-        /// Create Transactions<br/>
+        /// Create Transaction<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Create offline transactions for an order in your event. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
+        /// Creates an offline transaction for an order in your event using the details provided in the request body. Offline transactions can be any digital or physical transactions performed outside Cvent. Valid transaction types for this method include Offline Charge and Offline Refund.
         /// </remarks>
         /// <param name="request">A <see cref="PostTransactionsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -7871,7 +7871,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Gets a paginated list of Transaction items in event.
+        /// Gets a paginated list of Transaction items in the event.
         /// </remarks>
         /// <param name="request">A <see cref="GetTransactionItemsRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>

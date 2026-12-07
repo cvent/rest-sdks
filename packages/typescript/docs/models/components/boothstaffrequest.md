@@ -22,8 +22,8 @@ let value: BoothStaffRequest = {
 
 ## Fields
 
-| Field                                                          | Type                                                           | Required                                                       | Description                                                    |
-| -------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------- |
-| `attendee`                                                     | [components.Attendee12](../../models/components/attendee12.md) | :heavy_check_mark:                                             | Associated attendee.                                           |
-| `event`                                                        | [components.Event4](../../models/components/event4.md)         | :heavy_check_mark:                                             | Associated event.                                              |
-| `exhibitor`                                                    | [components.Exhibitor](../../models/components/exhibitor.md)   | :heavy_check_mark:                                             | Associated exhibitor.                                          |
+| Field                                                        | Type                                                         | Required                                                     | Description                                                  |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `attendee`                                                   | [components.Attendee2](../../models/components/attendee2.md) | :heavy_check_mark:                                           | Associated attendee.                                         |
+| `event`                                                      | [components.Event5](../../models/components/event5.md)       | :heavy_check_mark:                                           | Associated event.                                            |
+| `exhibitor`                                                  | [components.Exhibitor](../../models/components/exhibitor.md) | :heavy_check_mark:                                           | Associated exhibitor.                                        |

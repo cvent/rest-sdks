@@ -13,7 +13,7 @@ import {
   ContactLinks1$Outbound,
   ContactLinks1$outboundSchema,
 } from "./contactlinks1.js";
-import { Event4, Event4$Outbound, Event4$outboundSchema } from "./event4.js";
+import { Event5, Event5$Outbound, Event5$outboundSchema } from "./event5.js";
 import {
   SponsorshipLevel,
   SponsorshipLevel$Outbound,
@@ -27,7 +27,7 @@ export type ExhibitorRequest = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Name of the exhibitor. The recommended maximum length is 200 characters.
    */
@@ -108,7 +108,7 @@ export type ExhibitorRequest = {
 
 /** @internal */
 export type ExhibitorRequest$Outbound = {
-  event: Event4$Outbound;
+  event: Event5$Outbound;
   name: string;
   description?: string | undefined;
   code?: string | undefined;
@@ -136,7 +136,7 @@ export const ExhibitorRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   ExhibitorRequest
 > = z.object({
-  event: Event4$outboundSchema,
+  event: Event5$outboundSchema,
   name: z.string(),
   description: z.string().optional(),
   code: z.string().optional(),

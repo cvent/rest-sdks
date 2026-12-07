@@ -14,11 +14,11 @@ import java.util.Optional;
 /**
  * EmailMessage
  *
- * <p>An email message
+ * <p>An email message in the communication log.
  */
 public class EmailMessage {
     /**
-     * A link to a stored email message.
+     * The link to download the stored email message.
      */
     @JsonProperty("link")
     private String link;
@@ -29,7 +29,7 @@ public class EmailMessage {
     }
 
     /**
-     * A link to a stored email message.
+     * The link to download the stored email message.
      */
     public String link() {
         return this.link;
@@ -40,7 +40,7 @@ public class EmailMessage {
     }
 
     /**
-     * A link to a stored email message.
+     * The link to download the stored email message.
      */
     public EmailMessage withLink(@Nonnull String link) {
         this.link = Utils.checkNotNull(link, "link");
@@ -79,7 +79,7 @@ public class EmailMessage {
         }
 
         /**
-         * A link to a stored email message.
+         * The link to download the stored email message.
          */
         public Builder link(@Nonnull String link) {
             this.link = Utils.checkNotNull(link, "link");

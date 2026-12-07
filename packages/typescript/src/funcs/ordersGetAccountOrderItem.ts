@@ -30,7 +30,7 @@ import { Result } from "../types/fp.js";
  * Get Order Item
  *
  * @remarks
- * Gets a order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
+ * Gets an order item for a given orderItemId in the account. Newly created or updated order items may not be immediately reflected in the response.
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */

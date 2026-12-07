@@ -14,11 +14,11 @@ import java.util.Optional;
 /**
  * Channel
  *
- * <p>The channel object
+ * <p>The channel of the chat.
  */
 public class Channel {
     /**
-     * Identifier for the channel.
+     * The ID of the chat channel.
      */
     @JsonProperty("id")
     private String id;
@@ -29,7 +29,7 @@ public class Channel {
     }
 
     /**
-     * Identifier for the channel.
+     * The ID of the chat channel.
      */
     public String id() {
         return this.id;
@@ -40,7 +40,7 @@ public class Channel {
     }
 
     /**
-     * Identifier for the channel.
+     * The ID of the chat channel.
      */
     public Channel withId(@Nonnull String id) {
         this.id = Utils.checkNotNull(id, "id");
@@ -79,7 +79,7 @@ public class Channel {
         }
 
         /**
-         * Identifier for the channel.
+         * The ID of the chat channel.
          */
         public Builder id(@Nonnull String id) {
             this.id = Utils.checkNotNull(id, "id");

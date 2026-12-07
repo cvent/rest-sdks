@@ -37,6 +37,8 @@ import { Result } from "../types/fp.js";
  * For information on updating secure contact fields, see the description of
  * [PUT Contact](#operation/updateContactById).
  *
+ * A contact that has been obfuscated can't be updated. The request returns `409 Conflict`.
+ *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators
  */
 export function contactsPatchContactById(
@@ -155,7 +157,7 @@ async function $do(
 
   const doResult = await client._do(req, {
     context,
-    errorCodes: ["400", "401", "403", "404", "429", "4XX", "5XX"],
+    errorCodes: ["400", "401", "403", "404", "409", "429", "4XX", "5XX"],
     retryConfig: context.retryConfig,
     retryCodes: context.retryCodes,
   });
@@ -181,7 +183,10 @@ async function $do(
     | SDKValidationError
   >(
     M.json(200, components.Contact$inboundSchema),
-    M.jsonErr([400, 401, 403, 404, 429], errors.ErrorResponse12$inboundSchema),
+    M.jsonErr(
+      [400, 401, 403, 404, 409, 429],
+      errors.ErrorResponse12$inboundSchema,
+    ),
     M.fail("4XX"),
     M.fail("5XX"),
   )(response, req, { extraFields: responseFields });

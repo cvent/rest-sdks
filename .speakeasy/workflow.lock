@@ -2,8 +2,8 @@ speakeasyVersion: 1.752.0
 sources:
     Public:
         sourceNamespace: public
-        sourceRevisionDigest: sha256:6e069b59b9dec43ee0df3eb0ac169ce9475eddbd8d54c2d3df6fb8dc4daccc1a
-        sourceBlobDigest: sha256:1cd263535a9e753df96b5d24a29426905cc370458104084871c5f4c764879a4d
+        sourceRevisionDigest: sha256:0f60f9dc8198c1b53f2406aa7235314c8edc585c46bc69c4a1ef0caa24e3cf95
+        sourceBlobDigest: sha256:c9775fbfb8359edf0d3e11c4489c06d50f26303192a370e79df686400c7a11aa
         tags:
             - latest
             - ea
@@ -11,24 +11,24 @@ targets:
     public-csharp:
         source: Public
         sourceNamespace: public
-        sourceRevisionDigest: sha256:6e069b59b9dec43ee0df3eb0ac169ce9475eddbd8d54c2d3df6fb8dc4daccc1a
-        sourceBlobDigest: sha256:1cd263535a9e753df96b5d24a29426905cc370458104084871c5f4c764879a4d
+        sourceRevisionDigest: sha256:0f60f9dc8198c1b53f2406aa7235314c8edc585c46bc69c4a1ef0caa24e3cf95
+        sourceBlobDigest: sha256:c9775fbfb8359edf0d3e11c4489c06d50f26303192a370e79df686400c7a11aa
         codeSamplesNamespace: csharp
-        codeSamplesRevisionDigest: sha256:915f8a6823b99897adb9219e72d391601fca13234333d19ccf38bc25d61c166a
+        codeSamplesRevisionDigest: sha256:7c623de9973d0dbef0271acdb0df85143c9a8492d8277cabdf538e9da90cacc3
     public-java:
         source: Public
         sourceNamespace: public
-        sourceRevisionDigest: sha256:6e069b59b9dec43ee0df3eb0ac169ce9475eddbd8d54c2d3df6fb8dc4daccc1a
-        sourceBlobDigest: sha256:1cd263535a9e753df96b5d24a29426905cc370458104084871c5f4c764879a4d
+        sourceRevisionDigest: sha256:0f60f9dc8198c1b53f2406aa7235314c8edc585c46bc69c4a1ef0caa24e3cf95
+        sourceBlobDigest: sha256:c9775fbfb8359edf0d3e11c4489c06d50f26303192a370e79df686400c7a11aa
         codeSamplesNamespace: java
-        codeSamplesRevisionDigest: sha256:1b755c4c1c4bf1bd447a405e43532be51799f92e66f3427fce28a2a397a71916
+        codeSamplesRevisionDigest: sha256:af0bd6c1834c3d78f152191bbe7c9905f27e29f1732da89d0e4216ce1972e3ef
     public-typescript:
         source: Public
         sourceNamespace: public
-        sourceRevisionDigest: sha256:6e069b59b9dec43ee0df3eb0ac169ce9475eddbd8d54c2d3df6fb8dc4daccc1a
-        sourceBlobDigest: sha256:1cd263535a9e753df96b5d24a29426905cc370458104084871c5f4c764879a4d
+        sourceRevisionDigest: sha256:0f60f9dc8198c1b53f2406aa7235314c8edc585c46bc69c4a1ef0caa24e3cf95
+        sourceBlobDigest: sha256:c9775fbfb8359edf0d3e11c4489c06d50f26303192a370e79df686400c7a11aa
         codeSamplesNamespace: typescript
-        codeSamplesRevisionDigest: sha256:257b0f41c43b8cbfa7f63d160c715aacabfff3b5fedc8a2b2ff376e84b3f979f
+        codeSamplesRevisionDigest: sha256:c14a782c3e58f5050fd2fd9d084fbe1349e4fd30b8ead4ba26e9703b7f69d120
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: 1.752.0

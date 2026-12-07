@@ -57,20 +57,20 @@ let value: ListWebcastsResponse = {
         meetingId: "123ERt",
         links: {
           join: {
-            href: "https://cvent.zoom.us/j/7566652259",
+            href: "https://example.com/webcast/123",
             code: "1456ZS78",
           },
           speaker: {
-            href: "https://cvent.zoom.us/j/7566652259",
+            href: "https://example.com/webcast/123",
             code: "1456ZS78",
           },
           host: {
-            href: "https://cvent.zoom.us/j/7566652259",
+            href: "https://example.com/webcast/123",
             code: "1456ZS78",
             key: "abcd1234",
           },
           recording: {
-            href: "https://cvent.zoom.us/j/7566652259",
+            href: "https://example.com/webcast/123",
             code: "1456ZS78",
           },
         },

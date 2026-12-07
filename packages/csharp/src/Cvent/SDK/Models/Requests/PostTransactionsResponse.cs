@@ -19,7 +19,7 @@ namespace Cvent.SDK.Models.Requests
         public HTTPMetadata HttpMeta { get; set; } = default!;
 
         /// <summary>
-        /// Response of the create transaction request.
+        /// Successfully created an offline transaction.
         /// </summary>
         public CreateTransactionResponse? CreateTransactionResponse { get; set; }
     }

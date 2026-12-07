@@ -19,7 +19,7 @@ import java.util.Optional;
 /**
  * AttendeeLinkBulkResponseItem
  *
- * <p>This entity is used to represent a single item that is returned as part of a bulk request call.
+ * <p>A response item for one attendee link in a bulk request.
  */
 public class AttendeeLinkBulkResponseItem {
 

@@ -56,7 +56,7 @@ public class ExistingWeblink {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -102,7 +102,7 @@ public class ExistingWeblink {
             @JsonProperty("createdBy") @Nullable String createdBy,
             @JsonProperty("lastModified") @Nullable OffsetDateTime lastModified,
             @JsonProperty("lastModifiedBy") @Nullable String lastModifiedBy,
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("url") @Nonnull String url,
@@ -124,7 +124,7 @@ public class ExistingWeblink {
     }
 
     public ExistingWeblink(
-            @Nonnull Event4 event,
+            @Nonnull Event5 event,
             @Nonnull Exhibitor exhibitor,
             @Nonnull String name,
             @Nonnull String url,
@@ -163,7 +163,7 @@ public class ExistingWeblink {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -248,7 +248,7 @@ public class ExistingWeblink {
     /**
      * Associated event.
      */
-    public ExistingWeblink withEvent(@Nonnull Event4 event) {
+    public ExistingWeblink withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -368,7 +368,7 @@ public class ExistingWeblink {
 
         private String lastModifiedBy;
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -421,7 +421,7 @@ public class ExistingWeblink {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

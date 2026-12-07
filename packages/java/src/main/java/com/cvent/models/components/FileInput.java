@@ -27,7 +27,7 @@ public class FileInput {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -56,7 +56,7 @@ public class FileInput {
 
     @JsonCreator
     public FileInput(
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("displayName") @Nonnull String displayName,
             @JsonProperty("hidden") @Nullable Boolean hidden,
@@ -70,14 +70,14 @@ public class FileInput {
         this.order = order;
     }
 
-    public FileInput(@Nonnull Event4 event, @Nonnull Exhibitor exhibitor, @Nonnull String displayName, long order) {
+    public FileInput(@Nonnull Event5 event, @Nonnull Exhibitor exhibitor, @Nonnull String displayName, long order) {
         this(event, exhibitor, displayName, null, order);
     }
 
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -116,7 +116,7 @@ public class FileInput {
     /**
      * Associated event.
      */
-    public FileInput withEvent(@Nonnull Event4 event) {
+    public FileInput withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -193,7 +193,7 @@ public class FileInput {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -210,7 +210,7 @@ public class FileInput {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

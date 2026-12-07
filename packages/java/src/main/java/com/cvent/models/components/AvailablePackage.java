@@ -48,7 +48,7 @@ public class AvailablePackage {
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("roomType")
-    private SleepingRoomType1 roomType;
+    private SleepingRoomType roomType;
 
     /**
      * Package cost.
@@ -83,7 +83,7 @@ public class AvailablePackage {
             @JsonProperty("day") @Nullable Day day,
             @JsonProperty("packageType") @Nullable PackageType packageType,
             @JsonProperty("roomOccupancy") @Nullable RoomOccupancy roomOccupancy,
-            @JsonProperty("roomType") @Nullable SleepingRoomType1 roomType,
+            @JsonProperty("roomType") @Nullable SleepingRoomType roomType,
             @JsonProperty("rate") @Nullable Double rate,
             @JsonProperty("quantity") @Nullable Long quantity,
             @JsonProperty("includedCostItems") @Nullable List<CostItemType> includedCostItems,
@@ -126,7 +126,7 @@ public class AvailablePackage {
     /**
      * Sleeping room type
      */
-    public Optional<SleepingRoomType1> roomType() {
+    public Optional<SleepingRoomType> roomType() {
         return Optional.ofNullable(this.roomType);
     }
 
@@ -189,7 +189,7 @@ public class AvailablePackage {
     /**
      * Sleeping room type
      */
-    public AvailablePackage withRoomType(@Nullable SleepingRoomType1 roomType) {
+    public AvailablePackage withRoomType(@Nullable SleepingRoomType roomType) {
         this.roomType = roomType;
         return this;
     }
@@ -281,7 +281,7 @@ public class AvailablePackage {
 
         private RoomOccupancy roomOccupancy;
 
-        private SleepingRoomType1 roomType;
+        private SleepingRoomType roomType;
 
         private Double rate;
 
@@ -322,7 +322,7 @@ public class AvailablePackage {
         /**
          * Sleeping room type
          */
-        public Builder roomType(@Nullable SleepingRoomType1 roomType) {
+        public Builder roomType(@Nullable SleepingRoomType roomType) {
             this.roomType = roomType;
             return this;
         }

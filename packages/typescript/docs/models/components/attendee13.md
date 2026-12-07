@@ -1,6 +1,6 @@
 # Attendee13
 
-Attendee of the lead.
+The attendee who performed the action.
 
 ## Example Usage
 
@@ -8,7 +8,7 @@ Attendee of the lead.
 import { Attendee13 } from "@cvent/sdk/models/components";
 
 let value: Attendee13 = {
-  id: "04ca6ae2-0dc3-487b-953e-86d6abbdf7d3",
+  id: "d19fc2b6-caa9-447b-92d9-153dd5e95c03",
 };
 ```
 
@@ -16,4 +16,4 @@ let value: Attendee13 = {
 
 | Field                                | Type                                 | Required                             | Description                          | Example                              |
 | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ | ------------------------------------ |
-| `id`                                 | *string*                             | :heavy_minus_sign:                   | Attendee ID.                         | 04ca6ae2-0dc3-487b-953e-86d6abbdf7d3 |
+| `id`                                 | *string*                             | :heavy_check_mark:                   | The ID of the attendee.              | d19fc2b6-caa9-447b-92d9-153dd5e95c03 |

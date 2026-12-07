@@ -11,7 +11,7 @@ import {
   AdditionalChoice1$inboundSchema,
 } from "./additionalchoice1.js";
 import { BaseChoice, BaseChoice$inboundSchema } from "./basechoice.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import {
   ExhibitorAnswerFormat,
   ExhibitorAnswerFormat$inboundSchema,
@@ -48,7 +48,7 @@ export type ExistingExhibitorQuestion = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Text of the exhibitor question.
    */
@@ -112,7 +112,7 @@ export const ExistingExhibitorQuestion$inboundSchema: z.ZodType<
     new Date(v)
   ).optional(),
   lastModifiedBy: z.string().optional(),
-  event: Event4$inboundSchema,
+  event: Event5$inboundSchema,
   text: z.string(),
   code: z.string().optional(),
   type: ExhibitorQuestionType$inboundSchema,

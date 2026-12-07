@@ -68,7 +68,7 @@ namespace Cvent.SDK.Models.Components
         public string? Password { get; set; }
 
         /// <summary>
-        /// A webcast Live Stream.
+        /// Live stream details, including its status, session, and recording.
         /// </summary>
         [JsonProperty("stream")]
         public LiveStream? Stream { get; set; }

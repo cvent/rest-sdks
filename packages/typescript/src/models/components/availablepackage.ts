@@ -28,10 +28,10 @@ import {
   RoomOccupancy$outboundSchema,
 } from "./roomoccupancy.js";
 import {
-  SleepingRoomType1,
-  SleepingRoomType1$inboundSchema,
-  SleepingRoomType1$outboundSchema,
-} from "./sleepingroomtype1.js";
+  SleepingRoomType,
+  SleepingRoomType$inboundSchema,
+  SleepingRoomType$outboundSchema,
+} from "./sleepingroomtype.js";
 
 /**
  * The available package.
@@ -52,7 +52,7 @@ export type AvailablePackage = {
   /**
    * Sleeping room type
    */
-  roomType?: SleepingRoomType1 | undefined;
+  roomType?: SleepingRoomType | undefined;
   /**
    * Package cost.
    */
@@ -80,7 +80,7 @@ export const AvailablePackage$inboundSchema: z.ZodType<
   day: Day$inboundSchema.optional(),
   packageType: PackageType$inboundSchema.optional(),
   roomOccupancy: RoomOccupancy$inboundSchema.optional(),
-  roomType: SleepingRoomType1$inboundSchema.optional(),
+  roomType: SleepingRoomType$inboundSchema.optional(),
   rate: z.number().optional(),
   quantity: z.number().int().optional(),
   includedCostItems: z.array(CostItemType$inboundSchema).optional(),
@@ -107,7 +107,7 @@ export const AvailablePackage$outboundSchema: z.ZodType<
   day: Day$outboundSchema.optional(),
   packageType: PackageType$outboundSchema.optional(),
   roomOccupancy: RoomOccupancy$outboundSchema.optional(),
-  roomType: SleepingRoomType1$outboundSchema.optional(),
+  roomType: SleepingRoomType$outboundSchema.optional(),
   rate: z.number().optional(),
   quantity: z.number().int().optional(),
   includedCostItems: z.array(CostItemType$outboundSchema).optional(),

@@ -166,7 +166,7 @@ public class UpdateContactById {
                         try {
                             HttpResponse<InputStream> httpRes = client.send(r);
                             if (Utils.statusCodeMatches(
-                                    httpRes.statusCode(), "400", "401", "403", "404", "429", "4XX", "5XX")) {
+                                    httpRes.statusCode(), "400", "401", "403", "404", "409", "429", "4XX", "5XX")) {
                                 return onError(httpRes, null);
                             }
                             return httpRes;
@@ -197,7 +197,7 @@ public class UpdateContactById {
                     throw APIException.from("Unexpected content-type received: " + contentType, response);
                 }
             }
-            if (Utils.statusCodeMatches(response.statusCode(), "400", "401", "403", "404", "429")) {
+            if (Utils.statusCodeMatches(response.statusCode(), "400", "401", "403", "404", "409", "429")) {
                 if (Utils.contentTypeMatches(contentType, "application/json")) {
                     throw ErrorResponse12.from(response);
                 } else {
@@ -258,7 +258,8 @@ public class UpdateContactById {
                         if (err != null) {
                             return onError(null, err);
                         }
-                        if (Utils.statusCodeMatches(resp.statusCode(), "400", "401", "403", "404", "429", "4XX", "5XX")) {
+                        if (Utils.statusCodeMatches(
+                                resp.statusCode(), "400", "401", "403", "404", "409", "429", "4XX", "5XX")) {
                             return onError(resp, null);
                         }
                         return CompletableFuture.completedFuture(resp);
@@ -287,7 +288,7 @@ public class UpdateContactById {
                     return Utils.createAsyncApiError(response, "Unexpected content-type received: " + contentType);
                 }
             }
-            if (Utils.statusCodeMatches(response.statusCode(), "400", "401", "403", "404", "429")) {
+            if (Utils.statusCodeMatches(response.statusCode(), "400", "401", "403", "404", "409", "429")) {
                 if (Utils.contentTypeMatches(contentType, "application/json")) {
                     return ErrorResponse12.fromAsync(response).thenCompose(CompletableFuture::failedFuture);
                 } else {

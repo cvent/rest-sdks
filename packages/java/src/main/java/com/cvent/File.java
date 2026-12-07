@@ -49,12 +49,12 @@ public class File {
     }
 
     /**
-     * Upload a File
+     * Upload File
      *
-     * <p>Uploads a file and returns a unique ID to identify the file. The file must be less than 10MB. The
-     * file ID can be used with other APIs to associate the file with an entity.
+     * <p>Uploads a file and returns the file ID. The size of the file must be less than 10 MB. Use the file
+     * ID in other operations to associate the file with an entity.
      *
-     * <p>Unassociated files expire within 30 days.
+     * <p>A file without an association expires within 30 days.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -65,12 +65,12 @@ public class File {
     }
 
     /**
-     * Upload a File
+     * Upload File
      *
-     * <p>Uploads a file and returns a unique ID to identify the file. The file must be less than 10MB. The
-     * file ID can be used with other APIs to associate the file with an entity.
+     * <p>Uploads a file and returns the file ID. The size of the file must be less than 10 MB. Use the file
+     * ID in other operations to associate the file with an entity.
      *
-     * <p>Unassociated files expire within 30 days.
+     * <p>A file without an association expires within 30 days.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -82,12 +82,12 @@ public class File {
     }
 
     /**
-     * Upload a File
+     * Upload File
      *
-     * <p>Uploads a file and returns a unique ID to identify the file. The file must be less than 10MB. The
-     * file ID can be used with other APIs to associate the file with an entity.
+     * <p>Uploads a file and returns the file ID. The size of the file must be less than 10 MB. Use the file
+     * ID in other operations to associate the file with an entity.
      *
-     * <p>Unassociated files expire within 30 days.
+     * <p>A file without an association expires within 30 days.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -105,7 +105,7 @@ public class File {
     /**
      * Get File Location
      *
-     * <p>Returns the file upload location for the specified file ID.
+     * <p>Retrieves the location of a file.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -118,7 +118,7 @@ public class File {
     /**
      * Get File Location
      *
-     * <p>Returns the file upload location for the specified file ID.
+     * <p>Retrieves the location of a file.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *
@@ -133,7 +133,7 @@ public class File {
     /**
      * Get File Location
      *
-     * <p>Returns the file upload location for the specified file ID.
+     * <p>Retrieves the location of a file.
      *
      * <p><a href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</a>
      *

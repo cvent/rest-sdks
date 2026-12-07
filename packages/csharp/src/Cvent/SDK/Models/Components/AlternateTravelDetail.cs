@@ -47,7 +47,7 @@ namespace Cvent.SDK.Models.Components
         /// An attendee identified by an ID.
         /// </summary>
         [JsonProperty("attendee")]
-        public Attendee3? Attendee { get; set; }
+        public Attendee4? Attendee { get; set; }
 
         /// <summary>
         /// ID of the entity this alternate travel belongs to. For an event attendee, this field is contact ID. For guest, this field is guest ID.

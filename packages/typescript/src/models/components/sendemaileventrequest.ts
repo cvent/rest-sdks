@@ -9,10 +9,10 @@ import {
   EmailJson$outboundSchema,
 } from "./emailjson.js";
 import {
-  EventJson2,
-  EventJson2$Outbound,
-  EventJson2$outboundSchema,
-} from "./eventjson2.js";
+  EventJson1,
+  EventJson1$Outbound,
+  EventJson1$outboundSchema,
+} from "./eventjson1.js";
 
 /**
  * Request object to send an email to one or more event attendees.
@@ -21,7 +21,7 @@ export type SendEmailEventRequest = {
   /**
    * Details of the event.
    */
-  event: EventJson2;
+  event: EventJson1;
   /**
    * Details of an email to be send.
    */
@@ -38,7 +38,7 @@ export type SendEmailEventRequest = {
 
 /** @internal */
 export type SendEmailEventRequest$Outbound = {
-  event: EventJson2$Outbound;
+  event: EventJson1$Outbound;
   email: EmailJson$Outbound;
   resendToPreviousRecipients: boolean;
   attendees: Array<string>;
@@ -50,7 +50,7 @@ export const SendEmailEventRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   SendEmailEventRequest
 > = z.object({
-  event: EventJson2$outboundSchema,
+  event: EventJson1$outboundSchema,
   email: EmailJson$outboundSchema,
   resendToPreviousRecipients: z.boolean(),
   attendees: z.array(z.string()),

@@ -16,7 +16,7 @@ import {
 import { TransactionId, TransactionId$inboundSchema } from "./transactionid.js";
 
 /**
- * This is used to denote an item in the transaction.
+ * An order item and its allocated amount in a transaction.
  */
 export type TransactionItemResponse = {
   /**
@@ -36,15 +36,15 @@ export type TransactionItemResponse = {
    */
   lastModifiedBy?: string | undefined;
   /**
-   * An identifier for the transaction. This is shared across all items in the transaction and is not unique. If a unique ID is required, use `uniqueId` instead.
+   * An ID for the transaction. This is shared across all items in the transaction and is not unique. If a unique ID is required, use `uniqueId` instead.
    */
   id?: string | undefined;
   /**
-   * A unique identifier for the transaction item.
+   * A unique ID for the transaction item.
    */
   uniqueId?: string | undefined;
   /**
-   * This is used to denote the id and merchant/processor transaction id for transaction items.
+   * The transaction ID and processor transaction ID associated with a transaction item.
    */
   transaction?: TransactionId | undefined;
   /**

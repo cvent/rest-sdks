@@ -13,12 +13,12 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// Represents a link to the associated file resource.
+    /// Link to the associated file.
     /// </summary>
     public class FileLink
     {
         /// <summary>
-        /// A full URL referencing the file.
+        /// Full URL of the file.
         /// </summary>
         [JsonProperty("href")]
         public string Href { get; set; } = default!;

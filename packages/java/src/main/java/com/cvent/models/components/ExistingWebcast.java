@@ -152,7 +152,7 @@ public class ExistingWebcast {
     private Boolean onDemandVideo;
 
     /**
-     * Source Id of the webcast provider
+     * Source ID of the webcast provider.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("sourceId")
@@ -166,14 +166,14 @@ public class ExistingWebcast {
     private String title;
 
     /**
-     * Id of meeting within a webcast.
+     * ID of the meeting within a webcast.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("meetingId")
     private String meetingId;
 
     /**
-     * webcast link references
+     * The join, speaker, host, and recording links associated with a webcast.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("_links")
@@ -413,7 +413,7 @@ public class ExistingWebcast {
     }
 
     /**
-     * Source Id of the webcast provider
+     * Source ID of the webcast provider.
      */
     public Optional<String> sourceId() {
         return Optional.ofNullable(this.sourceId);
@@ -427,14 +427,14 @@ public class ExistingWebcast {
     }
 
     /**
-     * Id of meeting within a webcast.
+     * ID of the meeting within a webcast.
      */
     public Optional<String> meetingId() {
         return Optional.ofNullable(this.meetingId);
     }
 
     /**
-     * webcast link references
+     * The join, speaker, host, and recording links associated with a webcast.
      */
     public Optional<WebcastLinks> links() {
         return Optional.ofNullable(this.links);
@@ -612,7 +612,7 @@ public class ExistingWebcast {
     }
 
     /**
-     * Source Id of the webcast provider
+     * Source ID of the webcast provider.
      */
     public ExistingWebcast withSourceId(@Nullable String sourceId) {
         this.sourceId = sourceId;
@@ -628,7 +628,7 @@ public class ExistingWebcast {
     }
 
     /**
-     * Id of meeting within a webcast.
+     * ID of the meeting within a webcast.
      */
     public ExistingWebcast withMeetingId(@Nullable String meetingId) {
         this.meetingId = meetingId;
@@ -636,7 +636,7 @@ public class ExistingWebcast {
     }
 
     /**
-     * webcast link references
+     * The join, speaker, host, and recording links associated with a webcast.
      */
     public ExistingWebcast withLinks(@Nullable WebcastLinks links) {
         this.links = links;
@@ -993,7 +993,7 @@ public class ExistingWebcast {
         }
 
         /**
-         * Source Id of the webcast provider
+         * Source ID of the webcast provider.
          */
         public Builder sourceId(@Nullable String sourceId) {
             this.sourceId = sourceId;
@@ -1009,7 +1009,7 @@ public class ExistingWebcast {
         }
 
         /**
-         * Id of meeting within a webcast.
+         * ID of the meeting within a webcast.
          */
         public Builder meetingId(@Nullable String meetingId) {
             this.meetingId = meetingId;
@@ -1017,7 +1017,7 @@ public class ExistingWebcast {
         }
 
         /**
-         * webcast link references
+         * The join, speaker, host, and recording links associated with a webcast.
          */
         public Builder links(@Nullable WebcastLinks links) {
             this.links = links;

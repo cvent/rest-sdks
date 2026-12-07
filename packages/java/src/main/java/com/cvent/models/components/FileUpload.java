@@ -14,12 +14,12 @@ import java.util.Optional;
 /**
  * FileUpload
  *
- * <p>File Upload Object
+ * <p>File to upload.
  */
 public class FileUpload {
     /**
-     * Allowed File Types: ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt,
-     * pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
+     * File to upload. The allowed file types are ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf,
+     * ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
      */
     @SpeakeasyMetadata("multipartForm:file,name=file")
     private FileUploadFile file;
@@ -34,8 +34,8 @@ public class FileUpload {
     }
 
     /**
-     * Allowed File Types: ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt,
-     * pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
+     * File to upload. The allowed file types are ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf,
+     * ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
      */
     public Optional<FileUploadFile> file() {
         return Optional.ofNullable(this.file);
@@ -46,8 +46,8 @@ public class FileUpload {
     }
 
     /**
-     * Allowed File Types: ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt,
-     * pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
+     * File to upload. The allowed file types are ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf,
+     * ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
      */
     public FileUpload withFile(@Nullable FileUploadFile file) {
         this.file = file;
@@ -86,8 +86,8 @@ public class FileUpload {
         }
 
         /**
-         * Allowed File Types: ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt,
-         * pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
+         * File to upload. The allowed file types are ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf,
+         * ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
          */
         public Builder file(@Nullable FileUploadFile file) {
             this.file = file;

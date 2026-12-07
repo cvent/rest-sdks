@@ -7,7 +7,7 @@ import { remap as remap$ } from "../../lib/primitives.js";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Event5, Event5$inboundSchema } from "./event5.js";
+import { Event6, Event6$inboundSchema } from "./event6.js";
 import { Link, Link$inboundSchema } from "./link.js";
 import {
   RespondedThrough,
@@ -128,7 +128,7 @@ export type EventSurveyRespondent = {
   /**
    * Detail object of an event which is associated to a survey.
    */
-  event?: Event5 | undefined;
+  event?: Event6 | undefined;
   /**
    * Associated attendee.
    */
@@ -284,7 +284,7 @@ export const EventSurveyRespondent$inboundSchema: z.ZodType<
   percentageScore: z.number().optional(),
   _links: z.lazy(() => EventSurveyRespondentLinks$inboundSchema).optional(),
   sourceId: z.string().optional(),
-  event: Event5$inboundSchema.optional(),
+  event: Event6$inboundSchema.optional(),
   attendee: z.lazy(() => EventSurveyRespondentAttendee$inboundSchema)
     .optional(),
   contact: z.lazy(() => EventSurveyRespondentContact$inboundSchema).optional(),

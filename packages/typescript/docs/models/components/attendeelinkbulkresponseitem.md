@@ -1,6 +1,6 @@
 # AttendeeLinkBulkResponseItem
 
-This entity is used to represent a single item that is returned as part of a bulk request call.
+A response item for one attendee link in a bulk request.
 
 ## Example Usage
 

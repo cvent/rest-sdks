@@ -29,6 +29,6 @@ namespace Cvent.SDK.Models.Components
         /// Collection of questions for surveys.
         /// </summary>
         [JsonProperty("data")]
-        public List<Question2> Data { get; set; } = default!;
+        public List<Question3> Data { get; set; } = default!;
     }
 }

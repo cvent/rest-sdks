@@ -12,7 +12,7 @@ import {
   AdditionalChoice1$inboundSchema,
 } from "./additionalchoice1.js";
 import { Choice1, Choice1$inboundSchema } from "./choice1.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import { Exhibitor, Exhibitor$inboundSchema } from "./exhibitor.js";
 
 /**
@@ -60,7 +60,7 @@ export type LeadQualificationQuestion = {
   /**
    * Associated event.
    */
-  event?: Event4 | undefined;
+  event?: Event5 | undefined;
   /**
    * Associated exhibitor.
    */
@@ -114,7 +114,7 @@ export const LeadQualificationQuestion$inboundSchema: z.ZodType<
   ).optional(),
   lastModifiedBy: z.string().optional(),
   id: z.string().optional(),
-  event: Event4$inboundSchema.optional(),
+  event: Event5$inboundSchema.optional(),
   exhibitor: Exhibitor$inboundSchema.optional(),
   type: LeadQualificationQuestionType$inboundSchema.optional(),
   code: z.string().optional(),

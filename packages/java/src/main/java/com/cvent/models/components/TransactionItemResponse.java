@@ -18,7 +18,7 @@ import java.util.Optional;
 /**
  * TransactionItemResponse
  *
- * <p>This is used to denote an item in the transaction.
+ * <p>An order item and its allocated amount in a transaction.
  */
 public class TransactionItemResponse {
     /**
@@ -50,22 +50,22 @@ public class TransactionItemResponse {
     private String lastModifiedBy;
 
     /**
-     * An identifier for the transaction. This is shared across all items in the transaction and is not
-     * unique. If a unique ID is required, use `uniqueId` instead.
+     * An ID for the transaction. This is shared across all items in the transaction and is not unique. If
+     * a unique ID is required, use `uniqueId` instead.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
     /**
-     * A unique identifier for the transaction item.
+     * A unique ID for the transaction item.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("uniqueId")
     private String uniqueId;
 
     /**
-     * This is used to denote the id and merchant/processor transaction id for transaction items.
+     * The transaction ID and processor transaction ID associated with a transaction item.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("transaction")
@@ -185,22 +185,22 @@ public class TransactionItemResponse {
     }
 
     /**
-     * An identifier for the transaction. This is shared across all items in the transaction and is not
-     * unique. If a unique ID is required, use `uniqueId` instead.
+     * An ID for the transaction. This is shared across all items in the transaction and is not unique. If
+     * a unique ID is required, use `uniqueId` instead.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
     }
 
     /**
-     * A unique identifier for the transaction item.
+     * A unique ID for the transaction item.
      */
     public Optional<String> uniqueId() {
         return Optional.ofNullable(this.uniqueId);
     }
 
     /**
-     * This is used to denote the id and merchant/processor transaction id for transaction items.
+     * The transaction ID and processor transaction ID associated with a transaction item.
      */
     public Optional<TransactionId> transaction() {
         return Optional.ofNullable(this.transaction);
@@ -292,8 +292,8 @@ public class TransactionItemResponse {
     }
 
     /**
-     * An identifier for the transaction. This is shared across all items in the transaction and is not
-     * unique. If a unique ID is required, use `uniqueId` instead.
+     * An ID for the transaction. This is shared across all items in the transaction and is not unique. If
+     * a unique ID is required, use `uniqueId` instead.
      */
     public TransactionItemResponse withId(@Nullable String id) {
         this.id = id;
@@ -301,7 +301,7 @@ public class TransactionItemResponse {
     }
 
     /**
-     * A unique identifier for the transaction item.
+     * A unique ID for the transaction item.
      */
     public TransactionItemResponse withUniqueId(@Nullable String uniqueId) {
         this.uniqueId = uniqueId;
@@ -309,7 +309,7 @@ public class TransactionItemResponse {
     }
 
     /**
-     * This is used to denote the id and merchant/processor transaction id for transaction items.
+     * The transaction ID and processor transaction ID associated with a transaction item.
      */
     public TransactionItemResponse withTransaction(@Nullable TransactionId transaction) {
         this.transaction = transaction;
@@ -518,8 +518,8 @@ public class TransactionItemResponse {
         }
 
         /**
-         * An identifier for the transaction. This is shared across all items in the transaction and is not
-         * unique. If a unique ID is required, use `uniqueId` instead.
+         * An ID for the transaction. This is shared across all items in the transaction and is not unique. If
+         * a unique ID is required, use `uniqueId` instead.
          */
         public Builder id(@Nullable String id) {
             this.id = id;
@@ -527,7 +527,7 @@ public class TransactionItemResponse {
         }
 
         /**
-         * A unique identifier for the transaction item.
+         * A unique ID for the transaction item.
          */
         public Builder uniqueId(@Nullable String uniqueId) {
             this.uniqueId = uniqueId;
@@ -535,7 +535,7 @@ public class TransactionItemResponse {
         }
 
         /**
-         * This is used to denote the id and merchant/processor transaction id for transaction items.
+         * The transaction ID and processor transaction ID associated with a transaction item.
          */
         public Builder transaction(@Nullable TransactionId transaction) {
             this.transaction = transaction;

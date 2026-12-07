@@ -30,15 +30,17 @@ export type GetCommunicationLogMessagesRequest = {
    */
   token?: string | undefined;
   /**
-   * A filter query string narrows search results results and supports the combination of logical and comparison operators.
+   * Use filter query parameters to limit results to data that matches your criteria. See
    *
    * @remarks
-   * The filter adheres to the pattern filter='field' comparisonType 'value'.
+   * [Filters](https://developers.cvent.com/docs/rest-api/reference/filters) for details.
    *
-   * There is one comparison type that can be used in filter expressions:
+   * The filter uses the pattern filter='field' comparisonType 'value'. No logical operators are supported.
+   *
+   * The filter supports one comparison type:
    * * equal: eq
    *
-   * The following fields are filterable:
+   * The filter supports these fields:
    * * type (eq)
    */
   filter?: string | undefined;

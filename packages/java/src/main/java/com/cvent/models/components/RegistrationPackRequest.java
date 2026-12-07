@@ -23,7 +23,7 @@ public class RegistrationPackRequest {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -39,7 +39,7 @@ public class RegistrationPackRequest {
 
     @JsonCreator
     public RegistrationPackRequest(
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("capacities") @Nonnull List<Capacity> capacities) {
         this.event = Optional.ofNullable(event).orElseThrow(() -> new IllegalArgumentException("event cannot be null"));
@@ -52,7 +52,7 @@ public class RegistrationPackRequest {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -77,7 +77,7 @@ public class RegistrationPackRequest {
     /**
      * Associated event.
      */
-    public RegistrationPackRequest withEvent(@Nonnull Event4 event) {
+    public RegistrationPackRequest withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -126,7 +126,7 @@ public class RegistrationPackRequest {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -139,7 +139,7 @@ public class RegistrationPackRequest {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

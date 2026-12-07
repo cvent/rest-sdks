@@ -34,7 +34,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Used to create a new webcast for a specific event.
+        /// Create a webcast for a specific event using the details you provide in the request body.
         /// </remarks>
         /// <param name="request">A <see cref="Webcast"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -108,7 +108,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Retrieve a single webcast details by ID.
+        /// Retrieves details for the webcast you specify by ID.
         /// </remarks>
         /// <param name="request">A <see cref="GetWebcastByIdRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -164,11 +164,11 @@ namespace Cvent.SDK
         );
 
         /// <summary>
-        /// Create Attendee Link<br/>
+        /// Create Attendee Links<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Create attendee links in bulk for a given webcast.
+        /// Create attendee links for the webcast you specify, using the details you provide in the request body.
         /// </remarks>
         /// <param name="request">A <see cref="CreateAttendeeLinksRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -184,7 +184,7 @@ namespace Cvent.SDK
         );
 
         /// <summary>
-        /// Update Attendee Link<br/>
+        /// Update Attendee Links<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
@@ -229,7 +229,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Delete attendee links for webcast.
+        /// Deletes the attendee link you specify for the webcast.
         /// </remarks>
         /// <param name="request">A <see cref="DeleteAttendeeLinkRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -266,7 +266,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Used to create a new webcast for a specific event.
+        /// Create a webcast for a specific event using the details you provide in the request body.
         /// </remarks>
         /// <param name="request">A <see cref="Webcast"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -1021,7 +1021,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Retrieve a single webcast details by ID.
+        /// Retrieves details for the webcast you specify by ID.
         /// </remarks>
         /// <param name="request">A <see cref="GetWebcastByIdRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -1506,11 +1506,11 @@ namespace Cvent.SDK
         }
 
         /// <summary>
-        /// Create Attendee Link<br/>
+        /// Create Attendee Links<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Create attendee links in bulk for a given webcast.
+        /// Create attendee links for the webcast you specify, using the details you provide in the request body.
         /// </remarks>
         /// <param name="request">A <see cref="CreateAttendeeLinksRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -1679,7 +1679,7 @@ namespace Cvent.SDK
         }
 
         /// <summary>
-        /// Update Attendee Link<br/>
+        /// Update Attendee Links<br/>
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
@@ -2056,7 +2056,7 @@ namespace Cvent.SDK
         /// <see href="#oauth2-auth-code-planner-admin">More about OAuth2 authorization code support for administrators</see>
         /// </summary>
         /// <remarks>
-        /// Delete attendee links for webcast.
+        /// Deletes the attendee link you specify for the webcast.
         /// </remarks>
         /// <param name="request">A <see cref="DeleteAttendeeLinkRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>

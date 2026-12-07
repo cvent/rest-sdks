@@ -14,7 +14,7 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// An existing attendee link.
+    /// An existing attendee link with an ID.
     /// </summary>
     public class ExistingAttendeeLinkInput
     {
@@ -43,7 +43,7 @@ namespace Cvent.SDK.Models.Components
         public Uuid Attendee { get; set; } = default!;
 
         /// <summary>
-        /// Source Id of the webcast provider.
+        /// Source ID of the webcast provider.
         /// </summary>
         [JsonProperty("sourceId")]
         public string? SourceId { get; set; }

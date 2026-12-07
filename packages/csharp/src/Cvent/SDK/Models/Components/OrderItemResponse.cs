@@ -16,7 +16,7 @@ namespace Cvent.SDK.Models.Components
     using System.Collections.Generic;
 
     /// <summary>
-    /// This is used to denote an item in the order.
+    /// An order item with its product, quantity, amount, and discount details.
     /// </summary>
     public class OrderItemResponse
     {

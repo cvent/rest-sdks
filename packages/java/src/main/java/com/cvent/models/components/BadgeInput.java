@@ -39,21 +39,21 @@ public class BadgeInput {
      * Associated attendee.
      */
     @JsonProperty("attendee")
-    private Attendee12 attendee;
+    private Attendee2 attendee;
 
     /**
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     @JsonCreator
     public BadgeInput(
             @JsonProperty("id") @Nonnull String id,
             @JsonProperty("status") @Nonnull BadgeStatus status,
             @JsonProperty("type") @Nonnull BadgeType type,
-            @JsonProperty("attendee") @Nonnull Attendee12 attendee,
-            @JsonProperty("event") @Nonnull Event4 event) {
+            @JsonProperty("attendee") @Nonnull Attendee2 attendee,
+            @JsonProperty("event") @Nonnull Event5 event) {
         this.id = Optional.ofNullable(id).orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
         this.status =
                 Optional.ofNullable(status).orElseThrow(() -> new IllegalArgumentException("status cannot be null"));
@@ -87,14 +87,14 @@ public class BadgeInput {
     /**
      * Associated attendee.
      */
-    public Attendee12 attendee() {
+    public Attendee2 attendee() {
         return this.attendee;
     }
 
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -129,7 +129,7 @@ public class BadgeInput {
     /**
      * Associated attendee.
      */
-    public BadgeInput withAttendee(@Nonnull Attendee12 attendee) {
+    public BadgeInput withAttendee(@Nonnull Attendee2 attendee) {
         this.attendee = Utils.checkNotNull(attendee, "attendee");
         return this;
     }
@@ -137,7 +137,7 @@ public class BadgeInput {
     /**
      * Associated event.
      */
-    public BadgeInput withEvent(@Nonnull Event4 event) {
+    public BadgeInput withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -178,9 +178,9 @@ public class BadgeInput {
 
         private BadgeType type;
 
-        private Attendee12 attendee;
+        private Attendee2 attendee;
 
-        private Event4 event;
+        private Event5 event;
 
         private Builder() {
             // force use of static builder() method
@@ -213,7 +213,7 @@ public class BadgeInput {
         /**
          * Associated attendee.
          */
-        public Builder attendee(@Nonnull Attendee12 attendee) {
+        public Builder attendee(@Nonnull Attendee2 attendee) {
             this.attendee = Utils.checkNotNull(attendee, "attendee");
             return this;
         }
@@ -221,7 +221,7 @@ public class BadgeInput {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

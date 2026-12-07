@@ -17,7 +17,7 @@ import java.util.Optional;
 /**
  * TransactionId
  *
- * <p>This is used to denote the id and merchant/processor transaction id for transaction items.
+ * <p>The transaction ID and processor transaction ID associated with a transaction item.
  */
 public class TransactionId {
     /**
@@ -27,7 +27,7 @@ public class TransactionId {
     private String id;
 
     /**
-     * This denotes the online processor transaction Id for transactions.
+     * This denotes the online processor transaction ID for transactions.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("processorTransactionId")
@@ -53,7 +53,7 @@ public class TransactionId {
     }
 
     /**
-     * This denotes the online processor transaction Id for transactions.
+     * This denotes the online processor transaction ID for transactions.
      */
     public Optional<String> processorTransactionId() {
         return Optional.ofNullable(this.processorTransactionId);
@@ -72,7 +72,7 @@ public class TransactionId {
     }
 
     /**
-     * This denotes the online processor transaction Id for transactions.
+     * This denotes the online processor transaction ID for transactions.
      */
     public TransactionId withProcessorTransactionId(@Nullable String processorTransactionId) {
         this.processorTransactionId = processorTransactionId;
@@ -122,7 +122,7 @@ public class TransactionId {
         }
 
         /**
-         * This denotes the online processor transaction Id for transactions.
+         * This denotes the online processor transaction ID for transactions.
          */
         public Builder processorTransactionId(@Nullable String processorTransactionId) {
             this.processorTransactionId = processorTransactionId;

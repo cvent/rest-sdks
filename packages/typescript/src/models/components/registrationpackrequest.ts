@@ -8,7 +8,7 @@ import {
   Capacity$Outbound,
   Capacity$outboundSchema,
 } from "./capacity.js";
-import { Event4, Event4$Outbound, Event4$outboundSchema } from "./event4.js";
+import { Event5, Event5$Outbound, Event5$outboundSchema } from "./event5.js";
 import {
   Exhibitor,
   Exhibitor$Outbound,
@@ -22,7 +22,7 @@ export type RegistrationPackRequest = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Associated exhibitor.
    */
@@ -35,7 +35,7 @@ export type RegistrationPackRequest = {
 
 /** @internal */
 export type RegistrationPackRequest$Outbound = {
-  event: Event4$Outbound;
+  event: Event5$Outbound;
   exhibitor: Exhibitor$Outbound;
   capacities: Array<Capacity$Outbound>;
 };
@@ -46,7 +46,7 @@ export const RegistrationPackRequest$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   RegistrationPackRequest
 > = z.object({
-  event: Event4$outboundSchema,
+  event: Event5$outboundSchema,
   exhibitor: Exhibitor$outboundSchema,
   capacities: z.array(Capacity$outboundSchema),
 });

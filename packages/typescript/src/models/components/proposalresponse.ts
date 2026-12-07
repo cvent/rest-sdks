@@ -38,6 +38,18 @@ import {
 import { Transaction, Transaction$inboundSchema } from "./transaction.js";
 
 /**
+ * The system the proposal originated from. Set by the service and not accepted on input.
+ */
+export const ProposalSource = {
+  Cvent: "CVENT",
+  Delphi: "DELPHI",
+} as const;
+/**
+ * The system the proposal originated from. Set by the service and not accepted on input.
+ */
+export type ProposalSource = ClosedEnum<typeof ProposalSource>;
+
+/**
  * CancelledReason
  */
 export const CancelledReason = {
@@ -223,6 +235,10 @@ export type ProposalResponse = {
    */
   status: ProposalStatus;
   /**
+   * The system the proposal originated from. Set by the service and not accepted on input.
+   */
+  source: ProposalSource;
+  /**
    * The version number associated with the proposal.
    */
   version: number;
@@ -239,6 +255,11 @@ export type ProposalResponse = {
    */
   responseDetails?: string | undefined;
 };
+
+/** @internal */
+export const ProposalSource$inboundSchema: z.ZodNativeEnum<
+  typeof ProposalSource
+> = z.nativeEnum(ProposalSource);
 
 /** @internal */
 export const CancelledReason$inboundSchema: z.ZodNativeEnum<
@@ -307,6 +328,7 @@ export const ProposalResponse$inboundSchema: z.ZodType<
   id: z.string(),
   proposalCode: z.string(),
   status: ProposalStatus$inboundSchema.default("NOT_SENT"),
+  source: ProposalSource$inboundSchema.default("CVENT"),
   version: z.number().int(),
   lastSubmittedTime: z.string().datetime({ offset: true }).transform(v =>
     new Date(v)

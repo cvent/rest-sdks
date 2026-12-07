@@ -33,15 +33,15 @@ import {
 } from "../types/operations.js";
 
 /**
- * List Communication
+ * List Communication Messages
  *
  * @remarks
- * Gets a paginated list of communication log messages from your account. The filter in the request body is not required. If no filter
- * is provided then the API will return communication log messages of all types between the specified dates.
+ * Lists the communication log messages in your account between the dates that you specify. The filter in the
+ * body of the request is optional. Without a filter, the response includes the communication log messages of all types.
  *
- * Supported types are:
+ * The communication log holds these message types:
  *   * `email`
- *   * `chat` (session chats, exhibitor chats, text discussions, 1:1 messaging (attendees), group messaging (groups))
+ *   * `chat`: session chats, exhibitor chats, text discussions, 1:1 attendee messages, and group messages
  *   * `session_qa`
  *
  * @see {@link #oauth2-auth-code-planner-admin} - More about OAuth2 authorization code support for administrators

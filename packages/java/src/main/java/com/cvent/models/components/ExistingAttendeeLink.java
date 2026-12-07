@@ -18,7 +18,7 @@ import java.util.Optional;
 /**
  * ExistingAttendeeLink
  *
- * <p>An existing attendee link.
+ * <p>An existing attendee link with an ID.
  */
 public class ExistingAttendeeLink {
     /**
@@ -76,7 +76,7 @@ public class ExistingAttendeeLink {
     private Uuid attendee;
 
     /**
-     * Source Id of the webcast provider
+     * Source ID of the webcast provider.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("sourceId")
@@ -184,7 +184,7 @@ public class ExistingAttendeeLink {
     }
 
     /**
-     * Source Id of the webcast provider
+     * Source ID of the webcast provider.
      */
     public Optional<String> sourceId() {
         return Optional.ofNullable(this.sourceId);
@@ -273,7 +273,7 @@ public class ExistingAttendeeLink {
     }
 
     /**
-     * Source Id of the webcast provider
+     * Source ID of the webcast provider.
      */
     public ExistingAttendeeLink withSourceId(@Nullable String sourceId) {
         this.sourceId = sourceId;
@@ -456,7 +456,7 @@ public class ExistingAttendeeLink {
         }
 
         /**
-         * Source Id of the webcast provider
+         * Source ID of the webcast provider.
          */
         public Builder sourceId(@Nullable String sourceId) {
             this.sourceId = sourceId;

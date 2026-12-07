@@ -6,7 +6,7 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 
 /**
  * Sponsorship level with an ID.
@@ -31,7 +31,7 @@ export type ExistingSponsorshipLevel = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Name of the sponsorship level.
    */
@@ -59,7 +59,7 @@ export const ExistingSponsorshipLevel$inboundSchema: z.ZodType<
     new Date(v)
   ).optional(),
   lastModifiedBy: z.string().optional(),
-  event: Event4$inboundSchema,
+  event: Event5$inboundSchema,
   name: z.string(),
   id: z.string().optional(),
   rank: z.number().int().optional(),

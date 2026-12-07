@@ -7,7 +7,7 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import { AirRequest, AirRequest$inboundSchema } from "./airrequest.js";
-import { Attendee3, Attendee3$inboundSchema } from "./attendee3.js";
+import { Attendee4, Attendee4$inboundSchema } from "./attendee4.js";
 
 /**
  * Air request details for an attendee and any guest.
@@ -16,7 +16,7 @@ export type AirReservationDetail1 = {
   /**
    * An attendee identified by an ID.
    */
-  attendee?: Attendee3 | undefined;
+  attendee?: Attendee4 | undefined;
   /**
    * List of all air request by attendee and its guest.
    */
@@ -29,7 +29,7 @@ export const AirReservationDetail1$inboundSchema: z.ZodType<
   z.ZodTypeDef,
   unknown
 > = z.object({
-  attendee: Attendee3$inboundSchema.optional(),
+  attendee: Attendee4$inboundSchema.optional(),
   airRequestDetails: z.array(AirRequest$inboundSchema).optional(),
 });
 

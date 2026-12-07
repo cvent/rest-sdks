@@ -6,10 +6,10 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Attendee12, Attendee12$inboundSchema } from "./attendee12.js";
+import { Attendee2, Attendee2$inboundSchema } from "./attendee2.js";
 import { BadgeStatus, BadgeStatus$inboundSchema } from "./badgestatus.js";
 import { BadgeType, BadgeType$inboundSchema } from "./badgetype.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 
 /**
  * Badge of an attendee.
@@ -46,11 +46,11 @@ export type Badge = {
   /**
    * Associated attendee.
    */
-  attendee: Attendee12;
+  attendee: Attendee2;
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
 };
 
 /** @internal */
@@ -66,8 +66,8 @@ export const Badge$inboundSchema: z.ZodType<Badge, z.ZodTypeDef, unknown> = z
     id: z.string(),
     status: BadgeStatus$inboundSchema,
     type: BadgeType$inboundSchema,
-    attendee: Attendee12$inboundSchema,
-    event: Event4$inboundSchema,
+    attendee: Attendee2$inboundSchema,
+    event: Event5$inboundSchema,
   });
 
 export function badgeFromJSON(

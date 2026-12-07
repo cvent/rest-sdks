@@ -1,11 +1,11 @@
 # CommunicationLogMessagePaginatedResponse
 
-A single page of communication log messages
+A paginated list of communication log messages.
 
 
 ## Fields
 
-| Field                                                                                       | Type                                                                                        | Required                                                                                    | Description                                                                                 |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| `Paging`                                                                                    | [PagingJson](../../Models/Components/PagingJson.md)                                         | :heavy_check_mark:                                                                          | Represents pagination information for a collection of resources.                            |
-| `Data`                                                                                      | List<[CommunicationLogMessageJson](../../Models/Components/CommunicationLogMessageJson.md)> | :heavy_check_mark:                                                                          | Collection of communication log messages.                                                   |
+| Field                                                                               | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `Paging`                                                                            | [Paging](../../Models/Components/Paging.md)                                         | :heavy_check_mark:                                                                  | Represents pagination information for a collection of resources.                    |
+| `Data`                                                                              | List<[CommunicationLogMessage](../../Models/Components/CommunicationLogMessage.md)> | :heavy_check_mark:                                                                  | The communication log messages on the current page.                                 |

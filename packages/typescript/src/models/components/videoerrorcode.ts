@@ -18,6 +18,8 @@ export const VideoErrorCode = {
   SixHundredAndSix: 606,
   SixHundredAndSeven: 607,
   SixHundredAndEight: 608,
+  SixHundredAndNine: 609,
+  SixHundredAndTen: 610,
 } as const;
 /**
  * This is used to denote the error codes for a video entity.

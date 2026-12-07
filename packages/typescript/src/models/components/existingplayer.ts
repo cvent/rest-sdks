@@ -52,7 +52,7 @@ export type ExistingPlayer = {
    */
   password?: string | undefined;
   /**
-   * A webcast Live Stream.
+   * Live stream details, including its status, session, and recording.
    */
   stream?: LiveStream | undefined;
   /**

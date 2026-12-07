@@ -14,31 +14,31 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// A session question answer message.
+    /// A session question and answer (Q&amp;A) message in the communication log.
     /// </summary>
     public class SessionQaMessage
     {
         /// <summary>
-        /// The user action that just occurred.<br/>
-        ///  `question.asked` - A question was asked.<br/>
-        ///  `question.upvoted` - A question was upvoted.<br/>
-        ///  `question.statusUpdated` - The status of a question was updated.<br/>
-        ///  `question.answered` - Either question was answered or the earlier provided answer was updated.<br/>
-        ///  `answer.deleted` - An answer was deleted.
+        /// The action that the attendee performed on the question.<br/>
+        ///  `question.asked`: The attendee asked a question.<br/>
+        ///  `question.upvoted`: The attendee upvoted a question.<br/>
+        ///  `question.statusUpdated`: The status of a question changed.<br/>
+        ///  `question.answered`: A question got an answer, or its answer changed.<br/>
+        ///  `answer.deleted`: An answer was deleted.
         /// </summary>
         [JsonProperty("actionType")]
-        public SessionQaActionTypeJson ActionType { get; set; } = default!;
+        public SessionQaActionType ActionType { get; set; } = default!;
 
         /// <summary>
-        /// Attendee details.
+        /// The attendee who performed the action.
         /// </summary>
         [JsonProperty("attendee")]
-        public AttendeeJson Attendee { get; set; } = default!;
+        public Attendee13 Attendee { get; set; } = default!;
 
         /// <summary>
-        /// Question details.
+        /// A question that an attendee asked in a session.
         /// </summary>
         [JsonProperty("question")]
-        public QuestionJson Question { get; set; } = default!;
+        public Question1 Question { get; set; } = default!;
     }
 }

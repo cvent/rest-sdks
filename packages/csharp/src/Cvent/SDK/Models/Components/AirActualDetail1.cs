@@ -23,7 +23,7 @@ namespace Cvent.SDK.Models.Components
         /// An attendee identified by an ID.
         /// </summary>
         [JsonProperty("attendee")]
-        public Attendee3? Attendee { get; set; }
+        public Attendee4? Attendee { get; set; }
 
         /// <summary>
         /// List of air actual details for the attendee and its guest.

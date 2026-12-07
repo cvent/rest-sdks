@@ -27,7 +27,7 @@ public class Weblink {
      * Associated event.
      */
     @JsonProperty("event")
-    private Event4 event;
+    private Event5 event;
 
     /**
      * Associated exhibitor.
@@ -62,7 +62,7 @@ public class Weblink {
 
     @JsonCreator
     public Weblink(
-            @JsonProperty("event") @Nonnull Event4 event,
+            @JsonProperty("event") @Nonnull Event5 event,
             @JsonProperty("exhibitor") @Nonnull Exhibitor exhibitor,
             @JsonProperty("name") @Nonnull String name,
             @JsonProperty("url") @Nonnull String url,
@@ -78,7 +78,7 @@ public class Weblink {
     }
 
     public Weblink(
-            @Nonnull Event4 event,
+            @Nonnull Event5 event,
             @Nonnull Exhibitor exhibitor,
             @Nonnull String name,
             @Nonnull String url,
@@ -89,7 +89,7 @@ public class Weblink {
     /**
      * Associated event.
      */
-    public Event4 event() {
+    public Event5 event() {
         return this.event;
     }
 
@@ -135,7 +135,7 @@ public class Weblink {
     /**
      * Associated event.
      */
-    public Weblink withEvent(@Nonnull Event4 event) {
+    public Weblink withEvent(@Nonnull Event5 event) {
         this.event = Utils.checkNotNull(event, "event");
         return this;
     }
@@ -223,7 +223,7 @@ public class Weblink {
     @SuppressWarnings("UnusedReturnValue")
     public static final class Builder {
 
-        private Event4 event;
+        private Event5 event;
 
         private Exhibitor exhibitor;
 
@@ -242,7 +242,7 @@ public class Weblink {
         /**
          * Associated event.
          */
-        public Builder event(@Nonnull Event4 event) {
+        public Builder event(@Nonnull Event5 event) {
             this.event = Utils.checkNotNull(event, "event");
             return this;
         }

@@ -15,24 +15,24 @@ namespace Cvent.SDK.Models.Components
     using System;
 
     /// <summary>
-    /// File object that represents a file uploaded to the platform.
+    /// File that was uploaded to the platform.
     /// </summary>
     public class FileWithAudit
     {
         /// <summary>
-        /// Unique Id of a file.
+        /// File ID.
         /// </summary>
         [JsonProperty("id")]
         public string? Id { get; set; }
 
         /// <summary>
-        /// Full Name of the file.
+        /// Full name of the file.
         /// </summary>
         [JsonProperty("friendlyName")]
         public string? FriendlyName { get; set; }
 
         /// <summary>
-        /// Represents a link to the associated file resource.
+        /// Link to the associated file.
         /// </summary>
         [JsonProperty("path")]
         public FileLink? Path { get; set; }

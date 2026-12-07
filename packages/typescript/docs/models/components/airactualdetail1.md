@@ -65,5 +65,5 @@ let value: AirActualDetail1 = {
 
 | Field                                                          | Type                                                           | Required                                                       | Description                                                    |
 | -------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------- |
-| `attendee`                                                     | [components.Attendee3](../../models/components/attendee3.md)   | :heavy_minus_sign:                                             | An attendee identified by an ID.                               |
+| `attendee`                                                     | [components.Attendee4](../../models/components/attendee4.md)   | :heavy_minus_sign:                                             | An attendee identified by an ID.                               |
 | `airActualDetails`                                             | [components.AirActual](../../models/components/airactual.md)[] | :heavy_minus_sign:                                             | List of air actual details for the attendee and its guest.     |

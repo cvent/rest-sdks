@@ -1,6 +1,6 @@
 # BillingAddress
 
-Billing Address Details
+The billing address associated with a transaction.
 
 ## Example Usage
 

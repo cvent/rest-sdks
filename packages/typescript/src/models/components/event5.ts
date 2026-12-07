@@ -8,21 +8,37 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * Detail object of an event which is associated to a survey.
+ * Associated event.
  */
 export type Event5 = {
   /**
-   * Id of the associated event
+   * Event ID.
    */
-  id?: string | undefined;
+  id: string;
 };
 
 /** @internal */
 export const Event5$inboundSchema: z.ZodType<Event5, z.ZodTypeDef, unknown> = z
   .object({
-    id: z.string().optional(),
+    id: z.string(),
   });
+/** @internal */
+export type Event5$Outbound = {
+  id: string;
+};
 
+/** @internal */
+export const Event5$outboundSchema: z.ZodType<
+  Event5$Outbound,
+  z.ZodTypeDef,
+  Event5
+> = z.object({
+  id: z.string(),
+});
+
+export function event5ToJSON(event5: Event5): string {
+  return JSON.stringify(Event5$outboundSchema.parse(event5));
+}
 export function event5FromJSON(
   jsonString: string,
 ): SafeParseResult<Event5, SDKValidationError> {

@@ -24,3 +24,5 @@ VideoErrorCode value = VideoErrorCode.SIX_HUNDRED;
 | `SIX_HUNDRED_AND_SIX`   | 606                     |
 | `SIX_HUNDRED_AND_SEVEN` | 607                     |
 | `SIX_HUNDRED_AND_EIGHT` | 608                     |
+| `SIX_HUNDRED_AND_NINE`  | 609                     |
+| `SIX_HUNDRED_AND_TEN`   | 610                     |

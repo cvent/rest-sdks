@@ -5,10 +5,8 @@ package com.cvent.models.components;
 
 import com.cvent.utils.Utils;
 import com.fasterxml.jackson.annotation.JsonCreator;
-import com.fasterxml.jackson.annotation.JsonInclude;
-import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import jakarta.annotation.Nullable;
+import jakarta.annotation.Nonnull;
 import java.lang.Override;
 import java.lang.String;
 import java.util.Optional;
@@ -16,30 +14,25 @@ import java.util.Optional;
 /**
  * Event5
  *
- * <p>Detail object of an event which is associated to a survey.
+ * <p>Associated event.
  */
 public class Event5 {
     /**
-     * Id of the associated event
+     * Event ID.
      */
-    @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
     private String id;
 
     @JsonCreator
-    public Event5(@JsonProperty("id") @Nullable String id) {
-        this.id = id;
-    }
-
-    public Event5() {
-        this(null);
+    public Event5(@JsonProperty("id") @Nonnull String id) {
+        this.id = Optional.ofNullable(id).orElseThrow(() -> new IllegalArgumentException("id cannot be null"));
     }
 
     /**
-     * Id of the associated event
+     * Event ID.
      */
-    public Optional<String> id() {
-        return Optional.ofNullable(this.id);
+    public String id() {
+        return this.id;
     }
 
     public static Builder builder() {
@@ -47,10 +40,10 @@ public class Event5 {
     }
 
     /**
-     * Id of the associated event
+     * Event ID.
      */
-    public Event5 withId(@Nullable String id) {
-        this.id = id;
+    public Event5 withId(@Nonnull String id) {
+        this.id = Utils.checkNotNull(id, "id");
         return this;
     }
 
@@ -86,10 +79,10 @@ public class Event5 {
         }
 
         /**
-         * Id of the associated event
+         * Event ID.
          */
-        public Builder id(@Nullable String id) {
-            this.id = id;
+        public Builder id(@Nonnull String id) {
+            this.id = Utils.checkNotNull(id, "id");
             return this;
         }
 

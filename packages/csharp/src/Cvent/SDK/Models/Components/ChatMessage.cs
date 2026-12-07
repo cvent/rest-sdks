@@ -14,50 +14,50 @@ namespace Cvent.SDK.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// A chat message.
+    /// A chat message in the communication log.
     /// </summary>
     public class ChatMessage
     {
         /// <summary>
-        /// The user action that just occurred.
+        /// The action that the attendee performed in the chat.
         /// </summary>
         [JsonProperty("actionType")]
-        public ChatActionTypeJson ActionType { get; set; } = default!;
+        public ChatActionType ActionType { get; set; } = default!;
 
         /// <summary>
-        /// The chat type.
+        /// The type of the chat. `session`: A session chat. `exhibitor`: An exhibitor chat. `discussion`: A text discussion. `attendee`: A 1:1 attendee message. `group`: A group message.
         /// </summary>
         [JsonProperty("chatType")]
-        public ChatTypeJson ChatType { get; set; } = default!;
+        public ChatType ChatType { get; set; } = default!;
 
         /// <summary>
-        /// Attendee details.
+        /// The attendee who performed the action.
         /// </summary>
         [JsonProperty("attendee")]
-        public AttendeeJson Attendee { get; set; } = default!;
+        public Attendee13 Attendee { get; set; } = default!;
 
         /// <summary>
-        /// Chat message details such as the ID of this message.
+        /// The details of a chat message, such as its ID and its content.
         /// </summary>
         [JsonProperty("message")]
-        public ChatMessageDetailsJson Message { get; set; } = default!;
+        public ChatMessageDetails Message { get; set; } = default!;
 
         /// <summary>
-        /// Chat message details such as the ID of this message.
+        /// The details of a chat message, such as its ID and its content.
         /// </summary>
         [JsonProperty("parentMessage")]
-        public ChatMessageDetailsJson? ParentMessage { get; set; }
+        public ChatMessageDetails? ParentMessage { get; set; }
 
         /// <summary>
-        /// A reaction to a message.
+        /// A reaction to a chat message.
         /// </summary>
         [JsonProperty("reaction")]
-        public ChatReactionJson? Reaction { get; set; }
+        public ChatReaction? Reaction { get; set; }
 
         /// <summary>
-        /// The channel details associated with the chat.
+        /// The channel of the chat.
         /// </summary>
         [JsonProperty("channel")]
-        public ChannelJson? Channel { get; set; }
+        public Channel? Channel { get; set; }
     }
 }

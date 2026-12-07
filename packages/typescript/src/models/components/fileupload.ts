@@ -11,11 +11,11 @@ export type FileUploadFile = {
 };
 
 /**
- * File Upload Object
+ * File to upload.
  */
 export type FileUpload = {
   /**
-   * Allowed File Types: ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
+   * File to upload. The allowed file types are ai, bmp, doc, docx, eml, eps, gif, ics, jpeg, msg, otf, ost, pdf, png, ppt, pptx, tif, tiff, ttf, txt, woff, woff2, xls, xlsx
    */
   file?: FileUploadFile | Blob | undefined;
 };

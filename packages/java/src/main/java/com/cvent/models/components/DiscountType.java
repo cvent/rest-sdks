@@ -11,7 +11,8 @@ import java.util.Optional;
 /**
  * DiscountType
  *
- * <p>This is used to denote the type of discount
+ * <p>The method used to apply the discount. `Amount` is the amount to discount, `Percentage` is the
+ * percentage to discount, and `FlatPrice` is the final price after discount.
  */
 public enum DiscountType {
     AMOUNT("Amount"),

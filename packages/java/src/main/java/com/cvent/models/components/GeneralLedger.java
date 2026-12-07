@@ -9,6 +9,7 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonInclude.Include;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.annotation.Nullable;
+import java.lang.Deprecated;
 import java.lang.Double;
 import java.lang.Override;
 import java.lang.String;
@@ -21,7 +22,7 @@ import java.util.Optional;
  */
 public class GeneralLedger {
     /**
-     * A unique identifier for the general ledger.
+     * A unique ID for the general ledger.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("id")
@@ -49,11 +50,24 @@ public class GeneralLedger {
     private String description;
 
     /**
-     * This denotes the percentage allocation of the general ledger code for an order item.
+     * DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this
+     * general ledger code. Where allocation is present, this is the same percentage as allocation.value on
+     * a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.
+     *
+     * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
      */
     @JsonInclude(Include.NON_ABSENT)
     @JsonProperty("allocationPercentage")
+    @Deprecated
     private Double allocationPercentage;
+
+    /**
+     * This denotes how a general ledger code's share of an order item was allocated, as booked on the
+     * order.
+     */
+    @JsonInclude(Include.NON_ABSENT)
+    @JsonProperty("allocation")
+    private GeneralLedgerAllocation allocation;
 
     @JsonCreator
     public GeneralLedger(
@@ -61,20 +75,22 @@ public class GeneralLedger {
             @JsonProperty("name") @Nullable String name,
             @JsonProperty("code") @Nullable String code,
             @JsonProperty("description") @Nullable String description,
-            @JsonProperty("allocationPercentage") @Nullable Double allocationPercentage) {
+            @JsonProperty("allocationPercentage") @Nullable Double allocationPercentage,
+            @JsonProperty("allocation") @Nullable GeneralLedgerAllocation allocation) {
         this.id = id;
         this.name = name;
         this.code = code;
         this.description = description;
         this.allocationPercentage = allocationPercentage;
+        this.allocation = allocation;
     }
 
     public GeneralLedger() {
-        this(null, null, null, null, null);
+        this(null, null, null, null, null, null);
     }
 
     /**
-     * A unique identifier for the general ledger.
+     * A unique ID for the general ledger.
      */
     public Optional<String> id() {
         return Optional.ofNullable(this.id);
@@ -102,10 +118,23 @@ public class GeneralLedger {
     }
 
     /**
-     * This denotes the percentage allocation of the general ledger code for an order item.
+     * DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this
+     * general ledger code. Where allocation is present, this is the same percentage as allocation.value on
+     * a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.
+     *
+     * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
      */
+    @Deprecated
     public Optional<Double> allocationPercentage() {
         return Optional.ofNullable(this.allocationPercentage);
+    }
+
+    /**
+     * This denotes how a general ledger code's share of an order item was allocated, as booked on the
+     * order.
+     */
+    public Optional<GeneralLedgerAllocation> allocation() {
+        return Optional.ofNullable(this.allocation);
     }
 
     public static Builder builder() {
@@ -113,7 +142,7 @@ public class GeneralLedger {
     }
 
     /**
-     * A unique identifier for the general ledger.
+     * A unique ID for the general ledger.
      */
     public GeneralLedger withId(@Nullable String id) {
         this.id = id;
@@ -145,10 +174,24 @@ public class GeneralLedger {
     }
 
     /**
-     * This denotes the percentage allocation of the general ledger code for an order item.
+     * DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this
+     * general ledger code. Where allocation is present, this is the same percentage as allocation.value on
+     * a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.
+     *
+     * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
      */
+    @Deprecated
     public GeneralLedger withAllocationPercentage(@Nullable Double allocationPercentage) {
         this.allocationPercentage = allocationPercentage;
+        return this;
+    }
+
+    /**
+     * This denotes how a general ledger code's share of an order item was allocated, as booked on the
+     * order.
+     */
+    public GeneralLedger withAllocation(@Nullable GeneralLedgerAllocation allocation) {
+        this.allocation = allocation;
         return this;
     }
 
@@ -165,12 +208,13 @@ public class GeneralLedger {
                 && Utils.enhancedDeepEquals(this.name, other.name)
                 && Utils.enhancedDeepEquals(this.code, other.code)
                 && Utils.enhancedDeepEquals(this.description, other.description)
-                && Utils.enhancedDeepEquals(this.allocationPercentage, other.allocationPercentage);
+                && Utils.enhancedDeepEquals(this.allocationPercentage, other.allocationPercentage)
+                && Utils.enhancedDeepEquals(this.allocation, other.allocation);
     }
 
     @Override
     public int hashCode() {
-        return Utils.enhancedHash(id, name, code, description, allocationPercentage);
+        return Utils.enhancedHash(id, name, code, description, allocationPercentage, allocation);
     }
 
     @Override
@@ -186,7 +230,9 @@ public class GeneralLedger {
                 "description",
                 description,
                 "allocationPercentage",
-                allocationPercentage);
+                allocationPercentage,
+                "allocation",
+                allocation);
     }
 
     @SuppressWarnings("UnusedReturnValue")
@@ -200,14 +246,17 @@ public class GeneralLedger {
 
         private String description;
 
+        @Deprecated
         private Double allocationPercentage;
+
+        private GeneralLedgerAllocation allocation;
 
         private Builder() {
             // force use of static builder() method
         }
 
         /**
-         * A unique identifier for the general ledger.
+         * A unique ID for the general ledger.
          */
         public Builder id(@Nullable String id) {
             this.id = id;
@@ -239,15 +288,29 @@ public class GeneralLedger {
         }
 
         /**
-         * This denotes the percentage allocation of the general ledger code for an order item.
+         * DEPRECATED: Use allocation instead. The percentage of the order item amount allocated to this
+         * general ledger code. Where allocation is present, this is the same percentage as allocation.value on
+         * a `Percentage` entry and is absent on a `FixedAmount` or `Remainder` entry.
+         *
+         * @deprecated field: This will be removed in a future release, please migrate away from it as soon as possible.
          */
+        @Deprecated
         public Builder allocationPercentage(@Nullable Double allocationPercentage) {
             this.allocationPercentage = allocationPercentage;
             return this;
         }
 
+        /**
+         * This denotes how a general ledger code's share of an order item was allocated, as booked on the
+         * order.
+         */
+        public Builder allocation(@Nullable GeneralLedgerAllocation allocation) {
+            this.allocation = allocation;
+            return this;
+        }
+
         public GeneralLedger build() {
-            return new GeneralLedger(id, name, code, description, allocationPercentage);
+            return new GeneralLedger(id, name, code, description, allocationPercentage, allocation);
         }
     }
 }

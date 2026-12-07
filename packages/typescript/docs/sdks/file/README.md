@@ -14,12 +14,12 @@ Allows you to upload files and get file location using the file ID. File ID can 
 
 ### Available Operations
 
-* [uploadFile](#uploadfile) - Upload a File
+* [uploadFile](#uploadfile) - Upload File
 * [getFile](#getfile) - Get File Location
 
 ## uploadFile
 
-Uploads a file and returns a unique ID to identify the file. The file must be less than 10MB. The file ID can be used with other APIs to associate the file with an entity. Unassociated files expire within 30 days.
+Uploads a file and returns the file ID. The size of the file must be less than 10 MB. Use the file ID in other operations to associate the file with an entity. A file without an association expires within 30 days.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>
@@ -112,7 +112,7 @@ run();
 
 ## getFile
 
-Returns the file upload location for the specified file ID.
+Retrieves the location of a file.
 
 More about OAuth2 authorization code support for administrators
 <#oauth2-auth-code-planner-admin>

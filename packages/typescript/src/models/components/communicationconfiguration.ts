@@ -7,19 +7,19 @@ import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 import {
-  CommunicationLogMessageTypeJson,
-  CommunicationLogMessageTypeJson$inboundSchema,
-  CommunicationLogMessageTypeJson$outboundSchema,
-} from "./communicationlogmessagetypejson.js";
+  CommunicationLogMessageType,
+  CommunicationLogMessageType$inboundSchema,
+  CommunicationLogMessageType$outboundSchema,
+} from "./communicationlogmessagetype.js";
 
 /**
- * Communication compliance settings e.g. Configure which communication types will be tracked and logged for this account.
+ * The communication compliance configuration of an account. It sets the communication types that the communication log records.
  */
 export type CommunicationConfiguration = {
   /**
-   * The list of message types that communication compliance is enabled for.
+   * The message types that the communication log records.
    */
-  enabledMessageTypes: Array<CommunicationLogMessageTypeJson>;
+  enabledMessageTypes: Array<CommunicationLogMessageType>;
 };
 
 /** @internal */
@@ -28,7 +28,7 @@ export const CommunicationConfiguration$inboundSchema: z.ZodType<
   z.ZodTypeDef,
   unknown
 > = z.object({
-  enabledMessageTypes: z.array(CommunicationLogMessageTypeJson$inboundSchema),
+  enabledMessageTypes: z.array(CommunicationLogMessageType$inboundSchema),
 });
 /** @internal */
 export type CommunicationConfiguration$Outbound = {
@@ -41,7 +41,7 @@ export const CommunicationConfiguration$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   CommunicationConfiguration
 > = z.object({
-  enabledMessageTypes: z.array(CommunicationLogMessageTypeJson$outboundSchema),
+  enabledMessageTypes: z.array(CommunicationLogMessageType$outboundSchema),
 });
 
 export function communicationConfigurationToJSON(

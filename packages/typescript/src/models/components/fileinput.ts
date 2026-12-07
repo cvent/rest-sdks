@@ -3,7 +3,7 @@
  */
 
 import * as z from "zod/v3";
-import { Event4, Event4$Outbound, Event4$outboundSchema } from "./event4.js";
+import { Event5, Event5$Outbound, Event5$outboundSchema } from "./event5.js";
 import {
   Exhibitor,
   Exhibitor$Outbound,
@@ -17,7 +17,7 @@ export type FileInput = {
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Associated exhibitor.
    */
@@ -38,7 +38,7 @@ export type FileInput = {
 
 /** @internal */
 export type FileInput$Outbound = {
-  event: Event4$Outbound;
+  event: Event5$Outbound;
   exhibitor: Exhibitor$Outbound;
   displayName: string;
   hidden: boolean;
@@ -51,7 +51,7 @@ export const FileInput$outboundSchema: z.ZodType<
   z.ZodTypeDef,
   FileInput
 > = z.object({
-  event: Event4$outboundSchema,
+  event: Event5$outboundSchema,
   exhibitor: Exhibitor$outboundSchema,
   displayName: z.string(),
   hidden: z.boolean().default(false),

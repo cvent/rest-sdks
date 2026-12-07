@@ -8,7 +8,7 @@ import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
 
 /**
- * Billing Address Details
+ * The billing address associated with a transaction.
  */
 export type BillingAddress = {
   /**

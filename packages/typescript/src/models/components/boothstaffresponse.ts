@@ -6,8 +6,8 @@ import * as z from "zod/v3";
 import { safeParse } from "../../lib/schemas.js";
 import { Result as SafeParseResult } from "../../types/fp.js";
 import { SDKValidationError } from "../errors/sdkvalidationerror.js";
-import { Attendee12, Attendee12$inboundSchema } from "./attendee12.js";
-import { Event4, Event4$inboundSchema } from "./event4.js";
+import { Attendee2, Attendee2$inboundSchema } from "./attendee2.js";
+import { Event5, Event5$inboundSchema } from "./event5.js";
 import { Exhibitor, Exhibitor$inboundSchema } from "./exhibitor.js";
 
 /**
@@ -33,11 +33,11 @@ export type BoothStaffResponse = {
   /**
    * Associated attendee.
    */
-  attendee: Attendee12;
+  attendee: Attendee2;
   /**
    * Associated event.
    */
-  event: Event4;
+  event: Event5;
   /**
    * Associated exhibitor.
    */
@@ -61,8 +61,8 @@ export const BoothStaffResponse$inboundSchema: z.ZodType<
     new Date(v)
   ).optional(),
   lastModifiedBy: z.string().optional(),
-  attendee: Attendee12$inboundSchema,
-  event: Event4$inboundSchema,
+  attendee: Attendee2$inboundSchema,
+  event: Event5$inboundSchema,
   exhibitor: Exhibitor$inboundSchema,
   id: z.string().optional(),
 });
